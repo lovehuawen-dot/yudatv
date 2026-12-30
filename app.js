@@ -1,8 +1,8 @@
 /* =========================================================
-   유다TV v8 app.js
+   유다TV v9 app.js (화려한 동화 속 나라)
    1) 스크롤 등장
    2) 히어로 캐릭터 무대 (인사말, 바운스, 방울 터뜨리기, 친구 전환)
-   3) 컬러 섞기 놀이 (무대 안)
+   3) 컬러 섞기 놀이 (무대 안 + 무대 뒤 무지개 빛)
    4) 유다TV의 네 가지 재미 전환
    5) 노래 플레이어 (이퀄라이저, 가사 한 줄)
    6) 동화 1화부터 10화까지 가로 넘기기
@@ -216,6 +216,7 @@
   const mixBtn = $('#mixBtn');
   const mixCountEl = $('#mixCount');
   const shimmer = $('#stageShimmer');
+  const stageShell = stage ? stage.closest('.stage-shell') : null;
   let mixCount = 0;
 
   if (mixBtn && mixCountEl && shimmer) {
@@ -226,6 +227,11 @@
       stage.style.setProperty('--mix-a', mix.a);
       stage.style.setProperty('--mix-b', mix.b);
       stage.classList.add('is-mixed');
+      if (stageShell) {
+        stageShell.style.setProperty('--mix-a', mix.a);
+        stageShell.style.setProperty('--mix-b', mix.b);
+        stageShell.classList.add('is-mixed');
+      }
 
       stage.classList.remove('is-pop');
       void stage.offsetWidth;

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yudatv.com/sitemap.xml
