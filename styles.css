@@ -1,6 +1,7 @@
 /* =========================================================
-   유다TV 공식 홈페이지 v9
-   화려한 동화 속 나라 (Rainbow Slime Wonderland & Candy Lab)
+   유다TV 공식 홈페이지 v10
+   화려한 동화 속 나라 + 살아 숨 쉬는 캐릭터 + 움직이는 무지개 마키 띠
+   (Rainbow Slime Wonderland & Candy Lab)
    ========================================================= */
 
 @font-face {
@@ -465,8 +466,8 @@ a { color: inherit; }
 .sb-e { width: 22px; height: 22px; left: 24%; top: 33%; animation-duration: 6.9s; animation-delay: -4s; }
 .sb-f { width: 16px; height: 16px; right: 25%; bottom: 14%; animation-duration: 5.4s; animation-delay: -1.7s; }
 @keyframes bubbleFloat {
-  0%, 100% { translate: 0 0; scale: 1; }
-  50%      { translate: 0 -10px; scale: 1.04; }
+  0%, 100% { translate: 0 0; scale: 1; opacity: 0.66; }
+  50%      { translate: 0 -10px; scale: 1.04; opacity: 0.96; }
 }
 
 .s-drop {
@@ -478,7 +479,7 @@ a { color: inherit; }
   opacity: 0.6;
   animation: floatY 7s ease-in-out infinite;
 }
-.drop-a { left: 19%; top: 72px; transform: rotate(45deg); --d1: #FFC7E2; --d2: #FF9CC6; animation-delay: -0.8s; }
+.drop-a { left: 15%; top: 84px; transform: rotate(45deg); --d1: #FFC7E2; --d2: #FF9CC6; animation-delay: -0.8s; }
 .drop-b { right: 17%; bottom: 30%; width: 16px; height: 16px; transform: rotate(45deg); --d1: #D3C6FF; --d2: #B3A0F5; animation-duration: 6s; animation-delay: -2.7s; }
 .drop-c { left: 11%; top: 50%; width: 15px; height: 15px; transform: rotate(45deg); --d1: #B8F0CE; --d2: #7FD9A3; animation-duration: 6.6s; animation-delay: -3.4s; }
 
@@ -610,9 +611,10 @@ a { color: inherit; }
 
 @keyframes breathe {
   0%, 100% { transform: translateY(0) scale(1); }
-  45%      { transform: translateY(-6px) scale(1.014, 0.992); }
+  38%      { transform: translateY(-5px) scale(1.022, 1.004); }
+  55%      { transform: translateY(-6px) scale(1.012, 0.994); }
   82%      { transform: translateY(-2px) scale(1); }
-  86%      { transform: translateY(0) scale(1.02, 0.965); }
+  86%      { transform: translateY(0) scale(1.02, 0.962); }
   90%      { transform: translateY(-2px) scale(1); }
 }
 @keyframes bounce {
@@ -1725,8 +1727,198 @@ a { color: inherit; }
   .show-sub { font-size: 11px; }
 }
 
+/* =========================================================
+   v10 살아 숨 쉬는 무지개 동화 나라 + 움직이는 마키 띠
+   ========================================================= */
+
+/* ---- 움직이는 무지개 광택 마키 띠 (히어로 아래) ---- */
+.marquee {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  padding: 11px 0;
+  background: linear-gradient(90deg, #FFD3E2 0%, #FFEFC2 20%, #CFF3E0 42%, #D7E6FF 64%, #E6D9FF 84%, #FFD3E2 100%);
+  border-top: 2px solid rgba(255, 255, 255, 0.9);
+  border-bottom: 2px solid rgba(255, 255, 255, 0.9);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95), inset 0 -9px 18px rgba(150, 120, 210, 0.12), 0 10px 24px rgba(140, 110, 200, 0.12);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 44px, #000 calc(100% - 44px), transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 44px, #000 calc(100% - 44px), transparent 100%);
+}
+.marquee::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.1) 46%, rgba(255, 255, 255, 0) 72%);
+  pointer-events: none;
+}
+.marquee-track {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marqueeScroll 40s linear infinite;
+}
+.marquee:hover .marquee-track { animation-play-state: paused; }
+.marquee-group { display: flex; align-items: center; flex: none; }
+.mq-item {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 18px;
+  font-family: 'CookieRun', 'Pretendard Variable', sans-serif;
+  font-size: 17px;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  color: #4B3A80;
+  white-space: nowrap;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+.mq-sep { flex: none; width: 14px; height: 14px; }
+.mq-sep-star { fill: #F2B84B; filter: drop-shadow(0 1px 1px rgba(255, 255, 255, 0.8)); }
+.mq-sep-bubble { color: #8FBEF2; fill: #8FBEF2; }
+@keyframes marqueeScroll {
+  from { transform: translate3d(0, 0, 0); }
+  to   { transform: translate3d(-50%, 0, 0); }
+}
+
+/* ---- 살아 숨 쉬는 무대 캐릭터: 숨쉬기 + 둥실 + 좌우 기울임 ---- */
+.stage-char img {
+  animation: breathe 4.2s ease-in-out infinite, charSway 7.2s ease-in-out infinite;
+  will-change: transform;
+}
+@keyframes charSway {
+  0%, 100% { rotate: -1.2deg; translate: 0 0; }
+  50%      { rotate: 1.4deg; translate: 0 -3px; }
+}
+.stage-glow { animation: glowPulse 5.4s ease-in-out infinite; }
+@keyframes glowPulse {
+  0%, 100% { opacity: 0.82; }
+  50%      { opacity: 1; }
+}
+
+/* ---- 친구 고르기 탭: 둥실 대기 + 호버와 선택 시 폴짝 ---- */
+.stage-pills .pill {
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.2s ease;
+}
+.stage-pills .pill img { animation: pillFloat 3.8s ease-in-out infinite; transition: transform 0.25s ease; will-change: transform; }
+.stage-pills .pill:nth-child(1) img { animation-delay: 0s; }
+.stage-pills .pill:nth-child(2) img { animation-delay: -0.55s; }
+.stage-pills .pill:nth-child(3) img { animation-delay: -1.1s; }
+.stage-pills .pill:nth-child(4) img { animation-delay: -1.65s; }
+@keyframes pillFloat {
+  0%, 100% { translate: 0 0; }
+  50%      { translate: 0 -3px; }
+}
+.stage-pills .pill:hover { transform: translateY(-3px) scale(1.05); color: var(--ink); }
+.stage-pills .pill:active { transform: translateY(0) scale(0.95); }
+.stage-pills .pill:hover img,
+.stage-pills .pill.is-on img { animation: pillHop 0.6s cubic-bezier(0.3, 1.6, 0.5, 1), pillFloat 3.8s ease-in-out infinite; }
+@keyframes pillHop {
+  0%   { transform: translateY(0) scale(1) rotate(0deg); }
+  35%  { transform: translateY(-7px) scale(1.12) rotate(-6deg); }
+  65%  { transform: translateY(1px) scale(0.98) rotate(4deg); }
+  100% { transform: translateY(0) scale(1) rotate(0deg); }
+}
+
+/* ---- 친구 초상화: 둥실 대기 + 호버 폴짝 ---- */
+.friend .friend-pic img { animation: friendFloat 4.6s ease-in-out infinite; }
+.friends .friend:nth-child(1) .friend-pic img { animation-delay: 0s; }
+.friends .friend:nth-child(2) .friend-pic img { animation-delay: -0.9s; }
+.friends .friend:nth-child(3) .friend-pic img { animation-delay: -1.8s; }
+.friends .friend:nth-child(4) .friend-pic img { animation-delay: -2.7s; }
+@keyframes friendFloat {
+  0%, 100% { translate: 0 0; }
+  50%      { translate: 0 -5px; }
+}
+.friend:hover .friend-pic img {
+  animation: friendHop 0.65s cubic-bezier(0.3, 1.5, 0.5, 1);
+  transform: scale(1.05) rotate(-1deg);
+}
+@keyframes friendHop {
+  0%   { translate: 0 0; }
+  35%  { translate: 0 -10px; }
+  65%  { translate: 0 1px; }
+  100% { translate: 0 0; }
+}
+
+/* ---- 반짝임과 비눗방울에 은은한 빛무리 ---- */
+.s-spark { filter: drop-shadow(0 0 5px rgba(255, 228, 140, 0.85)); }
+.s-orb { box-shadow: inset -2px -3px 6px rgba(255, 255, 255, 0.55), 0 0 10px rgba(255, 240, 200, 0.55); }
+
+/* ---- 유튜브 버튼과 리본 배지의 은은한 반짝임 ---- */
+.btn-yt, .yt-pill, .foot-yt, .draft-tag { position: relative; overflow: hidden; }
+.btn-yt::after, .yt-pill::after, .foot-yt::after, .draft-tag::after {
+  content: "";
+  position: absolute;
+  top: -40%;
+  bottom: -40%;
+  left: -30%;
+  width: 34%;
+  pointer-events: none;
+  background: linear-gradient(100deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.85) 50%, rgba(255, 255, 255, 0) 100%);
+  transform: skewX(-18deg) translateX(-220%);
+  animation: badgeShimmer 5.6s ease-in-out infinite;
+  border-radius: 999px;
+}
+.btn-yt::after, .foot-yt::after { animation-delay: 0.3s; }
+.draft-tag::after { animation-delay: 1.2s; }
+.eb-shine {
+  position: absolute;
+  inset: 2px;
+  border-radius: 999px;
+  overflow: hidden;
+  pointer-events: none;
+}
+.eb-shine::after {
+  content: "";
+  position: absolute;
+  top: -40%;
+  bottom: -40%;
+  left: -30%;
+  width: 34%;
+  background: linear-gradient(100deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.9) 50%, rgba(255, 255, 255, 0) 100%);
+  transform: skewX(-18deg) translateX(-220%);
+  animation: badgeShimmer 5.6s ease-in-out infinite;
+  border-radius: 999px;
+}
+@keyframes badgeShimmer {
+  0%, 62%   { transform: skewX(-18deg) translateX(-220%); }
+  100%      { transform: skewX(-18deg) translateX(520%); }
+}
+
+.mq-sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+
+@media (max-width: 720px) {
+  .marquee { padding: 9px 0; }
+  .mq-item { font-size: 14.5px; padding: 0 13px; }
+  .mq-sep { width: 11px; height: 11px; }
+
+  /* 동화 속 방울과 반짝임을 무대 위쪽 띠와 가장자리로 모아 글자와 버튼을 비켜요 */
+  .stage-deco > * { bottom: auto; }
+  .orb-a { left: 7%; top: 104px; }
+  .orb-b { left: auto; right: 9%; top: 96px; }
+  .orb-c { left: 84%; right: auto; top: 96px; }
+  .orb-d { left: 31%; top: 108px; }
+  .sb-a { left: 15%; top: 89px; }
+  .sb-b { left: 48%; right: auto; top: 88px; width: 36px; height: 36px; }
+  .sb-c { left: auto; right: 10%; top: 104px; }
+  .sb-d { left: 75%; right: auto; top: 88px; }
+  .sb-e { left: 40%; top: 90px; }
+  .sb-f { left: 88%; right: auto; top: 100px; }
+  .drop-a { left: 57%; top: 84px; }
+  .drop-b { display: none; }
+  .drop-c { left: 80%; top: 84px; }
+  .sp-a { left: 27%; top: 92px; }
+  .sp-b { left: 65%; right: auto; top: 110px; }
+  .sp-c { left: auto; right: 1.5%; top: 114px; }
+  .sp-d { left: 2%; top: 90px; }
+  .sp-e { left: auto; right: 3%; top: 92px; }
+  .mix-count { top: -13px; left: -8px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
+  .marquee-track { transform: none !important; }
 }
