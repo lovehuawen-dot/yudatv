@@ -15,7 +15,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
+      - name: Install pinned public metadata reader
+        run: |
+          echo 'yt-dlp==2026.12.12 --hash=sha256:76b13e5485f34841bf10807be1103bb9d8e0551c0aef9aedbfd0e8eb69d9d974' > "$RUNNER_TEMP/metadata.txt"
+          python3 -m pip install --only-binary=:all: --no-deps --require-hashes -r "$RUNNER_TEMP/metadata.txt"
       - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
       - name: Build public pages
         shell: bash
         run: |
@@ -30,6 +36,7 @@ jobs:
           feed='https://www.youtube.com/feeds/videos.xml?channel_id='+cid
           def fetch(url):
               return subprocess.check_output(['curl','--fail','-sS','-L','--max-time','25','--retry','2',url])
+          fresh={}
           try:
               root=ET.fromstring(fetch(feed))
               assert root.findtext('{*}channelId') in (cid,cid[2:]), 'Unexpected feed channel'
@@ -49,42 +56,62 @@ jobs:
           except Exception as err:
               print('::warning::Public feed unavailable: '+str(err))
               pass
-          import time, urllib.request, urllib.error, collections
-          def status(url):
-              try:
-                  with urllib.request.urlopen(url,timeout=7) as response:
-                      return response.status
-              except urllib.error.HTTPError as err:
-                  return err.code
-              except OSError:
-                  return 0
+          import time
+          def public_catalog():
+              # Only anonymous uploads metadata. No account, cookies, video or audio.
+              pid='UU'+cid[2:]
+              cmd=['python3','-I','-m','yt_dlp','--ignore-config','--flat-playlist','--skip-download','--dump-single-json','--abort-on-error','--retries','2','--socket-timeout','18','https://www.youtube.com/playlist?list='+pid]
+              result=subprocess.run(cmd,capture_output=True,timeout=160)
+              if result.returncode:
+                  raise RuntimeError('Could not read uploads: '+result.stderr.decode(errors='replace')[-280:].replace('\\n',' '))
+              listing=json.loads(result.stdout)
+              assert listing['id']==pid
+              assert listing.get('channel_id') in (None,cid)
+              rows=listing['entries']
+              count=listing.get('playlist_count')
+              print('Catalog entries:',len(rows),'expected:',count)
+              if count is not None and len(rows)<count: raise ValueError('Partial playlist')
+              if b'Incomplete data' in result.stderr: raise ValueError('Incomplete response')
+              out={}
+              for row in rows:
+                  key=row['id']
+                  assert re.fullmatch(r'[A-Za-z0-9_-]{11}',key)
+                  if row.get('availability') in ('private','unlisted','subscriber_only','premium_only') or row.get('title') in ('[Deleted video]','[Private video]'): continue
+                  if row.get('live_status')=='is_upcoming': continue
+                  assert row.get('channel_id') in (cid,None)
+                  out[key]=row['title'].replace(chr(0xfffc),'').strip()
+              return out
           
-          def probe(i):
-              assert re.fullmatch(r'[\w-]{11}',i,re.ASCII)
-              code=status('https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D'+i)
-              if code==200: return 'available'
-              if code in (401,404,410):
-                  thumb=status('https://i.ytimg.com/vi/'+i+'/hqdefault.jpg')
-                  if thumb in (404,410): return 'missing'
-                  if thumb==200: return 'retained'
-              return 'unknown-'+str(code)
-          
-          checks={}
-          for i in videos:
-              checks[i]=probe(i)
-              time.sleep(0.35)
-          print('Availability:',dict(collections.Counter(checks.values())))
-          suspects=[i for i,v in checks.items() if v=='missing']
-          if suspects: time.sleep(8)
-          removed=[i for i in suspects if probe(i)=='missing']
-          if len(removed)>max(5,len(videos)//4) and not any(x=='available' for x in checks.values()):
-              raise RuntimeError('No public control response during mass removal; verify service health')
+          public=public_catalog()
+          if __import__('os').environ.get('GITHUB_EVENT_NAME')=='push' and len(public)<91: raise ValueError('Initial public count below verified baseline')
+          removed=set(videos)-public.keys()
+          if removed:
+              time.sleep(6)
+              if public.keys()!=public_catalog().keys(): raise ValueError('Unstable catalog; retry next run')
+              if len(removed)>max(5,len(videos)//4) and removed.intersection(fresh):
+                  raise RuntimeError('Mass removal conflicts with current public feed')
           for i in removed:
+              assert re.fullmatch(r'[A-Za-z0-9_-]{11}',i)
               del videos[i]
               (Path('watch')/i/'index.html').unlink(missing_ok=True)
-          print('Removed from public archive:',len(removed))
-          if any(v.startswith('unknown') for v in checks.values()):
-              print('::warning::Inconclusive responses retained until next check')
+          # Restore only IDs now visible in this channel. Keep no new list of hidden videos.
+          missing=public.keys()-videos.keys()
+          restored=0
+          if missing:
+              revisions=subprocess.check_output(['git','log','--format=%H','--',str(db)],text=True).splitlines()
+              for rev in revisions:
+                  if not missing: break
+                  previous=json.loads(subprocess.check_output(['git','show',rev+':'+str(db)]))
+                  for i in missing.intersection(previous):
+                      videos[i]=previous[i]
+                      restored+=1
+                  missing=public.keys()-videos.keys()
+          for i in missing:
+              videos[i]=[public[i],'','']
+          for i in videos:
+              if public[i]: videos[i][0]=public[i]
+          print('Public:',len(videos),'removed:',len(removed),'restored:',restored)
+          assert set(videos)==set(public)
           videos=dict(sorted(videos.items(),key=lambda p:p[1][1],reverse=True))
           db.write_text(json.dumps(videos,ensure_ascii=False,indent=2)+'\n')
           esc=html.escape
@@ -106,12 +133,13 @@ jobs:
           items=[]
           for n,(i,(t,d,l)) in enumerate(videos.items(),1):
               assert re.fullmatch(r'[\w-]{11}',i,re.ASCII)
-              datetime.date.fromisoformat(d)
+              if d: datetime.date.fromisoformat(d)
               embed='https://www.youtube-nocookie.com/embed/'+i
               link='https://www.youtube.com/watch?v='+i
               items.append({'@type':'ListItem','position':n,'url':base+path(i),'name':t})
-              desc=f'{name}에서 {d}에 공개한 영상입니다. {t}'
+              desc=f'{name}에서 {d}에 공개한 영상입니다. {t}' if d else f'{name} 공식 영상 | {t}'
               obj={'@type':'VideoObject','name':t,'description':desc,'uploadDate':d,'thumbnailUrl':pic(i),'embedUrl':embed,'url':base+path(i),'sameAs':link,'publisher':{'@type':'Organization','name':name,'url':base+'/','sameAs':[yt]}}
+              if not d: obj.pop("uploadDate")
               if l and re.fullmatch(r'\d+:\d\d',l):
                   m,s=map(int,l.split(':'))
                   obj['duration']=f'PT{m}M{s}S'
