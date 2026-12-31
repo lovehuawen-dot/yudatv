@@ -60,7 +60,7 @@ jobs:
           def public_catalog():
               # Only anonymous uploads metadata. No account, cookies, video or audio.
               pid='UU'+cid[2:]
-              cmd=['python3','-I','-m','yt_dlp','--ignore-config','--flat-playlist','--skip-download','--dump-single-json','--abort-on-error','--retries','2','--socket-timeout','18','https://www.youtube.com/playlist?list='+pid]
+              cmd=['python3','-P','-m','yt_dlp','--ignore-config','--flat-playlist','--skip-download','--dump-single-json','--abort-on-error','--retries','2','--socket-timeout','18','https://www.youtube.com/playlist?list='+pid]
               result=subprocess.run(cmd,capture_output=True,timeout=160)
               if result.returncode:
                   raise RuntimeError('Could not read uploads: '+result.stderr.decode(errors='replace')[-280:].replace('\\n',' '))
