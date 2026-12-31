@@ -175,6 +175,34 @@ jobs:
               new=new.replace('</title>',' | 그림과 애니메이션</title>',1)
               new=new.replace('<meta name="description" content="','<meta name="description" content="'+about+' ',1)
           assert start in new
+          characters=[
+           ('yuda','유다','초록 머리카락의 비밀','#c6f3cd','유다의 머리카락은 왜 초록색일까요?','암 치료로 머리카락을 잃은 유다에게 컬러 슬라임이 찾아왔어요. 유다의 마음에 따라 달라지는 슬라임이 초록빛 머리카락이 되어 줬지요.','토니와 함께 말랑세계로 향한 유다는 굳은성에서 모노를 만나요. 모노는 슬픔도 기쁨도 없애 주겠다고 하지만, 유다는 마음의 색을 지키기로 해요.',2,'초록 머리카락의 비밀'),
+           ('toni','토니','달토끼 우체국 견습 배달원','#ffe2ae','토니는 두 세계를 어떻게 이을까요?','토니는 유다 곁을 지키는 하얀 토끼예요. 달토끼 우체국에서 배달을 배우는 토니는 현실세계와 말랑세계를 이어 주는 친구이기도 해요.','유다가 말랑세계로 향하는 문을 열 때도 토니가 함께해요. 위험한 순간이 다가오면 누구보다 용감하게 유다 곁을 지켜요.',3,'병원 정원의 토끼'),
+           ('slime','컬러 슬라임','마음의 색을 담는 마법 물질','#cfeaff','컬러 슬라임은 어떤 모습으로 변할까요?','컬러 슬라임은 유다의 마음에 따라 색과 질감이 달라져요. 초록 머리카락이 되기도 하고 방패와 다리, 구름과 빗으로 변하기도 해요.','유다의 머리카락과 슬라임의 원화를 나란히 살펴보세요. 두 그림에서 같은 색을 찾을 수 있나요?',5,'파란색은 나쁜 색이 아니야'),
+           ('mono','모노','굳은성의 무채 수집가','#e4dbfa','모노는 유다에게 무슨 말을 건넸을까요?','굳은성에서 유다를 기다리는 모노는 무채 수집가예요. 유다에게 슬픔도 기쁨도 모두 없애 주겠다고 속삭여요.','유다는 마음의 색을 포기하지 않았어요. 모노의 제안을 들은 여러분이라면 어떤 마음의 색을 꼭 간직하고 싶나요?',9,'무채 수집가 모노')]
+          style="""@font-face{font-family:Pre;src:url(/fonts/PretendardVariable.woff2)}*{box-sizing:border-box}body{margin:0;color:#29243c;background:#fffdf6;font:18px/1.7 Pre,sans-serif;word-break:keep-all}a{color:inherit;text-decoration:none;font-weight:750}a:hover{text-decoration:underline}nav,main,footer{width:min(1080px,90%);margin:auto}nav,footer{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:24px 0;font-size:16px}nav img{vertical-align:middle;width:54px;margin-right:10px}.intro{background:var(--paper);border-radius:40px;display:grid;grid-template-columns:43% auto;gap:6%;padding:5%;align-items:center}.portrait{width:100%;background:white;aspect-ratio:1/1;object-fit:contain;padding:6%;border-radius:48% 52% 44% 56%}h1,h2,p{margin:0}h1{font-size:clamp(42px,5vw,72px);letter-spacing:-.055em;line-height:1.12;margin:18px 0 10px}h2{font-size:clamp(24px,3vw,33px);letter-spacing:-.04em;line-height:1.35}small{font-weight:800;letter-spacing:.06em;font-size:14px}.story{display:grid;grid-template-columns:1fr 200px;gap:8%;align-items:center;margin:52px auto;max-width:880px}.story p{margin-top:16px}.cover{text-align:center;font-size:15px;display:block}.cover img{width:100%;border-radius:10px;box-shadow:0 6px 16px #34224216}.gallery,.others{display:flex;gap:16px;margin:24px 0 48px;justify-content:center;flex-wrap:wrap}figure{margin:0;text-align:center;flex:1 1 180px;max-width:300px}figure img{width:100%;height:210px;object-fit:contain;background:white;border-radius:24px}.others a{padding:13px 22px;background:var(--c);border-radius:40px}footer{border-top:1px solid #dedbd4}@media(max-width:670px){.intro,.story{display:block}.intro{text-align:center;padding:28px 16px}.portrait{display:block;max-width:218px;margin:0 auto 24px}.story{margin:32px 5%}.cover{max-width:180px;margin:22px auto}.others{gap:8px}.others a{font-size:15px;padding:10px 15px}nav,footer{font-size:14px}body{font-size:17px}}"""
+          for n,(slug,label,sub,color,q,a,b,ep,chapter) in enumerate(characters,1):
+              url='/characters/'+slug+'/'
+              image='/assets/char-'+slug+'.jpg'
+              title=f'{label} | 유다TV 캐릭터 도감 · 유다와 컬러 슬라임'
+              schema=ld({'@type':'WebPage','url':base+url,'name':title,'inLanguage':'ko-KR','description':a,'primaryImageOfPage':{'@type':'ImageObject','url':base+image},'isPartOf':{'@id':base+'/#website'},'about':{'@type':'Thing','name':label,'description':a,'image':base+image}})
+              more=''.join(f'<a style="--c:{c}" href="/characters/{k}/">{l} →</a>' for k,l,_,c,*_ in characters if k!=slug)
+              art={'yuda':[('yuda-real','현실의 유다'),('yuda','슬라임 변신'),('yuda-bunny','토끼 후드')],'slime':[('slime','컬러 슬라임'),('yuda','초록 머리카락이 된 슬라임')]}.get(slug,[])
+              gallery='<h2>원화로 만나요</h2><div class="gallery">'+''.join(f'<figure><img loading="lazy" src="/assets/char-{k}.jpg" alt="{caption}"><figcaption>{caption}</figcaption></figure>' for k,caption in art)+'</div>' if art else ''
+              out=Path('characters')/slug
+              out.mkdir(parents=True,exist_ok=True)
+              target=out/'index.html'
+              if not target.exists():
+                  target.write_text(f'''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+          <title>{title}</title><link rel="canonical" href="{base+url}"><meta name="description" content="{a}"><link rel="icon" href="/assets/favicon.png"><meta property="og:title" content="{title}"><meta property="og:description" content="{a}"><meta property="og:image" content="{base+image}"><meta property="og:url" content="{base+url}"><meta property="og:site_name" content="유다TV"><style>{style}</style>{schema}</head>
+          <body style="--paper:{color}"><nav><a href="/"><img src="/assets/logo-yudatv.png" alt="">유다TV</a><a href="/#friends">← 캐릭터 도감</a></nav>
+          <main><header class="intro"><img class="portrait" src="{image}" alt="{label} 원화"><div><small>유다와 컬러 슬라임　/　0{n}</small><h1>{label}</h1><p>{sub}</p></div></header>
+          <section class="story"><div><h2>{q}</h2><p>{a}</p><p>{b}</p></div><a class="cover" href="/#content"><img src="/assets/ep{ep:02}.jpg" alt="{chapter} 표지">{ep}화　{chapter}<br>동화 모음 보기 →</a></section>{gallery}
+          <h2>다른 친구들 만나기</h2><div class="others">{more}</div></main><footer><a href="/videos.html">유다TV 영상 모음</a><a href="{yt}">공식 유튜브 ↗</a></footer></body></html>''')
+              if 'href="'+url+'"' not in new:
+                  marker='<h3>'+label+'</h3>'
+                  assert new.count(marker)==1
+                  new=new.replace(marker,'<h3><a style="color:inherit;text-decoration:underline;text-underline-offset:5px" href="'+url+'" aria-label="'+label+' 상세 보기">'+label+' →</a></h3>')
           home.write_text(new)
           site=Path('sitemap.xml')
           ns='http://www.sitemaps.org/schemas/sitemap/0.9'
@@ -188,6 +216,10 @@ jobs:
                   node.find('{*}lastmod').text=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date().isoformat()
           for u in ['/videos.html']+[path(i) for i in videos]:
               ET.SubElement(ET.SubElement(root,'url'),'loc').text=base+u
+          existing={node.findtext('{*}loc') for node in root}
+          for slug,*_ in characters:
+              link=base+'/characters/'+slug+'/'
+              if link not in existing: ET.SubElement(ET.SubElement(root,'url'),'loc').text=link
           ET.indent(tree)
           tree.write(site,encoding='utf-8',xml_declaration=True)
           assert len(ET.parse(site).getroot())>=len(videos)+2
@@ -197,7 +229,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add -A -- index.html videos.html sitemap.xml .github/public-videos.json
+          git add -A -- characters index.html videos.html sitemap.xml .github/public-videos.json
           if [ -d watch ]; then git add -A -- watch; fi
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
