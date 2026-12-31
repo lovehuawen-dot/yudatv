@@ -13,7 +13,7 @@ concurrency: public-video-sync
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v6
       - name: Build public pages
@@ -34,7 +34,6 @@ jobs:
               root=ET.fromstring(fetch(feed))
               assert root.findtext('{*}channelId') in (cid,cid[2:]), 'Unexpected feed channel'
               entries=root.findall('{*}entry')
-              assert entries
               fresh={}
               for entry in entries:
                   i=entry.findtext('{*}videoId')
@@ -49,8 +48,43 @@ jobs:
               print('Public feed entries:',len(fresh))
           except Exception as err:
               print('::warning::Public feed unavailable: '+str(err))
-              raise
-          assert videos
+              pass
+          import time, urllib.request, urllib.error, collections
+          def status(url):
+              try:
+                  with urllib.request.urlopen(url,timeout=7) as response:
+                      return response.status
+              except urllib.error.HTTPError as err:
+                  return err.code
+              except OSError:
+                  return 0
+          
+          def probe(i):
+              assert re.fullmatch(r'[\w-]{11}',i,re.ASCII)
+              code=status('https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D'+i)
+              if code==200: return 'available'
+              if code in (401,404,410):
+                  thumb=status('https://i.ytimg.com/vi/'+i+'/hqdefault.jpg')
+                  if thumb in (404,410): return 'missing'
+                  if thumb==200: return 'retained'
+              return 'unknown-'+str(code)
+          
+          checks={}
+          for i in videos:
+              checks[i]=probe(i)
+              time.sleep(0.35)
+          print('Availability:',dict(collections.Counter(checks.values())))
+          suspects=[i for i,v in checks.items() if v=='missing']
+          if suspects: time.sleep(8)
+          removed=[i for i in suspects if probe(i)=='missing']
+          if len(removed)>max(5,len(videos)//4) and not any(x=='available' for x in checks.values()):
+              raise RuntimeError('No public control response during mass removal; verify service health')
+          for i in removed:
+              del videos[i]
+              (Path('watch')/i/'index.html').unlink(missing_ok=True)
+          print('Removed from public archive:',len(removed))
+          if any(v.startswith('unknown') for v in checks.values()):
+              print('::warning::Inconclusive responses retained until next check')
           videos=dict(sorted(videos.items(),key=lambda p:p[1][1],reverse=True))
           db.write_text(json.dumps(videos,ensure_ascii=False,indent=2)+'\n')
           esc=html.escape
@@ -88,7 +122,7 @@ jobs:
           filters="""<script>const cards=[...document.querySelectorAll("#grid a")];const vid=new URLSearchParams(location.search).get("v");if(vid&&cards.some(c=>c.getAttribute("href")==="/watch/"+vid+"/"))location.replace("/watch/"+vid+"/");const buttons=[...document.querySelectorAll('button')];buttons.forEach((b,i)=>b.onclick=()=>{buttons.forEach(k=>k.setAttribute('aria-pressed',String(k===b)));cards.forEach(c=>c.hidden=![/./,/자캐|손그림|그리기|드로잉/,/팬영상|팬아트|팬앝|팬영|팬앗/,/밈|챌린지|meme|challenge|얼모/i][i].test(c.textContent))})
           </script>"""
           body=f'<h1>{name} 영상 모음</h1><p>{about}</p><div class="filters"><button aria-pressed="true">전체</button><button>자캐와 손그림</button><button>팬영상</button><button>밈과 챌린지</button></div><div id="grid">'+''.join(map(card,videos))+'</div>'+filters
-          Path('videos.html').write_text(page(name+' 공식 영상 모음',about,'/videos.html',pic(next(iter(videos))),{'@type':'ItemList','itemListElement':items},body))
+          Path('videos.html').write_text(page(name+' 공식 영상 모음',about,'/videos.html',pic(next(iter(videos))) if videos else base+icon,{'@type':'ItemList','itemListElement':items},body))
           
           home=Path('index.html')
           old=home.read_text()
@@ -131,7 +165,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add index.html videos.html sitemap.xml watch .github/public-videos.json
+          git add -A -- index.html videos.html sitemap.xml .github/public-videos.json
+          if [ -d watch ]; then git add -A -- watch; fi
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
