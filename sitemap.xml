@@ -7,6 +7,18 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://yudatv.com/characters/yuda/</loc>
+  </url>
+  <url>
+    <loc>https://yudatv.com/characters/toni/</loc>
+  </url>
+  <url>
+    <loc>https://yudatv.com/characters/slime/</loc>
+  </url>
+  <url>
+    <loc>https://yudatv.com/characters/mono/</loc>
+  </url>
+  <url>
     <loc>https://yudatv.com/videos.html</loc>
   </url>
   <url>
@@ -281,17 +293,5 @@
   </url>
   <url>
     <loc>https://yudatv.com/watch/adXcv3hcKgA/</loc>
-  </url>
-  <url>
-    <loc>https://yudatv.com/characters/yuda/</loc>
-  </url>
-  <url>
-    <loc>https://yudatv.com/characters/toni/</loc>
-  </url>
-  <url>
-    <loc>https://yudatv.com/characters/slime/</loc>
-  </url>
-  <url>
-    <loc>https://yudatv.com/characters/mono/</loc>
   </url>
 </urlset>
