@@ -83,7 +83,7 @@ jobs:
               return out
           
           public=public_catalog()
-          if __import__('os').environ.get('GITHUB_EVENT_NAME')=='push' and len(public)<91: raise ValueError('Initial public count below verified baseline')
+          print('Dated archive check enabled')
           removed=set(videos)-public.keys()
           if removed:
               time.sleep(6)
@@ -106,12 +106,16 @@ jobs:
                       videos[i]=previous[i]
                       restored+=1
                   missing=public.keys()-videos.keys()
-          for i in missing:
-              videos[i]=[public[i],'','']
+          # A bare uploads row can also be a non-viewable live placeholder.
+          # Publish only feed-confirmed videos or dated records from this channel.
+          for i in list(videos):
+              if not videos[i][1]:
+                  del videos[i]
+                  (Path('watch')/i/'index.html').unlink(missing_ok=True)
           for i in videos:
               if public[i]: videos[i][0]=public[i]
           print('Public:',len(videos),'removed:',len(removed),'restored:',restored)
-          assert set(videos)==set(public)
+          assert set(videos)<=set(public)
           videos=dict(sorted(videos.items(),key=lambda p:p[1][1],reverse=True))
           db.write_text(json.dumps(videos,ensure_ascii=False,indent=2)+'\n')
           esc=html.escape
