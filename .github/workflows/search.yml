@@ -120,7 +120,7 @@ jobs:
               if re.search('[一-鿿]',x):return 'zh'
               if re.search('[A-Za-z]{2}',x):return 'en'
           translations={s:cache.get('text',{}).get(s,{}) for s in sorted(texts)}
-          missing=[x for x in translations if source(x) and len(translations[x])<len(rows)]
+          missing=[x for x in translations if source(x) and any(not translations[x].get(row[0],'').strip() for row in rows)]
           if missing:
               def pip(*args):subprocess.run([sys.executable,'-m','pip','install','-q',*args],check=True)
               pip('torch==2.9.1','--index-url','https://download.pytorch.org/whl/cpu')
@@ -304,6 +304,50 @@ jobs:
           import json,urllib.request as net,urllib.error,time,sys
           from pathlib import Path
           p=json.loads(Path('/tmp/changes.json').read_text())
+          import re,html,os,subprocess,time,concurrent.futures as futures,xml.etree.ElementTree as ET
+          root='https://'+p['host']+'/'
+          ids=json.loads(Path('.github/public-videos.json').read_text())
+          recent=set(list(ids)[:1])
+          recent.update(u.rstrip('/').split('/')[-1] for u in p['urlList'] if '/watch/' in u and u.rstrip('/').split('/')[-1] in ids)
+          langs='ko en ja zh-Hans zh-Hant es pt-BR id th vi ru'.split()
+          def url(k,i):return root+('' if k=='ko' else k.lower()+'/')+'watch/'+i+'/'
+          def extract(s,k,i):
+              assert 'lang="'+k+'"' in s and 'rel="canonical" href="'+url(k,i)+'"' in s and '/embed/'+i in s
+              vals=[html.unescape(re.search(pattern,s,re.S)[1]).strip() for pattern in ['<h1[^>]*>(.*?)</h1>','<meta name="description" content="([^"]*)"']]
+              assert all(vals) and not any(re.search(r'ZXQ\d+QXZ|�',x) for x in vals)
+              return vals
+          def read(u):
+              with net.urlopen(u+'?check='+str(time.time_ns()),timeout=18) as res:
+                  assert res.status==200
+                  return res.read().decode('utf8')
+          def check(pair):
+              k,i=pair
+              try:
+                  u=url(k,i)
+                  expected=extract(Path(u[len(root):],'index.html').read_text(),k,i)
+                  assert extract(read(u),k,i)==expected
+                  return True
+              except Exception as e:
+                  print('Retry check',k,i,type(e).__name__)
+                  return False
+          todo=[(k,i) for i in sorted(recent) for k in langs]
+          print('Live QA',len(recent),'videos',len(todo),'localized URLs')
+          for n in range(3):
+              if n:
+                  if n==2:
+                      subprocess.run(['gh','api','--method','POST','repos/'+os.environ['GITHUB_REPOSITORY']+'/pages/builds'],stdout=subprocess.DEVNULL,check=False)
+                  time.sleep(30*n)
+              try:
+                  sitemap={u.findtext('{*}loc') for u in ET.fromstring(read(root+'sitemap.xml'))}
+                  assert all(url(k,i) in sitemap for k in langs for i in ids)
+              except Exception as e:
+                  print('Sitemap retry',type(e).__name__)
+                  continue
+              with futures.ThreadPoolExecutor(5) as pool:
+                  todo=[pair for pair,ok in zip(todo,pool.map(check,todo)) if not ok]
+              if not todo:break
+          else:raise RuntimeError('Unresolved translations or sitemap '+str(todo[:24]))
+          print('Verified all sitemap entries and live video checks')
           if not p['urlList']:sys.exit(0)
           import xml.etree.ElementTree as ET
           def locations(xml):
