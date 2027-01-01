@@ -65,12 +65,7 @@ jobs:
           from html.parser import HTMLParser
           db=Path('.github/languages.json')
           cache=json.loads(db.read_text()) if db.exists() else {}
-          initial=json.loads(r'''{"PyyxNsPQB8M":["싸이코패스게임 1화 | 그녀의 쪽지 (재업)","싸이코패스게임 1화 ‘그녀의 쪽지’ 다시 올려요! 그 쪽지엔 뭐가 적혀 있을까여? #싸이코패스게임 #그녀의쪽지 #유다TV"],"aLSU0tT_DOg":["@꿈의악마 구마팬영상!!..(약 7일동안 ) #구마#떡상기원#꿈의악마#구독부탁합니다#관리자님잘생겼어요","@꿈의악마 구마 팬영상이에여!! 일주일쯤 걸려서 드디어 올려요. 구마 좋아하는 분들 같이 봐여!"],"HPdT2tV7eLo":["@체시-chesi 님 팬영상… 힘들어… #체시 #팀나빠","체시님 팬영상입니다! 시청해 주셔서 감사합니다 ❤️ 🎵 음원/출처: 체시 님 (@체시-chesi ) 🎬 편집: Alight Motion #체시 #팬영상 #팀나빠 #alightmotion #팬아트 #그림"],"J9XkzpuaNl4":["체시님 야마다 퍼펙트 팬영상! 힘들었따.. (참고: 고앵2)","@체시-chesi 님 야마다 퍼펙트 팬영상이에여! 만들기 힘들었따.. 참고: 고앵2 #체시 #야마다퍼펙트"],"zFttQShqLWU":["새해복많이받으세요❤️❤️(간단한 트위닝)",""],"nxP1ydyi9oU":["요즘따라 벨키님이 그리고 싶네@벨키 (참고: 벨키님이 좋아하는 코디중 하나이다￼)","요즘따라 벨키님이 그리고 싶어서 벨키님이 좋아하는 코디 중 하나로 그려봤어여! 어떤가요? 🎨 #유다TV #벨키 #팀나빠 #팬아트 #그림쇼츠"],"mwaRv_YWQ6g":["처음에 날개없는거 눈 감아주세요ㅠㅠ(아이디어: 루아님)#바움쿠헨앤드롤","처음에 날개 없는 건 눈 감아주세요ㅠㅠ 루아님 아이디어로 바움쿠헨 앤드롤을 만들어봤어여! #유다TV #바움쿠헨앤드롤 #루아 #그림애니메이션 #쇼츠"],"UMvtNonaXSs":["안보이지만 벨키님이 훌라우프를 타면서 하고 있습니다(공이 좀 이상할수 있어요) @벨키","안 보이지만 벨키님이 훌라후프를 돌리고 있어여! 공이 좀 이상해 보일 수도 있어요ㅎㅎ #벨키 #훌라후프 #팬영상"],"ofo0UP1XOqI":["그냥만든 밥풀님 탄생설(팀나빠2권 샀어요. 야르하다.)","그냥 만들어본 밥풀님 탄생설이에여! 팀나빠 2권도 샀어요ㅎㅎ 야르하다. #팀나빠 #밥풀 #팬영상 #쇼츠"],"MaGAVK2_VUw":["메리크리스마스~~ 그림으로 만든 짧은 트위닝 애니메이션","메리 크리스마스~~! 그림을 움직여서 짧은 크리스마스 트위닝 애니메이션을 만들어봤어여. #크리스마스 #트위닝 #애니메이션 #쇼츠"],"4_p8l_LtTzI":["나빠 종합병원(@멜로우TV )","팀나빠 종합병원, 이번엔 제 그림으로 만나 봐여! 멜로우TV 나빠 종합병원 팬영상이에여! @멜로우TV #멜로우TV #팀나빠 #팬영상 #쇼츠"],"xsATfjv8TnU":["멜님: 이거 좀 도와조!!!!!!(@멜로우TV )","멜로우님을 그려서 짧은 팬 애니메이션을 만들었어여! “이거 좀 도와조!!!!!!” 멜님은 대체 무슨 일이에여 ㅋㅋㅋ @멜로우TV #멜로우TV #팬영상"],"ElleQwexJDA":["이다님 팬아트 대회 | 촛불 공중부양은 눈 감아주세요ㅠㅠ @이다_팬앝대회","이다님 팬아트 대회 그림이에여! 촛불이 왜 공중에 떠 있냐구여… 그건 눈 감아주세여 ㅠㅠ @이다_팬앝대회 #팬아트 #팬아트대회"],"uKU2-1RrT30":["팬앝대회 참가!@팬앝대회연_치이요 #구독부탁합니다","팬아트 대회에 참가했어여! 제가 그린 그림 어때여? @팬앝대회연_치이요 #팬아트 #팬아트대회"],"P8-i1hyQNv0":["저 이번에 그림체 좀 바꿨어요.어때요?(반응좋으면 풀버전 ㄱㄱ)#빨간내복야코","빨간내복야코를 이번엔 조금 다른 그림체로 그려봤어여! 예전 그림체랑 어디가 제일 달라 보이나여? 반응 좋으면 풀버전 ㄱㄱ #빨간내복야코 #팬아트"],"G1D3CbcxxFs":["찌추님으로 플레이리스트(1) @Chichu_n2b","찌추님으로 만든 플레이리스트 1탄이에여! 다음엔 어떤 노래가 어울릴까여? @Chichu_n2b #찌추 #플레이리스트"],"GjZObatr85Y":["아무도 페콜 안 해주면… 정말 부끄러울 거야ㅠㅠ (멘션 꼭!)","저랑 페콜하실 분 있나여…? 아무도 안 하면 진짜 부끄러울 것 같아여 ㅠㅠ 참여하실 때 유다TV 멘션 꼭 부탁드려여! #페콜"],"wtYGAKkNwZc":["손그림 그려봤어여! 더 그릴까요?","이번엔 손그림이에여! 다음에도 손으로 그린 그림 올려볼까여? #손그림 #그림"],"pOL_sFwIaBQ":["찌추님과 페콜!(@Chichu_n2b )","찌추님 좋아하는 분들, 제가 그린 페콜도 보고 가세여! 찌추님이랑 페콜했어여! 어떤 장면이 제일 맘에 드나여? @Chichu_n2b #찌추 #페콜"],"SdLoVKqaAgQ":["베이컨 잘나온듯?🥓#마피아게임#라챤#베이컨#구독부탁합니다","마피아게임 베이컨이에여 🥓 이번엔 베이컨이 꽤 잘 나온 것 같은데 어때여? #마피아게임 #라챤 #베이컨"],"LOUCEqP_og4":["[재업](출처:1_mokki) 현타 온다…..넘 밤티인데?","다시 올려봐여… 다시 보니까 왜 이렇게 밤티 같지 ㅠㅠ 출처: 1_mokki #팬영상 #영상편집 #유다TV"],"AMl8jiNmFmg":["도로시 팬영상 | 유다TV 첫 영상 리메이크! @DorothyGames","유다TV 첫 영상을 다시 만들어봤어여! 예전 버전이랑 비교하면 어디가 제일 달라 보이나여? 👀 #첫영상리메이크 #유다TV"],"EOL5vR2j160":["(🩸주의)@체시-chesi 🌸","🩸 표현 주의해주세여! 이번 쇼츠는 @체시-chesi 🌸 #체시 #팬영상 #유다TV"],"RV47XzdWQqs":["떡락해서 슬프다요ㅠㅠㅠㅠㅠ(@멜로우TV )","이번엔 @멜로우TV 영상이에여. 떡락해서 좀 슬프다요ㅠㅠ #멜로우TV #팬영상 #유다TV"],"C9UrlSyCLqk":["수험생들 화이팅하세요!❤️❤️","수험생분들한테 보내는 짧은 응원이에여. 다들 진짜 고생 많으셨어요! ❤️ #수험생 #응원 #유다TV"],"drPpuxlyxuQ":["유다TV Q&A | 어우 렉 걸려… 질문은 댓글에 적어주세요","어우 렉 걸려여… 그래도 Q&A 질문은 받아요! 궁금했던 거 댓글에 남겨주세여. #QnA #유다TV"],"MCUfwZQD77A":["200명감사해요!! 풀버전 장착하겠습니다 많관부!","유다TV 200명 감사해여!! 풀버전도 기대해주세여 ❤️ #유다TV #감사영상"],"hMCE6cacpJ8":["다 했으니 그림이나 쳐1그릴게여","할 거 다 했으니 이제 그림 그릴 시간이에여. 그림이나 그릴게여 ㅎㅎ #그림 #유다TV"],"1uBoRcRmYKc":["다음주 너무 스케줄이 빡빡해여. 이거 만들고 빨리 그려야지","다음 주 스케줄이 빡빡해서 후다닥 만들었어여. 이제 그림 그리러 갑니다! #그림 #영상편집 #유다TV"],"dVaBpIvW9Sg":["가챠 처음한건데 어때요?(찌추 참고)","가챠 처음 해봤어여! 찌추 참고해서 만들어봤는데 어때요? #가챠 #찌추 #유다TV"],"ZHQt6mQqNLw":["싸이코패스게임 1화 예고 | 곧 완성돼요!ㅠㅠ","싸이코패스게임 1화 완성이 얼마 안 남았어여! 본편 전에 살짝 올려봐요 ㅠㅠ #싸이코패스게임 #예고편 #유다TV"],"4lHAo10Q8nU":["이시간에 볼려나?암튼 토릭올 트릭!!!!#할로윈","트릭 오어 트릿! 유다TV 할로윈 쇼츠예여. 이 시간에도 보는 분 있나여? 🎃"],"rs-LcUeCmlk":["🩸주의 (1일1영 못하는 이유는 게시글에)","🩸 표현 주의해주세여! 요즘 매일 영상을 못 올리는 이유는 채널 게시글에 써뒀어여. #유다TV #쇼츠"],"q8xOPk6eJOM":["1일1영 못해서 미안해여! 오뎅들ㅠㅠ#44교시생존수업#","오뎅들 기다려줘서 고마워여! 이번엔 44교시 생존수업 영상 들고 왔어요."],"6SA8wxJC6jI":["@10Btenb 님 한번더 우려먹기#10b#구독부탁합니다","@10Btenb 님으로 한 번 더 만들어봤어여. 또 우려먹기지만 재밌게 봐주세여! #10B"],"VU6oBj9_wC4":["배경은 그대로 붙였어요!#핀터레스트","이번 영상은 배경을 그대로 붙여서 만들어봤어여. 배경은 핀터레스트에서 봤어요."],"w8ioDHjQI68":["(🩸주의)@샤라_TV 과 페콜","@샤라_TV 와 함께한 페콜이에여! 🩸 표현이 있으니 보기 전에 참고해주세여. #페콜"],"N0ve2rsrev4":["찌추님 레빗홀 카드! @Chichu_n2b #레빗홀","@Chichu_n2b 님 레빗홀 카드예여! 레빗홀 좋아하는 분들 같이 봐요. #찌추 #레빗홀"],"uTURwvc_arA":["(🩸주의!) 싸이코패스게임 퍼플. ??: 먹물흘리면 어떡해!!","싸이코패스게임 퍼플 등장! “먹물 흘리면 어떡해!!” 🩸 표현 주의해주세여. #싸이코패스게임 #퍼플 #유다TV"],"luHPTgDdowE":["@루나레_lunared 페콜!#구독부탁합니다","@루나레_lunared 님과 페콜했어여! 이번 페콜은 어떻게 나왔나 봐주세여. #페콜"],"fn6KXoFuLoI":["@준브레드 전시중독 맛보기#준브레드#전시중독#구독부탁합니다","@준브레드 전시중독 맛보기예여! 짧게 먼저 보여드릴게요. #준브레드 #전시중독"],"CAwdnKwYV5w":["다메다메✖️처형박수=? 구독부탁합니다#다메다메#처형박수","다메다메랑 처형박수를 합치면 어떻게 될까여? 두 개를 같이 넣어봤어여 ✖️ #다메다메 #처형박수"],"IcCYwkdsHwk":["치이카와 세이렌그려봄!#저퀄#치이카와#세이렌#수녀님께참회를","치이카와 세이렌을 그려봤어여! ‘수녀님께 참회를’이랑 같이 봐주세여. #치이카와 #세이렌"],"JOQufIZpXes":["10b님 오심!) 10b님의 우노^^(자막포기)","10B 우노 영상이에여! 자막은… 포기했어여 ㅋㅋ @10Btenb #10B #우노"],"WeRNLabSJ2o":["마겜 올려봄#마피아게임#유기사#lastdance","기타 알림 있음"],"aL_yBYeK8qI":["둘다 자캐가 맞긴해(넘 날먹인가?…)#날먹#자캐#구독부탁합니다","둘 다 제 자캐 맞아여 ㅎㅎ 두 캐릭터 중 어느 쪽이 더 취향인가여? #자캐"],"N8mWmdc7CEQ":["얀데레 캐릭터#얀데레#구독부탁합니다","이번엔 얀데레 캐릭터예여! 어떤 느낌인지 봐주세여. #얀데레"],"DUGXA8fiV7A":["첫인상때 제일 안좋았던 멤버는?#고고프렌즈#모찌엘#백현# #구독부탁합니다","고고프렌즈 멤버들 첫인상 기억나여? 모찌엘이랑 백현, 처음 봤을 때 어땠어여?"],"7zTcNAr37HY":["구마 풀버전올리고 있으니 많관부!🌈#구마#꿈의악마","구마 팬영상 풀버전 올리기 전에 살짝 보여드려여 🌈 @꿈의악마 #구마 #꿈의악마"],"Lf58BRBm88w":["채색에속지말자!#날먹#구독부탁합니다","채색에 속지 마세여! 색부터 보게 되는지 한번 봐봐여 ㅎㅎ"],"SJdOi-CfJjU":["@체시-chesi 님 기묘한편의점!#팀나빠#전생사과(글씨: 체시님)","@체시-chesi 님의 기묘한 편의점이에여! 글씨는 체시님이 쓰셨어요. #팀나빠 #전생사과 #기묘한편의점"],"goDM7OTTVTM":["최애 유튜버들 한 그림에 합치기! 누가 보이나여?","제가 좋아하는 유튜버들을 한 그림에 합쳐봤어여! 누가 보이나여? #팬아트 #그림 #유다TV"],"J2AU0wG6FUI":["이번에 손그림 그렸는데 어때염?#고세구#고양이가세상을구한다#이파리#이세계아이돌","고세구 손그림 그려봤어염! ‘고양이가 세상을 구한다’ 좋아하는 이파리들 어때여? #고세구 #손그림"],"sibwz7hnsus":["오랜만에 제 자캐 그려봤어여! | 자캐 그리기","오랜만에 제 자캐 들고 왔어여! 제가 만든 캐릭터를 다시 그리니까 반갑네여 ㅎㅎ #자캐 #캐릭터그리기"],"xowtH43DQGs":["친구가 되고싶었을뿐인데!#44교시생존수업","44교시 생존수업으로 만든 ‘친구가 되고 싶었을 뿐인데!’예여. 친구가 되고 싶었던 마음을 담아봤어요. #44교시생존수업"],"PzGQsCctO4k":["친구가 되고싶었을뿐인데!#44교시생존수업","‘친구가 되고 싶었을 뿐인데!’ 44교시 생존수업 영상이에여. 같은 제목의 다른 편도 채널에 있어요! #44교시생존수업"],"Ry3YtiW4nDg":["44교시 생존수업 | 친구가 되고 싶었을 뿐인데! (4)","44교시 생존수업 ‘친구가 되고 싶었을 뿐인데!’ 4편이에여. 3편 다음 이야기로 이어서 봐주세여! #44교시생존수업"],"BrI1uQWYkfg":["친구가 되고 싶었을 뿐인데!(3)#44교시생존수업","44교시 생존수업 ‘친구가 되고 싶었을 뿐인데!’ 3편이에여. 2편에 이어서 봐주세여! #44교시생존수업"],"JFppAkNUjcc":["친구가 되고싶었을뿐인데!(2)#44교시생존수업","‘친구가 되고 싶었을 뿐인데!’ 2편 왔어여! 44교시 생존수업 1편 다음 이야기예요. #44교시생존수업"],"GTmDUacUFnw":["친구가 되고싶었을뿐인데!(1)#44교시생존수업","44교시 생존수업 ‘친구가 되고 싶었을 뿐인데!’ 1편이에여. 여기서부터 봐주세여! #44교시생존수업"],"BtxhlwwlxN8":["체육이의 머리 다듬기^^#44교시생존수업","44교시 생존수업 체육이 머리 다듬어봤어여^^ 어떤 머리가 더 어울리나여? #44교시생존수업"],"L4IysBDRqA8":["햄보카도님 팬아트입니다! 사랑합니다! #햄보카도 #팬아트","햄보카도님 팬아트 그렸어여!! 좋아하는 마음 듬뿍 담아봤어요 ❤️ #팬아트"],"sZ_-5K5-TP8":["퓨바와쉐밀이 체스!#퓨바#쉐밀#쿠키런킹덤#다메다메","쿠키런 킹덤 퓨바랑 쉐밀이 체스를 두면? 다메다메랑 같이 봐주세여! #쿠키런킹덤"],"6t85TwXWy_c":["루크부분잘나온듯?#마피아게임#유기사#세라#루크","유기사 마피아게임 세라랑 루크예여! 이번엔 루크 부분이 특히 잘 나온 것 같은데 어때여? #마피아게임"],"BabGuFQOfv0":["혜요❤️루트#혜요#권루트#리즘아도와줘","혜요랑 권루트 조합이에여 ❤️ 둘이 같이 있는 모습 어때여?"],"_sYPUSHVfcU":["홍챠고백!#꽥#홍챠#슈아#당찬#구독해주세여","홍챠 고백하는 날! 슈아랑 당찬도 같이 봐주세여. 꽥! #홍챠 #꽥 #슈아 #당찬"],"yoFE2NVsdk8":["우리는 핑크가 어울려!💗(히어로 동물즈) #구독부탁합니다","히어로 동물즈는 핑크가 어울려여! 💗 핑크 조합 어때요? #히어로동물즈"],"mZvFHiCI0Lw":["쪽팔려게임! #avvy#쪽팔려게임#네이버웹툰#리즘이이뻐요#관리자님잘생겼어요#구독부탁합니다","네이버웹툰 ‘쪽팔려게임’으로 만든 영상이에여! #쪽팔려게임 #avvy"],"raDeru9eCyQ":["보건❤️체육이 ‘진짜’ 사람만들기! #사생수#44교시생존수업#리즘아도와줘#관리자님추천뜨게해주세요","44교시 생존수업 보건이랑 체육이를 ‘진짜’ 사람으로 만들면 어떨까여? ❤️ #44교시생존수업"],"RS2Z7BERMQQ":["미쿠로 플레이리스트!!🩵🩵#하츠네미쿠 #어서오지마세요#미무카와나이스트라이","하츠네 미쿠로 플레이리스트 만들어봤어여! ‘어서 오지 마세요’랑 ‘미무카와 나이스 트라이’ 🩵 #하츠네미쿠"],"JJ7jDIJpozQ":["주문하신 보건쌤 나왔습니다!! 아! 체육쌤은 서비스!!❤️❤️#44교시생존수업#관리자님추천뜨게해주세요#리즘아띄워줘#얼모# #그림 #구독부탁합니다","주문하신 44교시 생존수업 보건쌤 그림 나왔어여! 체육쌤은 서비스예요 ❤️ #44교시생존수업"],"GgZfakDy_FA":["사생수그냥 그리고 싶었음#사생수#44교시생존수업#과학괴물#리즘아띄워줘#관리자님이거추천어때요","오늘은 44교시 생존수업 과학괴물이 그리고 싶었어여. 그래서 그려봤습니다! #44교시생존수업"],"TJHyrB0RXHg":["월수님의 목수님으로 팬아트!!(목수님 가면 못해먹겠어요)#목수#월수#관리자님추천뜨게해주세요#리즘아띄워줘","월수님의 목수님 팬아트예여! 가면 그리기가 진짜 쉽지 않네여 ㅎㅎ #월수 #팬아트"],"efQBQIdaoeM":["유기사 마피아게임 | 세라로 Run Rabbit! 마겜 또 왔어여!! #유피아게임","유기사 마피아게임 또 왔어여! 이번 유피아게임 팬영상은 세라로 만든 Run Rabbit이에여. #마피아게임 #유피아게임"],"zhE6VLKWH8s":["코루를 핸드폰에 가뒀다! (마겜이 넘 반응 좋아서..) #마피아게임#유기사#코루#관리자님추천뜨게해주세요#리즘아도와줘#관리자님이거추천어때요","기타 알림 있음"],"JIxdLkgUi4o":["저 날먹좀..#날먹#똥손#관리자님추천뜨게해주세요#리즘아띄워줘#구독과좋아요","오늘은 가볍게 하나 올려봐여 ㅎㅎ 유다TV 짧은 영상이에여!"],"n6eNGK-Ufic":["103님 팬아트!! #저는INFP입니다 #103","103님 팬아트 그렸어여!! ‘저는 INFP입니다’ 좋아하는 분들 같이 봐요. #팬아트"],"1WZEsquCw0o":["유피아게임 나왔습니다!!#유피아게임#마피아게임#유기사#구독과좋아요#관리자님이거추천어때요#디지털서커스","유기사 마피아게임, 이번엔 유피아게임이에여! #유피아게임 #디지털서커스"],"GKSVGCLrbH8":["갑자기 페인트통 챌린지!! 🎨 #얼모 #페인트통챌린지","갑자기 해보고 싶어서 페인트통 챌린지 해봤어여! 🎨 #페인트통챌린지"],"EWDJDZm-pMI":["우리 체시님에 대해서는요… | 체시 팬영상 #체시사랑합니다","우리 체시님에 대해서는요… 체시님 좋아하는 마음을 짧은 팬영상에 담아봤어여! #체시 #팬영상"],"7wzyDz6VxcI":["나는 오늘 찌그러진 슬라임이 될끄야!!!(음원:행복한피자빵)#알고리즘떠라#관리자님이거추천어때요#추천추천","오늘은 찌그러진 슬라임이 될 거예여!!! 음원은 행복한피자빵이에요. #슬라임"],"Wf75dR7H4zc":["Subak님의 리믹스!!#리믹스#관리자님추천뜨게해주세요#알고리즘예뻐요","Subak님의 리믹스로 만든 영상이에여! 리믹스 버전도 같이 들어봐여. #리믹스"],"0Uz_iW8lfe4":["난 똥손으로 태어나!!(박자안맞음주의)(+내목소리추가)#얼모#알고리즘떠라#추천추천추천추천추천추천추천추천추천추천","‘난 똥손으로 태어나!!’에 제 목소리도 넣어봤어여. 박자가 살짝 안 맞아도 들어주세여 ㅎㅎ"],"R0zM4uuhZHU":["내자캐와 애완동물(실제아님)과 함께하는“난 너의 불행을 바라지 않아”챌린지!!#관리자님잘생겼어요#구독해주세요 #anime #얼모","제 자캐랑 상상 속 애완동물로 ‘난 너의 불행을 바라지 않아’ 챌린지 해봤어여! #자캐"],"uJ6GHj3zCac":["10b면접볼때 그 영상을 참고했습니다!!#10B#가희실격#관리자님잘생겼어요#추천추천추천추천추천추천추천추천추천추천추천추천추천추천추천추천추천추천추천추천","10B 면접 볼 때 그 영상을 참고해서 만든 ‘가희실격’이에여! #가희실격"],"Q3Uy9gghCWA":["요유즈와 페콜!!#체셔#팀나빠#멜로우","요유즈와 페콜했어여!! 체셔랑 팀나빠, 멜로우 좋아하는 분들 같이 봐요. #요유즈 #체셔 #페콜"],"sZP442gx3dg":["꿈의 악마 마지막 아이돌 챌린지 참가합니다!!#꿈의악마#마지막아이돌","꿈의악마님 마지막 아이돌 챌린지에 저도 참여했어여! 🌈 #꿈의악마 #마지막아이돌"],"vYo18DwP-tU":["내 자캐로 떨어지는 밈 그리기!(박자 안 맞음 주의) (참고, 음원: 체시) #떨어지는 밈#유행지남","제 자캐로 떨어지는 밈 그려봤어여! 참고 영상이랑 음원은 체시님 거예요. 박자 살짝 안 맞음 주의! #자캐"],"8Llh8w-r6ec":["집사TV 뮤지컬 강추!! 이거 하느라 손이 아픕니다😢 #료미 #천사와악마 (음원: 유해나)","집사TV 뮤지컬 ‘천사와 악마’ 강추해여!! 이거 만드느라 손이 아팠어여 😢 음원은 유해나님이에요. #집사TV뮤지컬"],"wA81NIBhf6M":["베리티인데 좀 무서울수 있어요😅 #베리티","이번엔 베리티예여! 좀 무서울 수 있으니까 보기 전에 참고해주세여 😅 #베리티"],"kWNDD2_tzCI":["체시님 4화 팬영상! #팀나빠 #체시 #노려라 백점만점을","체시님 4화 팬영상 만들었어여! 「노려라 백점만점을」 좋아하는 분들, 제가 그린 팀나빠 팬영상도 같이 봐요. #팀나빠 #체시"],"adXcv3hcKgA":["첫영상입니다! #도로시 팬영상#어느쪽으로 할거야?","유다TV 첫 영상이에여! 도로시 팬영상으로 ‘어느 쪽으로 할 거야?’를 만들어봤어요. #도로시 #팬영상"]}''')
           descs={i:v for i,v in cache.get('descriptions',{}).items() if i in videos}
-          for i,(t,s) in initial.items():
-              if i in videos:
-                  descs.setdefault(i,s)
-                  if not s:descs[i]=descs[i] or ''
           cid='UCsY5k6ZIEagKSTnsCZP4ULA'
           try:
               feed=ET.fromstring(http.urlopen('https://www.youtube.com/feeds/videos.xml?channel_id='+cid,timeout=15).read())
@@ -78,7 +73,7 @@ jobs:
                   i=e.findtext('{*}videoId')
                   if i in videos and e.findtext('{*}channelId')==cid:
                       descs[i]=e.findtext('.//{*}description') or ''
-          except OSError: pass
+          except (OSError,ET.ParseError): pass
           def metadata(i):
               try:
                   with http.urlopen('https://www.youtube.com/watch?v='+i,timeout=10) as stream:
@@ -88,7 +83,7 @@ jobs:
                       descs[i]=data.get('shortDescription','')
               except Exception: pass
           with concurrent.futures.ThreadPoolExecutor(4) as pool:
-              list(pool.map(metadata,[i for i in videos if i not in descs]))
+              list(pool.map(metadata,[i for i in videos if i not in descs or (i in cache.get('titles',{}) and cache['titles'][i][0]!=videos[i][0])]))
           print('Public descriptions retrieved',len(descs),'nonempty',sum(bool(x) for x in descs.values()),flush=True)
           class Profile(HTMLParser):
               def __init__(self):
@@ -110,10 +105,12 @@ jobs:
               p.feed(file.read_text())
               assert p.pic.startswith('/assets/') and len(p.lines)>1,file
               profiles[file.parent.name]=(p.pic,p.lines)
+          summaries={"en":["After losing her hair during cancer treatment, Yuda meets Color Slime. It becomes her green hair and changes with her feelings. At the castle, Mono offers to take away both joy and sadness. Yuda chooses to keep her colors.","Toni is a white rabbit training at the Moon Rabbit Post Office. He goes through the door to the soft world with Yuda and stands by her when danger comes.","Color Slime changes color and texture with Yuda’s feelings. It can turn into green hair, a shield, a bridge, a cloud or a comb.","Mono waits in the castle and whispers an offer to erase joy along with sorrow. Yuda refuses. Which color of your heart would you keep?"],"ja":["がんの治療で髪を失ったユダのもとに、カラースライムがやってきます。気持ちで色の変わる緑の髪になってくれました。お城でモノに喜びも悲しみも消せると言われても、ユダは心の色を守ります。","月うさぎ郵便局で配達を学ぶ白うさぎのトニ。ユダと一緒にやわらかな世界への扉をくぐり、危ないときもそばで守ります。","ユダの気持ちに合わせて色も手触りも変わります。緑の髪にも、盾や橋、雲、くしにもなれます。","お城で待つモノは、悲しみも喜びも消してあげるとささやきます。ユダは断りました。あなたが守りたい心の色は？"],"zh-Hans":["尤达在治疗癌症时失去了头发。彩色史莱姆变成了她随心情变色的绿发。在城堡里，莫诺说可以抹去悲伤和快乐，尤达决定守住内心的色彩。","托尼是月兔邮局的见习邮递员。这只白兔陪尤达推开通往柔软世界的门，遇到危险也守在她身边。","彩色史莱姆的颜色和触感随着尤达的心情变化。它能变成绿发、盾牌、桥、云或梳子。","莫诺在城堡里轻声说，可以让快乐和悲伤一起消失。尤达拒绝了。你最想留住心中的哪种颜色？"],"zh-Hant":["尤達在治療癌症時失去了頭髮。彩色史萊姆變成了她隨心情變色的綠髮。在城堡裡，莫諾說可以抹去悲傷和快樂，尤達決定守住內心的色彩。","托尼是月兔郵局的見習郵差。這隻白兔陪尤達推開通往柔軟世界的門，遇到危險也守在她身邊。","彩色史萊姆的顏色和觸感隨著尤達的心情改變。它能變成綠髮、盾牌、橋、雲或梳子。","莫諾在城堡裡輕聲說，可以讓快樂和悲傷一起消失。尤達拒絕了。你最想留住心中的哪種顏色？"],"es":["Yuda perdió el pelo durante el tratamiento contra el cáncer. Color Slime se convirtió en su melena verde, que cambia con sus emociones. En el castillo, Yuda decide conservar sus colores aunque Mono le ofrece borrar la tristeza junto con la alegría.","Toni es un conejo blanco que aprende a repartir cartas en el correo de la Luna. Cruza con Yuda la puerta al mundo blandito y la protege del peligro.","Cambia de color y textura según lo que siente Yuda. Se transforma en pelo verde, escudo, puente, nube o peine.","En el castillo, Mono susurra que puede borrar la alegría y la tristeza. Yuda dice que no. ¿Qué color guardarías en tu corazón?"],"pt-BR":["Yuda perdeu o cabelo durante o tratamento contra o câncer. Color Slime virou seu cabelo verde, que muda com as emoções. No castelo, Mono oferece apagar a alegria e a tristeza. Yuda decide manter suas cores.","Toni é um coelho branco que aprende a entregar cartas no correio da Lua. Ele atravessa a porta do mundo macio com Yuda e a protege do perigo.","Muda de cor e textura conforme as emoções de Yuda. Pode virar cabelo verde, escudo, ponte, nuvem ou pente.","No castelo, Mono sussurra que pode apagar a alegria e a tristeza. Yuda recusa. Que cor você guardaria no coração?"],"vi":["Yuda mất tóc khi điều trị ung thư. Color Slime trở thành mái tóc xanh lá đổi màu theo cảm xúc của cô bé. Trong lâu đài, Mono đề nghị xóa cả niềm vui lẫn nỗi buồn. Yuda chọn giữ sắc màu trong tim.","Toni là chú thỏ trắng học việc ở bưu điện Thỏ Trăng. Toni cùng Yuda bước qua cánh cửa vào thế giới mềm mại và bảo vệ bạn khi gặp nguy hiểm.","Màu sắc và kết cấu thay đổi theo cảm xúc của Yuda. Slime có thể biến thành tóc xanh lá, khiên, cầu, mây hoặc lược.","Trong lâu đài, Mono thì thầm rằng có thể xóa cả niềm vui và nỗi buồn. Yuda từ chối. Bạn muốn giữ màu nào trong tim?"],"id":["Yuda kehilangan rambut saat menjalani pengobatan kanker. Color Slime menjadi rambut hijaunya yang berubah sesuai perasaan. Di kastel, Mono menawarkan untuk menghapus suka dan duka. Yuda memilih menjaga warna hatinya.","Toni adalah kelinci putih yang belajar mengantar surat di kantor pos Kelinci Bulan. Toni menemani Yuda memasuki dunia lembut dan melindunginya dari bahaya.","Warna dan teksturnya mengikuti perasaan Yuda. Ia bisa menjadi rambut hijau, perisai, jembatan, awan, atau sisir.","Di kastel, Mono berbisik bahwa ia bisa menghapus suka dan duka. Yuda menolak. Warna apa yang ingin kamu simpan di hati?"],"th":["ยูดาสูญเสียผมระหว่างรักษามะเร็ง คัลเลอร์สไลม์กลายเป็นผมสีเขียวที่เปลี่ยนตามอารมณ์ของเธอ ในปราสาท โมโนเสนอให้ลบทั้งสุขและเศร้า แต่ยูดาเลือกเก็บสีสันในใจไว้","โทนีเป็นกระต่ายขาวฝึกส่งจดหมายที่ไปรษณีย์กระต่ายจันทร์ โทนีผ่านประตูสู่โลกนุ่มนิ่มไปกับยูดาและคอยปกป้องเธอ","สีและเนื้อสัมผัสเปลี่ยนตามความรู้สึกของยูดา แปลงเป็นผมสีเขียว โล่ สะพาน เมฆ หรือหวีได้","โมโนกระซิบในปราสาทว่าลบได้ทั้งสุขและเศร้า ยูดาปฏิเสธ แล้วคุณอยากเก็บสีอะไรไว้ในใจ"],"ru":["Во время лечения рака Юда потеряла волосы. Цветной слайм стал её зелёными волосами, меняющими цвет вместе с настроением. В замке Моно предлагает стереть и радость, и грусть. Юда решает сохранить свои краски.","Тони — белый кролик, который учится разносить письма на почте Лунного кролика. Он идёт с Юдой в мягкий мир и защищает её от опасности.","Цвет и текстура слайма зависят от настроения Юды. Он превращается в зелёные волосы, щит, мост, облако или расчёску.","В замке Моно шепчет, что может стереть и радость, и грусть. Юда отказывается. Какой цвет ты сохранишь в сердце?"]}
           names={a:b for a,b,c in cast}
           def parts(d):
               return [s.strip() for s in re.split(r'(\n|https?://\S+|[@#]\S+|요유즈|유다TV|오니클로버)',d) if s.strip()]
-          titles={i:initial.get(i,[v[0]])[0] for i,v in videos.items()}
+          past=cache.get('titles',{})
+          titles={i:past[i][1] if i in past and past[i][0]==v[0] else v[0] for i,v in videos.items()}
           texts={x for t in titles.values() for x in parts(t)}|{x for pic,lines in profiles.values() for x in lines}|{x for v in descs.values() for x in parts(v)}
           def source(x):
               if x in ('요유즈','유다TV','오니클로버') or x.startswith(('#','@','http')):return None
@@ -176,7 +173,21 @@ jobs:
                   original=file.read_text()
                   if folder=='watch' and '<a class="go"' in original:
                       i=file.parent.name
-                      original=replace(original,'description','<a class="go"','<p>'+esc(descs.get(i,''))+'</p>')
+                      title=titles[i]
+                      description=descs.get(i) or title+' | '+brand
+                      full=esc(title+' | '+brand.split(' · ')[-1])
+                      original=re.sub('<title>.*?</title>',lambda m:'<title>'+full+'</title>',original,flags=re.S)
+                      original=re.sub('<h1>.*?</h1>',lambda m:'<h1>'+esc(title)+'</h1>',original,flags=re.S)
+                      original=re.sub('(<iframe [^>]*title=")[^"]*',lambda m:m[1]+esc(title),original)
+                      for key,value in [('description',esc(description[:300])),('og:description',esc(description[:300])),('og:title',full)]:
+                          original=re.sub('((?:name|property)="'+key+'" content=")[^"]*',lambda m:m[1]+value,original)
+                      def correct(m):
+                          obj=json.loads(m[2])
+                          if obj.get('@type')=='VideoObject':
+                              obj.update(name=title,description=description,inLanguage='ko')
+                          return m[1]+json.dumps(obj,ensure_ascii=False).replace('<',r'\u003c')+'</script>'
+                      original=re.sub(r'(<script type="application/ld\+json">)(.*?)</script>',correct,original,flags=re.S)
+                      original=replace(original,'description','<a class="go"','<p style="white-space:pre-line">'+esc(description)+'</p>')
                   if '<footer' in original:
                       original=replace(original,'locales','</head>',meta)
                       file.write_text(replace(original,'locale-menu','<footer','<nav style="display:block;position:static;line-height:2.5;text-align:center;flex-wrap:wrap;height:auto">'+nav+'</nav>'))
@@ -193,27 +204,51 @@ jobs:
                   if file.parent.name not in videos and 'data-auto-localized' in file.read_text():file.unlink()
               people=''
               for slug,(pic,lines) in profiles.items():
-                  label=names.get(slug,tr(lines[0]))
+                  label=names.get(slug,slug.replace('_',' ').replace('-',' ').title()+' · '+lines[0] if not re.fullmatch('m[0-9]+',slug) else tr(lines[0]))
                   path='characters/'+slug+'/'
                   people+=f'<a href="{urls[lang]+path}"><img loading="lazy" alt="" src="{pic}">{esc(label)}</a>'
                   paragraphs=''.join('<p>'+esc(tr(x))+'</p>' for x in lines[1:])
-                  detail(path,label,tr(lines[1]),pic,f'<img src="{pic}" alt="{esc(label)}"><small lang="ko">{esc(lines[0])}</small>'+paragraphs,{'@type':'ProfilePage','mainEntity':{'@type':'Thing','name':label,'image':base+pic}})
+                  summary=tr(lines[1])
+                  if slug in names:
+                      summary=summaries[lang][list(names).index(slug)]
+                      paragraphs='<p>'+esc(summary)+'</p>'
+                      for asset in re.findall(r'<figure>\s*<img [^>]*src="(/assets/[^"]+)"',Path('characters',slug,'index.html').read_text()):
+                          paragraphs+='<img loading="lazy" alt="'+esc(label)+'" src="'+esc(asset)+'">'
+                  detail(path,label,summary,pic,f'<img src="{pic}" alt="{esc(label)}"><small lang="ko">{esc(lines[0])}</small>'+paragraphs,{'@type':'ProfilePage','mainEntity':{'@type':'Thing','name':label,'image':base+pic}})
               items=[]
               for i,(t,d,l) in videos.items():
                   assert re.fullmatch('[A-Za-z0-9_-]{11}',i)
                   path='watch/'+i+'/'
                   pic='https://i.ytimg.com/vi/'+i+'/hqdefault.jpg'
                   title=' '.join(tr(x) for x in parts(titles[i])) or t
+                  if lang=='en' and not re.search('[가-힣ぁ-ヿ一-鿿]',t) and '@' not in titles[i] and not t.startswith('#'):title=t
                   desc=' '.join(tr(x) for x in parts(descs.get(i,''))) or title+' · '+intro
                   yt='https://www.youtube.com/watch?v='+i
-                  body=f'<img src="{pic}" alt=""><p><time>{esc(d)}</time> {esc(l)} · <a href="{yt}">{watch} ↗</a></p><p>{esc(desc)}</p><small dir="auto">{esc(titles[i])}</small>'
-                  detail(path,title,desc,pic,body,{'@type':'VideoObject','uploadDate':d,'thumbnailUrl':pic,'sameAs':yt,'embedUrl':'https://www.youtube.com/embed/'+i})
+                  body=f'<iframe title="{esc(title)}" src="https://www.youtube-nocookie.com/embed/{i}" loading="lazy" style="border:0;width:100%;aspect-ratio:16/9;border-radius:18px" allowfullscreen></iframe><p><time>{esc(d)}</time> {esc(l)} · <a href="{yt}">{watch} ↗</a></p><p>{esc(desc)}</p><small dir="auto">{esc(titles[i])}</small>'
+                  detail(path,title,desc,pic,body,{'@type':'VideoObject','uploadDate':d,'thumbnailUrl':pic,'sameAs':yt,'embedUrl':'https://www.youtube-nocookie.com/embed/'+i})
                   items.append(f'<a href="{urls[lang]+path}"><img loading="lazy" alt="" src="{pic}"><time>{esc(d)}</time><br>{esc(title)}</a>')
               cards=''.join(items[:6])
               detail('videos.html',latest,intro,logo,'<article>'+''.join(items)+'</article>',{'@type':'CollectionPage'})
               schema=json.dumps({'@context':'https://schema.org','@type':'WebPage','url':urls[lang],'inLanguage':lang,'name':brand+' | '+official,'description':intro,'isPartOf':{'@id':base+'/#website'}},ensure_ascii=False)
               target.write_text(f'''<!doctype html><html lang="{lang}" data-auto-localized><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{brand} | {official}</title><meta name="description" content="{esc(intro)}"><link rel="canonical" href="{urls[lang]}">{alternates}<link rel="icon" href="{logo}"><meta property="og:title" content="{brand} | {official}"><meta property="og:description" content="{esc(intro)}"><meta property="og:url" content="{urls[lang]}"><meta property="og:image" content="{base+logo}"><script type="application/ld+json">{schema}</script><style>{css}</style></head>
           <body><nav>{links}</nav><main><header><img src="{logo}" alt=""><div>{official}</div><h1>{brand}</h1><p>{intro}</p><a href="https://www.youtube.com/@{handle}">{watch} ↗</a></header><h2 id="cast">{characters}</h2><p>{story}</p><section>{people}</section><h2><a href="{urls[lang]}videos.html">{latest} →</a></h2><article>{cards}</article></main><footer><a href="/">{brand} · 한국어</a></footer></body></html>''')
+          listing=Path('videos.html')
+          doc=listing.read_text()
+          meta,nav=alternate('videos.html')
+          if '<footer' in doc:
+              doc=replace(doc,'locales','</head>',meta)
+              listing.write_text(replace(doc,'locale-menu','<footer','<nav style="display:block;text-align:center;line-height:2.4">'+nav+'</nav>'))
+          for langrow in rows:
+              rootdir=Path(langrow[0].lower())
+              assert {p.parent.name for p in rootdir.glob('watch/*/index.html')}==set(videos)
+              assert {p.parent.name for p in rootdir.glob('characters/*/index.html')}==set(profiles)
+              for p in rootdir.rglob('index.html'):
+                  doc=p.read_text()
+                  assert doc.count('rel="alternate" hreflang=')==12,p
+                  assert 'href="https://'+host+'/' in doc
+                  assert '<h1></h1>' not in doc
+                  json.loads(doc.split('application/ld+json">',1)[1].split('</script>')[0])
+          print('Checked per language',len(videos),'videos',len(profiles),'profiles',len(descs),'description records')
           state=Path('.github/search-state.json')
           previous=json.loads(state.read_text()) if state.exists() else {}
           today=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date().isoformat()
@@ -247,7 +282,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- .github/languages.json characters watch index.html sitemap.xml bc935ba847944db7ad9a7190edb017c6.txt en ja zh-hans zh-hant es pt-br vi id th ru
+          git add -A -- .github/languages.json characters watch videos.html index.html sitemap.xml bc935ba847944db7ad9a7190edb017c6.txt en ja zh-hans zh-hant es pt-br vi id th ru
           if ! git diff --cached --quiet; then
             git commit -m "Update translated landing pages and sitemap"
             git push origin HEAD:main
