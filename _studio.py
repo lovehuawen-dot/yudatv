@@ -224,6 +224,32 @@ html[data-view][data-studio=oni] main>header,html[data-view][data-studio=oni] .p
 #top .languageSlot:focus-within{outline:2px solid var(--tone)}
 #top .languageSlot .langPick{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
 @media(max-width:800px){#top .languageSlot{position:absolute;top:5px;right:10px;width:76px;height:36px;font-size:13px}}
+
+/* Language menus and reading rhythm */
+html[data-studio] .locales{display:block;text-align:center;margin:12px auto;max-width:960px;padding-inline:12px}
+html[data-studio] .locales summary{display:none}
+html[data-studio] .locales nav:has(a[lang]){display:flex!important;justify-content:center;flex-wrap:wrap!important;white-space:normal;position:static!important;height:auto!important;gap:2px;padding:8px 0!important;margin:auto;overflow:visible;background:transparent;box-shadow:none}
+html[data-studio] .locales nav a[lang]{margin:0;padding:0 8px;white-space:nowrap;letter-spacing:0}
+html[data-studio] .application{display:block;flex-basis:100%;margin:14px auto 0;padding:0 8px;font-size:13px;line-height:1.65;letter-spacing:0;color:#575860;text-align:center;text-wrap:balance}
+.application bdi{white-space:nowrap;font-variant-numeric:tabular-nums}
+html[data-studio] :is(h1,h2,h3){text-wrap:balance;overflow-wrap:anywhere}
+html[data-studio] :is(main p,article p,.clips span){text-wrap:pretty;overflow-wrap:anywhere}
+html[data-studio]:lang(ko) :is(h1,h2,h3,p,.clips span){word-break:keep-all;overflow-wrap:anywhere}
+html[data-studio]:is(:lang(ja),:lang(zh)) :is(h1,h2,h3,p){word-break:normal;line-break:strict;letter-spacing:0}
+html[data-studio]:lang(th) :is(h1,h2,h3,p,a){letter-spacing:0;line-height:1.6}
+html[data-view=watch] main h1{font-size:clamp(22px,3vw,38px);line-height:1.32;margin:16px 0 22px}
+html[data-view=watch][data-long] main h1{font-size:clamp(19px,2.4vw,30px);line-height:1.48;letter-spacing:-.015em}
+html[data-view=watch] main p{line-height:1.75}
+html[data-view] main :is(small,time,a){overflow-wrap:anywhere}
+#top .clips a{min-width:0}
+#top .clips span{display:block;overflow:visible;-webkit-line-clamp:unset}
+@media(max-width:1000px){
+html[data-studio] .locales summary{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:42px;padding:0 16px;border:1px solid #dddde0;border-radius:12px;font-size:15px;font-weight:600;color:#36363b;cursor:pointer;background:white}
+.locales summary::-webkit-details-marker{display:none}
+.locales summary:after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg)}
+.locales[open] summary:after{transform:translateY(2px) rotate(225deg)}
+html[data-view=watch] main{margin:12px auto 24px}
+}
 ''',
 'album.js':r'''(()=>{
 const one=(s,el=document)=>el.querySelector(s),all=(s,el=document)=>[...el.querySelectorAll(s)],lang=document.documentElement.lang.toLowerCase();
@@ -264,6 +290,12 @@ if(list&&list.children.length>10){
  input.oninput=filter;all('.filters button').forEach(b=>b.addEventListener('click',()=>queueMicrotask(filter)));filter()
 }
 })();
+
+document.querySelectorAll('details.locales').forEach(box=>{
+ const narrow=matchMedia('(max-width:1000px)');
+ const adapt=()=>{box.open=!narrow.matches};
+ adapt();narrow.addEventListener('change',adapt);
+});
 ''',
 }
 from pathlib import Path
@@ -381,3 +413,29 @@ for file in Path('.').rglob('*.html'):
     s=file.read_text()
     new=re.sub(r'<script\b.*?</script>|<style\b.*?</style>|<!--.*?-->|<[^>]+>|[^<]+',clean_text,s,flags=re.S|re.I)
     if new!=s:file.write_text(new)
+
+# Localised status, language control and readable long titles.
+import html as markup
+labels={'ko':'한국 상표 출원','en':'Korean trademark application','ja':'韓国商標出願番号','zh-hans':'韩国商标申请号','zh-hant':'韓國商標申請號','es':'Solicitud de marca en Corea del Sur','pt-br':'Pedido de marca na Coreia do Sul','id':'Permohonan merek di Korea Selatan','vi':'Đơn đăng ký nhãn hiệu tại Hàn Quốc','th':'คำขอจดทะเบียนเครื่องหมายการค้าในเกาหลีใต้','ru':'Заявка на товарный знак в Южной Корее'}
+number='40-2026-0104283' if Path('index.html').read_text().find('data-studio="oni"')>=0 else '40-2026-0212209'
+for file in Path('.').rglob('*.html'):
+    if any(x.startswith('.') for x in file.parts):continue
+    s=old=file.read_text()
+    if 'data-studio=' not in s:continue
+    lang=re.search(r'<html[^>]* lang="([^"]+)"',s)[1].lower()
+    if 'class="application"' not in s:
+        s=s.replace('</footer>',f'<small class="application">{labels[lang]} <bdi>{number}</bdi></small></footer>',1)
+    if 'class="locales"' not in s:
+        def menu(m):
+            a=re.search(r'<a [^>]*?\blang="'+lang+r'"[^>]*>([^<]+)</a>',m[0],re.I)
+            if not a and 'cast-languages' in m[0]:return '<details class="locales" open><summary>다른 언어 도감</summary>'+m[0]+'</details>'
+            if not a:return m[0]
+            return '<details class="locales" open><summary>'+a[1]+'</summary>'+m[0]+'</details>'
+        s=re.sub(r'<nav[^>]*>\s*<a [^>]*?\blang="[^"]+".*?</nav>',menu,s,flags=re.S)
+    if 'data-view="watch"' in s:
+        title=re.search(r'<h1>(.*?)</h1>',s,re.S)
+        if title:
+            s=s.replace('<html data-long ', '<html ',1)
+            if len(markup.unescape(title[1]))>=48:s=s.replace('<html ','<html data-long ',1)
+    s=s.replace('/studio/album.css"','/studio/album.css?v=11"').replace('/studio/album.js"','/studio/album.js?v=11"')
+    if s!=old:file.write_text(s)
