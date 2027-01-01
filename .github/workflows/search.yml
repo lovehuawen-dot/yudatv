@@ -180,8 +180,8 @@ jobs:
                       original=re.sub('<title>.*?</title>',lambda m:'<title>'+full+'</title>',original,flags=re.S)
                       original=re.sub('<h1>.*?</h1>',lambda m:'<h1>'+esc(title)+'</h1>',original,flags=re.S)
                       original=re.sub('(<iframe [^>]*title=")[^"]*',lambda m:m[1]+esc(title),original)
-                      for key,value in [('description',esc(description[:300])),('og:description',esc(description[:300])),('og:title',full)]:
-                          original=re.sub('((?:name|property)="'+key+'" content=")[^"]*',lambda m:m[1]+value,original)
+                      for meta_key,value in [('description',esc(description[:300])),('og:description',esc(description[:300])),('og:title',full)]:
+                          original=re.sub('((?:name|property)="'+meta_key+'" content=")[^"]*',lambda m:m[1]+value,original)
                       def correct(m):
                           obj=json.loads(m[2])
                           if obj.get('@type')=='VideoObject':
@@ -278,6 +278,7 @@ jobs:
           ET.indent(root)
           ET.ElementTree(root).write('sitemap.xml',encoding='utf-8',xml_declaration=True)
           Path('/tmp/catalog.json').write_text(json.dumps(pages,sort_keys=True))
+          assert re.fullmatch('[a-f0-9]{32}',key) and Path(key+'.txt').read_text()==key
           Path('/tmp/changes.json').write_text(json.dumps(dict(host=host,key=key,keyLocation=base+'/'+key+'.txt',urlList=[base+u for u in changes])))
           print('Languages',len(urls),'pages',len(pages),'changed',len(changes))
           
