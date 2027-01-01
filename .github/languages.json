@@ -1,1060 +1,565 @@
 {
  "descriptions": {
+  "0Uz_iW8lfe4": "‘난 똥손으로 태어나!!’에 제 목소리도 넣어봤어여. 박자가 살짝 안 맞아도 들어주세여 ㅎㅎ",
+  "1WZEsquCw0o": "유기사 마피아게임, 이번엔 유피아게임이에여! #유피아게임 #디지털서커스",
+  "1uBoRcRmYKc": "다음 주 스케줄이 빡빡해서 후다닥 만들었어여. 이제 그림 그리러 갑니다! #그림 #영상편집 #유다TV",
+  "4_p8l_LtTzI": "팀나빠 종합병원, 이번엔 제 그림으로 만나 봐여! 멜로우TV 나빠 종합병원 팬영상이에여! @멜로우TV #멜로우TV #팀나빠 #팬영상 #쇼츠",
+  "4lHAo10Q8nU": "트릭 오어 트릿! 유다TV 할로윈 쇼츠예여. 이 시간에도 보는 분 있나여? 🎃",
+  "6SA8wxJC6jI": "@10Btenb 님으로 한 번 더 만들어봤어여. 또 우려먹기지만 재밌게 봐주세여! #10B",
   "6t85TwXWy_c": "유기사 마피아게임 세라랑 루크예여! 이번엔 루크 부분이 특히 잘 나온 것 같은데 어때여?\n\n#마피아게임",
+  "7wzyDz6VxcI": "오늘은 찌그러진 슬라임이 될 거예여!!! 음원은 행복한피자빵이에요. #슬라임",
+  "7zTcNAr37HY": "구마 팬영상 풀버전 올리기 전에 살짝 보여드려여 🌈 @꿈의악마 #구마 #꿈의악마",
+  "8Llh8w-r6ec": "집사TV 뮤지컬 ‘천사와 악마’ 강추해여!! 이거 만드느라 손이 아팠어여 😢 음원은 유해나님이에요. #집사TV뮤지컬",
+  "AMl8jiNmFmg": "유다TV 첫 영상을 다시 만들어봤어여! 예전 버전이랑 비교하면 어디가 제일 달라 보이나여? 👀 #첫영상리메이크 #유다TV",
+  "BabGuFQOfv0": "혜요랑 권루트 조합이에여 ❤️ 둘이 같이 있는 모습 어때여?",
+  "BrI1uQWYkfg": "44교시 생존수업 ‘친구가 되고 싶었을 뿐인데!’ 3편이에여. 2편에 이어서 봐주세여! #44교시생존수업",
+  "BtxhlwwlxN8": "44교시 생존수업 체육이 머리 다듬어봤어여^^ 어떤 머리가 더 어울리나여? #44교시생존수업",
+  "C9UrlSyCLqk": "수험생분들한테 보내는 짧은 응원이에여. 다들 진짜 고생 많으셨어요! ❤️ #수험생 #응원 #유다TV",
   "CAwdnKwYV5w": "다메다메랑 처형박수를 합치면 어떻게 될까여? 두 개를 같이 넣어봤어여 ✖️\n\n#다메다메 #처형박수",
   "DUGXA8fiV7A": "고고프렌즈 멤버들 첫인상 기억나여? 모찌엘이랑 백현, 처음 봤을 때 어땠어여?",
+  "EOL5vR2j160": "🩸 표현 주의해주세여! 이번 쇼츠는 @체시-chesi 🌸 #체시 #팬영상 #유다TV",
+  "EWDJDZm-pMI": "우리 체시님에 대해서는요… 체시님 좋아하는 마음을 짧은 팬영상에 담아봤어여! #체시 #팬영상",
+  "ElleQwexJDA": "이다님 팬아트 대회 그림이에여! 촛불이 왜 공중에 떠 있냐구여… 그건 눈 감아주세여 ㅠㅠ @이다_팬앝대회 #팬아트 #팬아트대회",
+  "G1D3CbcxxFs": "찌추님으로 만든 플레이리스트 1탄이에여! 다음엔 어떤 노래가 어울릴까여? @Chichu_n2b #찌추 #플레이리스트",
+  "GKSVGCLrbH8": "갑자기 해보고 싶어서 페인트통 챌린지 해봤어여! 🎨 #페인트통챌린지",
+  "GTmDUacUFnw": "44교시 생존수업 ‘친구가 되고 싶었을 뿐인데!’ 1편이에여. 여기서부터 봐주세여! #44교시생존수업",
+  "GgZfakDy_FA": "오늘은 44교시 생존수업 과학괴물이 그리고 싶었어여. 그래서 그려봤습니다! #44교시생존수업",
+  "GjZObatr85Y": "저랑 페콜하실 분 있나여…? 아무도 안 하면 진짜 부끄러울 것 같아여 ㅠㅠ 참여하실 때 유다TV 멘션 꼭 부탁드려여! #페콜",
+  "HPdT2tV7eLo": "체시님 팬영상입니다! 시청해 주셔서 감사합니다 ❤️ 🎵 음원/출처: 체시 님 (@체시-chesi ) 🎬 편집: Alight Motion #체시 #팬영상 #팀나빠 #alightmotion #팬아트 #그림",
+  "IcCYwkdsHwk": "치이카와 세이렌을 그려봤어여! ‘수녀님께 참회를’이랑 같이 봐주세여. #치이카와 #세이렌",
+  "J2AU0wG6FUI": "고세구 손그림 그려봤어염! ‘고양이가 세상을 구한다’ 좋아하는 이파리들 어때여? #고세구 #손그림",
+  "J9XkzpuaNl4": "@체시-chesi 님 야마다 퍼펙트 팬영상이에여! 만들기 힘들었따.. 참고: 고앵2 #체시 #야마다퍼펙트",
+  "JFppAkNUjcc": "‘친구가 되고 싶었을 뿐인데!’ 2편 왔어여! 44교시 생존수업 1편 다음 이야기예요. #44교시생존수업",
+  "JIxdLkgUi4o": "오늘은 가볍게 하나 올려봐여 ㅎㅎ 유다TV 짧은 영상이에여!",
   "JJ7jDIJpozQ": "주문하신 44교시 생존수업 보건쌤 그림 나왔어여! 체육쌤은 서비스예요 ❤️\n\n#44교시생존수업",
+  "JOQufIZpXes": "10B 우노 영상이에여! 자막은… 포기했어여 ㅋㅋ @10Btenb #10B #우노",
+  "L4IysBDRqA8": "햄보카도님 팬아트 그렸어여!! 좋아하는 마음 듬뿍 담아봤어요 ❤️ #팬아트",
+  "LOUCEqP_og4": "다시 올려봐여… 다시 보니까 왜 이렇게 밤티 같지 ㅠㅠ 출처: 1_mokki #팬영상 #영상편집 #유다TV",
+  "Lf58BRBm88w": "채색에 속지 마세여! 색부터 보게 되는지 한번 봐봐여 ㅎㅎ",
   "MCUfwZQD77A": "유다TV 200명 감사해여!! 풀버전도 기대해주세여 ❤️\n\n#유다TV #감사영상",
+  "MaGAVK2_VUw": "메리 크리스마스~~! 그림을 움직여서 짧은 크리스마스 트위닝 애니메이션을 만들어봤어여. #크리스마스 #트위닝 #애니메이션 #쇼츠",
+  "N0ve2rsrev4": "@Chichu_n2b 님 레빗홀 카드예여! 레빗홀 좋아하는 분들 같이 봐요. #찌추 #레빗홀",
+  "N8mWmdc7CEQ": "이번엔 얀데레 캐릭터예여! 어떤 느낌인지 봐주세여. #얀데레",
   "P8-i1hyQNv0": "빨간내복야코를 이번엔 조금 다른 그림체로 그려봤어여! 예전 그림체랑 어디가 제일 달라 보이나여? 반응 좋으면 풀버전 ㄱㄱ\n\n#빨간내복야코 #팬아트",
+  "PyyxNsPQB8M": "싸이코패스게임 1화 ‘그녀의 쪽지’ 다시 올려요! 그 쪽지엔 뭐가 적혀 있을까여? #싸이코패스게임 #그녀의쪽지 #유다TV",
   "PzGQsCctO4k": "‘친구가 되고 싶었을 뿐인데!’ 44교시 생존수업 영상이에여. 같은 제목의 다른 편도 채널에 있어요!\n\n#44교시생존수업",
+  "Q3Uy9gghCWA": "요유즈와 페콜했어여!! 체셔랑 팀나빠, 멜로우 좋아하는 분들 같이 봐요. #요유즈 #체셔 #페콜",
+  "R0zM4uuhZHU": "제 자캐랑 상상 속 애완동물로 ‘난 너의 불행을 바라지 않아’ 챌린지 해봤어여! #자캐",
+  "RS2Z7BERMQQ": "하츠네 미쿠로 플레이리스트 만들어봤어여! ‘어서 오지 마세요’랑 ‘미무카와 나이스 트라이’ 🩵 #하츠네미쿠",
+  "RV47XzdWQqs": "이번엔 @멜로우TV 영상이에여. 떡락해서 좀 슬프다요ㅠㅠ #멜로우TV #팬영상 #유다TV",
+  "Ry3YtiW4nDg": "44교시 생존수업 ‘친구가 되고 싶었을 뿐인데!’ 4편이에여. 3편 다음 이야기로 이어서 봐주세여! #44교시생존수업",
+  "SJdOi-CfJjU": "@체시-chesi 님의 기묘한 편의점이에여! 글씨는 체시님이 쓰셨어요. #팀나빠 #전생사과 #기묘한편의점",
+  "SdLoVKqaAgQ": "마피아게임 베이컨이에여 🥓 이번엔 베이컨이 꽤 잘 나온 것 같은데 어때여? #마피아게임 #라챤 #베이컨",
+  "TJHyrB0RXHg": "월수님의 목수님 팬아트예여! 가면 그리기가 진짜 쉽지 않네여 ㅎㅎ #월수 #팬아트",
+  "UMvtNonaXSs": "안 보이지만 벨키님이 훌라후프를 돌리고 있어여! 공이 좀 이상해 보일 수도 있어요ㅎㅎ #벨키 #훌라후프 #팬영상",
+  "VU6oBj9_wC4": "이번 영상은 배경을 그대로 붙여서 만들어봤어여. 배경은 핀터레스트에서 봤어요.",
+  "WeRNLabSJ2o": "기타 알림 있음",
+  "Wf75dR7H4zc": "Subak님의 리믹스로 만든 영상이에여! 리믹스 버전도 같이 들어봐여. #리믹스",
+  "ZHQt6mQqNLw": "싸이코패스게임 1화 완성이 얼마 안 남았어여! 본편 전에 살짝 올려봐요 ㅠㅠ #싸이코패스게임 #예고편 #유다TV",
+  "_sYPUSHVfcU": "홍챠 고백하는 날! 슈아랑 당찬도 같이 봐주세여. 꽥! #홍챠 #꽥 #슈아 #당찬",
+  "aLSU0tT_DOg": "@꿈의악마 구마 팬영상이에여!! 일주일쯤 걸려서 드디어 올려요. 구마 좋아하는 분들 같이 봐여!",
+  "aL_yBYeK8qI": "둘 다 제 자캐 맞아여 ㅎㅎ 두 캐릭터 중 어느 쪽이 더 취향인가여? #자캐",
+  "adXcv3hcKgA": "유다TV 첫 영상이에여! 도로시 팬영상으로 ‘어느 쪽으로 할 거야?’를 만들어봤어요. #도로시 #팬영상",
+  "dVaBpIvW9Sg": "가챠 처음 해봤어여! 찌추 참고해서 만들어봤는데 어때요? #가챠 #찌추 #유다TV",
   "drPpuxlyxuQ": "어우 렉 걸려여… 그래도 Q&A 질문은 받아요! 궁금했던 거 댓글에 남겨주세여.\n\n#QnA #유다TV",
+  "efQBQIdaoeM": "유기사 마피아게임 또 왔어여! 이번 유피아게임 팬영상은 세라로 만든 Run Rabbit이에여. #마피아게임 #유피아게임",
+  "fn6KXoFuLoI": "@준브레드 전시중독 맛보기예여! 짧게 먼저 보여드릴게요. #준브레드 #전시중독",
+  "goDM7OTTVTM": "제가 좋아하는 유튜버들을 한 그림에 합쳐봤어여! 누가 보이나여? #팬아트 #그림 #유다TV",
+  "hMCE6cacpJ8": "할 거 다 했으니 이제 그림 그릴 시간이에여. 그림이나 그릴게여 ㅎㅎ #그림 #유다TV",
+  "kWNDD2_tzCI": "체시님 4화 팬영상 만들었어여! 「노려라 백점만점을」 좋아하는 분들, 제가 그린 팀나빠 팬영상도 같이 봐요. #팀나빠 #체시",
+  "luHPTgDdowE": "@루나레_lunared 님과 페콜했어여! 이번 페콜은 어떻게 나왔나 봐주세여. #페콜",
   "mZvFHiCI0Lw": "네이버웹툰 ‘쪽팔려게임’으로 만든 영상이에여! #쪽팔려게임 #avvy",
-  "vYo18DwP-tU": "제 자캐로 떨어지는 밈 그려봤어여! 참고 영상이랑 음원은 체시님 거예요. 박자 살짝 안 맞음 주의!\n\n#자캐"
+  "mwaRv_YWQ6g": "처음에 날개 없는 건 눈 감아주세요ㅠㅠ 루아님 아이디어로 바움쿠헨 앤드롤을 만들어봤어여! #유다TV #바움쿠헨앤드롤 #루아 #그림애니메이션 #쇼츠",
+  "n6eNGK-Ufic": "103님 팬아트 그렸어여!! ‘저는 INFP입니다’ 좋아하는 분들 같이 봐요. #팬아트",
+  "nxP1ydyi9oU": "요즘따라 벨키님이 그리고 싶어서 벨키님이 좋아하는 코디 중 하나로 그려봤어여! 어떤가요? 🎨 #유다TV #벨키 #팀나빠 #팬아트 #그림쇼츠",
+  "ofo0UP1XOqI": "그냥 만들어본 밥풀님 탄생설이에여! 팀나빠 2권도 샀어요ㅎㅎ 야르하다. #팀나빠 #밥풀 #팬영상 #쇼츠",
+  "pOL_sFwIaBQ": "찌추님 좋아하는 분들, 제가 그린 페콜도 보고 가세여! 찌추님이랑 페콜했어여! 어떤 장면이 제일 맘에 드나여? @Chichu_n2b #찌추 #페콜",
+  "q8xOPk6eJOM": "오뎅들 기다려줘서 고마워여! 이번엔 44교시 생존수업 영상 들고 왔어요.",
+  "raDeru9eCyQ": "44교시 생존수업 보건이랑 체육이를 ‘진짜’ 사람으로 만들면 어떨까여? ❤️ #44교시생존수업",
+  "rs-LcUeCmlk": "🩸 표현 주의해주세여! 요즘 매일 영상을 못 올리는 이유는 채널 게시글에 써뒀어여. #유다TV #쇼츠",
+  "sZP442gx3dg": "꿈의악마님 마지막 아이돌 챌린지에 저도 참여했어여! 🌈 #꿈의악마 #마지막아이돌",
+  "sZ_-5K5-TP8": "쿠키런 킹덤 퓨바랑 쉐밀이 체스를 두면? 다메다메랑 같이 봐주세여! #쿠키런킹덤",
+  "sibwz7hnsus": "오랜만에 제 자캐 들고 왔어여! 제가 만든 캐릭터를 다시 그리니까 반갑네여 ㅎㅎ #자캐 #캐릭터그리기",
+  "uJ6GHj3zCac": "10B 면접 볼 때 그 영상을 참고해서 만든 ‘가희실격’이에여! #가희실격",
+  "uKU2-1RrT30": "팬아트 대회에 참가했어여! 제가 그린 그림 어때여? @팬앝대회연_치이요 #팬아트 #팬아트대회",
+  "uTURwvc_arA": "싸이코패스게임 퍼플 등장! “먹물 흘리면 어떡해!!” 🩸 표현 주의해주세여. #싸이코패스게임 #퍼플 #유다TV",
+  "vYo18DwP-tU": "제 자캐로 떨어지는 밈 그려봤어여! 참고 영상이랑 음원은 체시님 거예요. 박자 살짝 안 맞음 주의!\n\n#자캐",
+  "w8ioDHjQI68": "@샤라_TV 와 함께한 페콜이에여! 🩸 표현이 있으니 보기 전에 참고해주세여. #페콜",
+  "wA81NIBhf6M": "이번엔 베리티예여! 좀 무서울 수 있으니까 보기 전에 참고해주세여 😅 #베리티",
+  "wtYGAKkNwZc": "이번엔 손그림이에여! 다음에도 손으로 그린 그림 올려볼까여? #손그림 #그림",
+  "xowtH43DQGs": "44교시 생존수업으로 만든 ‘친구가 되고 싶었을 뿐인데!’예여. 친구가 되고 싶었던 마음을 담아봤어요. #44교시생존수업",
+  "xsATfjv8TnU": "멜로우님을 그려서 짧은 팬 애니메이션을 만들었어여! “이거 좀 도와조!!!!!!” 멜님은 대체 무슨 일이에여 ㅋㅋㅋ @멜로우TV #멜로우TV #팬영상",
+  "yoFE2NVsdk8": "히어로 동물즈는 핑크가 어울려여! 💗 핑크 조합 어때요? #히어로동물즈",
+  "zFttQShqLWU": "",
+  "zhE6VLKWH8s": "기타 알림 있음"
  },
  "text": {
+  "#103": {},
+  "#10B": {},
+  "#10B#가희실격#관리자님잘생겼어요#추천추천추천추천추천추천추천추천추천추천추천추천추천추천추천추천추천추천추천추천": {},
+  "#10b#구독부탁합니다": {},
   "#44교시생존수업": {},
+  "#44교시생존수업#": {},
+  "#44교시생존수업#관리자님추천뜨게해주세요#리즘아띄워줘#얼모#": {},
   "#QnA": {},
+  "#alightmotion": {},
+  "#anime": {},
   "#avvy": {},
+  "#avvy#쪽팔려게임#네이버웹툰#리즘이이뻐요#관리자님잘생겼어요#구독부탁합니다": {},
+  "#가챠": {},
+  "#가희실격": {},
   "#감사영상": {},
+  "#고고프렌즈#모찌엘#백현#": {},
+  "#고세구": {},
+  "#고세구#고양이가세상을구한다#이파리#이세계아이돌": {},
+  "#관리자님잘생겼어요#구독해주세요": {},
+  "#구독부탁합니다": {},
+  "#구마": {},
+  "#구마#꿈의악마": {},
+  "#구마#떡상기원#꿈의악마#구독부탁합니다#관리자님잘생겼어요": {},
+  "#그녀의쪽지": {},
+  "#그림": {},
+  "#그림쇼츠": {},
+  "#그림애니메이션": {},
+  "#기묘한편의점": {},
+  "#꽥": {},
+  "#꽥#홍챠#슈아#당찬#구독해주세여": {},
+  "#꿈의악마": {},
+  "#꿈의악마#마지막아이돌": {},
+  "#날먹#구독부탁합니다": {},
+  "#날먹#똥손#관리자님추천뜨게해주세요#리즘아띄워줘#구독과좋아요": {},
+  "#날먹#자캐#구독부탁합니다": {},
+  "#노려라": {},
   "#다메다메": {},
+  "#다메다메#처형박수": {},
+  "#당찬": {},
+  "#도로시": {},
+  "#디지털서커스": {},
+  "#떨어지는": {},
+  "#라챤": {},
+  "#레빗홀": {},
+  "#료미": {},
+  "#루아": {},
+  "#리믹스": {},
+  "#리믹스#관리자님추천뜨게해주세요#알고리즘예뻐요": {},
+  "#마지막아이돌": {},
   "#마피아게임": {},
+  "#마피아게임#라챤#베이컨#구독부탁합니다": {},
+  "#마피아게임#유기사#lastdance": {},
+  "#마피아게임#유기사#세라#루크": {},
+  "#마피아게임#유기사#코루#관리자님추천뜨게해주세요#리즘아도와줘#관리자님이거추천어때요": {},
+  "#멜로우TV": {},
+  "#목수#월수#관리자님추천뜨게해주세요#리즘아띄워줘": {},
+  "#바움쿠헨앤드롤": {},
+  "#밥풀": {},
+  "#베리티": {},
+  "#베이컨": {},
+  "#벨키": {},
   "#빨간내복야코": {},
+  "#사생수#44교시생존수업#과학괴물#리즘아띄워줘#관리자님이거추천어때요": {},
+  "#사생수#44교시생존수업#리즘아도와줘#관리자님추천뜨게해주세요": {},
+  "#세이렌": {},
+  "#손그림": {},
+  "#쇼츠": {},
+  "#수험생": {},
+  "#슈아": {},
+  "#슬라임": {},
+  "#싸이코패스게임": {},
+  "#알고리즘떠라#관리자님이거추천어때요#추천추천": {},
+  "#애니메이션": {},
+  "#야마다퍼펙트": {},
+  "#얀데레": {},
+  "#얀데레#구독부탁합니다": {},
+  "#어느쪽으로": {},
+  "#어서오지마세요#미무카와나이스트라이": {},
+  "#얼모": {},
+  "#얼모#알고리즘떠라#추천추천추천추천추천추천추천추천추천추천": {},
+  "#영상편집": {},
+  "#예고편": {},
+  "#요유즈": {},
+  "#우노": {},
+  "#월수": {},
   "#유다TV": {},
+  "#유피아게임": {},
+  "#유피아게임#마피아게임#유기사#구독과좋아요#관리자님이거추천어때요#디지털서커스": {},
+  "#유행지남": {},
+  "#응원": {},
   "#자캐": {},
+  "#저는INFP입니다": {},
+  "#저퀄#치이카와#세이렌#수녀님께참회를": {},
+  "#전생사과": {},
+  "#전시중독": {},
+  "#준브레드": {},
+  "#준브레드#전시중독#구독부탁합니다": {},
+  "#집사TV뮤지컬": {},
   "#쪽팔려게임": {},
+  "#찌추": {},
   "#처형박수": {},
+  "#천사와악마": {},
+  "#첫영상리메이크": {},
+  "#체셔": {},
+  "#체셔#팀나빠#멜로우": {},
+  "#체시": {},
+  "#체시사랑합니다": {},
+  "#치이카와": {},
+  "#캐릭터그리기": {},
+  "#쿠키런킹덤": {},
+  "#크리스마스": {},
+  "#트위닝": {},
+  "#팀나빠": {},
+  "#팀나빠#전생사과(글씨:": {},
   "#팬아트": {},
-  "10B plays UNO (I gave up on the captions!)": {
-   "en": "10B plays UNO (I gave up on the captions!)",
-   "es": "10B juega UNO (He dejado de lado las capciones!)",
-   "id": "10B memainkan UNO (saya menyerah pada captions!)",
-   "ja": "10BはUNOを演じる(私はキャプションを放棄しました!)",
-   "pt-BR": "10B joga UNO (Eu desisti das capções!)",
-   "ru": "10B играет в UNO (Я сдался на капции!)",
-   "th": "10B เล่น UNO (ฉันออกจากแคปชัน!)",
-   "vi": "10B chơi UNO (Tôi đã từ bỏ các cáp!)",
-   "zh-Hans": "10B玩UNO(我放弃了捕捉!)",
-   "zh-Hant": "10B玩UNO(我放棄了捕捉!)"
-  },
-  "A Hatsune Miku playlist! 🩵": {
-   "en": "A Hatsune Miku playlist! 🩵",
-   "es": "¡Un Hatsune Miku en el juego!",
-   "id": "Teka-teki dari Hatsune Miku!",
-   "ja": "Hatsune Miku プレイリスト!",
-   "pt-BR": "Um Hatsune Miku playlist!",
-   "ru": "Игры Hatsune Miku!",
-   "th": "รายการเล่น Hatsune Miku",
-   "vi": "Tải về Hatsune Miku!",
-   "zh-Hans": "Hatsune Miku 播放列表!",
-   "zh-Hant": "Hatsune Miku 播放列表!"
-  },
-  "A collab with @루나레_lunared": {
-   "en": "A collab with @Lunar_lunared",
-   "es": "Un colab con @Lunar_lunared",
-   "id": "A collab with @Lunare_lunared",
-   "ja": "A collab with @ルナレ_lunared",
-   "pt-BR": "Um colab com @Lunar_lunared",
-   "ru": "A collab with @Лунаре_lunared",
-   "th": "A collab with @ลูนาเร_lunared",
-   "vi": "A collab with @lunar_lunared",
-   "zh-Hans": "A collab with @ 卢纳雷_lunared",
-   "zh-Hant": "A collab with @ 盧納雷_lunared"
-  },
-  "A collab with @샤라_TV 🩸": {
-   "en": "A collab with @Shara_TV",
-   "es": "A collab with @Shara_TV",
-   "id": "A collab with @Shara_TV",
-   "ja": "A collab with @シャラ_TV",
-   "pt-BR": "Um colab com @Sharah_TV",
-   "ru": "A collab with @Шара_TV",
-   "th": "A collab with @Shara_TV",
-   "vi": "A collab with @Shaara_TV",
-   "zh-Hans": "A collab with @ 沙拉_TV",
-   "zh-Hant": "A collab with @ 沙拉_TV"
-  },
-  "A collab with 요유즈!": {
-   "en": "A collab with Yosemite!",
-   "es": "¡Un colab con Yousafzai!",
-   "id": "A Collab dengan Yoyuz!",
-   "ja": "A collab with ヨーグルト!",
-   "pt-BR": "A colab com o Yoyuz!",
-   "ru": "A collab with юузы!",
-   "th": "A collab with โซฟา!",
-   "vi": "A collab với Yosemite!",
-   "zh-Hans": "A collab with 约瑟夫!",
-   "zh-Hant": "A collab with 約瑟夫!"
-  },
-  "A fan video for @체시-chesi… This was hard!": {
-   "en": "A fan video for @chesi-chesi... This was hard!",
-   "es": "A fan video for @chesi-chesi... This was hard!",
-   "id": "A fan video for @chesi-chesi... ini adalah keras!",
-   "ja": "A fan video for @チェシー-chesi... This was hard!",
-   "pt-BR": "Um fã de vídeo para @cheshi-chesi... This was hard!",
-   "ru": "А фан видео для @Чеши-чеси... This was hard!",
-   "th": "A fan video for @เชชิ-chesi... This was hard!",
-   "vi": "A fan video for @cheshi-chesi... This was hard!",
-   "zh-Hans": "A fan video for @chesi-chesi... This was hard!",
-   "zh-Hant": "A fan video for @chesi-chesi... This was hard!"
-  },
-  "A little something about Chesi…": {
-   "en": "A little something about Chesi…",
-   "es": "Un poco sobre Chesi...",
-   "id": "Beberapa hal tentang Chesi...",
-   "ja": "チェスについて少しでも...",
-   "pt-BR": "Um pouco sobre Chesi...",
-   "ru": "Немного о Чехии...",
-   "th": "น้อย ๆ เกี่ยวกับ Chesi",
-   "vi": "Một chút về Chesi...",
-   "zh-Hans": "关于切西的一点......",
-   "zh-Hant": "關於切西的一點......"
-  },
-  "A playlist featuring Chichu (1) @Chichu_n2b": {
-   "en": "A playlist featuring Chichu (1) @Chichu_n2b",
-   "es": "Una lista de reproducción con Chichu (1) @Chichu_n2b",
-   "id": "Daftar pemutaran dengan Chichu (1) @Chichu_n2b",
-   "ja": "Chichu(1) @Chichu_n2b を含むプレイリスト",
-   "pt-BR": "Uma lista de reprodução com Chichu (1) @Chichu_n2b",
-   "ru": "Список игр с Chichu (1) @Chichu_n2b",
-   "th": "รายการเล่นที่มี Chichu (1) @Chichu_n2b",
-   "vi": "Một danh sách chơi có Chichu (1) @Chichu_n2b",
-   "zh-Hans": "包含 Chichu (1) @Chichu_n2b 的播放列表",
-   "zh-Hant": "包含 Chichu (1) @Chichu_n2b 的播放列表"
-  },
-  "A sneak peek at 전시중독 | @준브레드": {
-   "en": "A sneak peek at exhibitiondependence.",
-   "es": "A sneak peek at exhibiciónDistinencia  @Jinbrade",
-   "id": "A sneak peek at eksposur ketagihan <unk> @Jinbrade",
-   "ja": "A sneak peek at 展示中毒 ♰ @ ジンブレッド",
-   "pt-BR": "A sneak peek at exibiçãoDistinguimento  @Jinbrade",
-   "ru": "A sneak peek at экспозиционная зависимость <unk> @Динбред",
-   "th": "A sneak peek at การแสดงผลการติดยาเสพติด ควย @จินเบริด",
-   "vi": "A sneak peek at triển lãm nghiện♰ @Giangbrade",
-   "zh-Hans": "A sneak peek at 展 成瘾 ♰ @ 丁布雷德",
-   "zh-Hant": "A sneak peek at 展 成癮 ♰ @ 丁佈雷德"
-  },
-  "A surprise paint bucket challenge! | Alight Motion": {
-   "en": "A surprise paint bucket challenge! | Alight Motion",
-   "es": "¡Un desafío de la pintura de bucket sorpresa! - Alight Motion",
-   "id": "Petualangan yang menakjubkan! - Alight Motion",
-   "ja": "サプライズ・カラー・バッケット・チャレンジ! ハイライト・モーション",
-   "pt-BR": "Um desafio de pintura surpreendente! <unk> Alight Motion",
-   "ru": "Удивительная картина букетный вызов! - Alight Motion",
-   "th": "A surprise paint bucket challenge! ภาษาไทย",
-   "vi": "Một thách thức vẽ bucket bất ngờ! - Alight Motion",
-   "zh-Hans": "令人惊讶的绘画泡沫挑战! 雅思 光明动作",
-   "zh-Hant": "令人驚訝的繪畫泡沫挑戰! 雅思 光明動作"
-  },
-  "All done! Time to get back to drawing": {
-   "en": "All done! Time to get back to drawing",
-   "es": "¡Todo está hecho! hora de volver a dibujar",
-   "id": "Sudah waktunya untuk kembali untuk menggambar.",
-   "ja": "やっぱり、やっぱりやっぱり!絵に戻る時間です。",
-   "pt-BR": "É tempo de voltar para desenhar!",
-   "ru": "Время вернуться к рисунку",
-   "th": "ทั้งหมดทํา! เวลาที่จะกลับมาที่จะวาด",
-   "vi": "Lời bài hát: Time To Return To Draw",
-   "zh-Hans": "一切都完成了! 回归绘画的时间",
-   "zh-Hant": "一切都完成了! 迴歸繪畫的時間"
-  },
-  "Back with Mafia Game | Last Dance": {
-   "en": "Back with Mafia Game | Last Dance",
-   "es": "Volver con el juego de la mafia El último baile",
-   "id": "Kembali dengan Mafia Game dan terakhir tarian",
-   "ja": "マフィア・ゲーム 最後のダンス",
-   "pt-BR": "Voltar com o jogo Mafia O último baile",
-   "ru": "Игры Мафии Последний танец",
-   "th": "กลับกับเกมมาฟี - ล่าสุดเต้นรํา",
-   "vi": "Trở lại với trò chơi Mafia - Last Dance",
-   "zh-Hans": "回归与马菲亚游戏 和最后的舞蹈",
-   "zh-Hant": "迴歸與馬菲亞遊戲 和最後的舞蹈"
-  },
-  "Back with another @10Btenb edit": {
-   "en": "Back with another @10Btenb edit",
-   "es": "Volver con otro @10Btenb edit",
-   "id": "Kembali dengan @10Btenb edit",
-   "ja": "次の投稿へ @10Btenb edit",
-   "pt-BR": "Voltar com outro @10Btenb edit",
-   "ru": "Вернуться с другим @10Btenb edit",
-   "th": "กลับกับอีก @10Btenb edit",
-   "vi": "Trở lại với một @10Btenb edit",
-   "zh-Hans": "与另一个 @10Btenb 编辑",
-   "zh-Hant": "與另一個 @10Btenb 編輯"
-  },
-  "Bappul’s Origin Story | Team Nappa Fan Video": {
-   "en": "Bappul’s Origin Story | Team Nappa Fan Video",
-   "es": "Historia de origen de Bappul Team Nappa Fan Video",
-   "id": "Bappul's Origin Story  Tim Nappa Fan Video",
-   "ja": "バプールの起源ストーリー チーム ナッパ ファン ビデオ",
-   "pt-BR": "História de origem de Bappul - Team Nappa Fan Video",
-   "ru": "Оригинальное название: Bappul's Origin Story, Team Nappa Fan Video",
-   "th": "Bappul's Origin Story ควย Team Nappa Fan วีดีโอ",
-   "vi": "Bappul's Origin Story Nhóm Nappa Fan Video",
-   "zh-Hans": "巴普尔的起源故事 <unk> 团队 Nappa Fan 视频",
-   "zh-Hant": "巴普爾的起源故事 <unk> 團隊 Nappa Fan 視頻"
-  },
-  "Belki’s invisible hula hoop! The ball might look a little funny 😆 @벨키": {
-   "en": "Belki’s invisible hula hop! The ball might look a little funny",
-   "es": "Belki’s invisible hula hoop! The ball might look a little funny",
-   "id": "Belki’s invisible hula hoop! The ball might look a little funny 😆 @Belkie",
-   "ja": "Belki’s invisible hula hoop! The ball might look a little funny ↓ @ベルキー",
-   "pt-BR": "Belki’s invisible hula hoop! The ball might look a little funny 😆 @Belki",
-   "ru": "Belki’s invisible hula hoop! The ball might look a little funny",
-   "th": "Belki’s invisible hula hoop! The ball might look a little funny 😆 @Belkie",
-   "vi": "Belki’s invisible hula hoop! The ball might look a little funny 😆 @Belkie",
-   "zh-Hans": "Belki’s invisible hula hoop! The ball might look a little funny 😆 @ 贝尔基",
-   "zh-Hant": "Belki’s invisible hula hoop! The ball might look a little funny 😆 @ 貝爾基"
-  },
-  "Blood warning 🩸 | I explained the upload schedule in my community post": {
-   "en": "Blood warning 🩸 | I explained the upload schedule in my community post",
-   "es": "Blood warning   Yo explicé el horario de descarga en mi post de comunidad",
-   "id": "Peringatan Darah   Saya menjelaskan jadwal upload di posting komunitas saya",
-   "ja": "血の警告  わたしはコミュニティの投稿でアップロードスケジュールを説明しました",
-   "pt-BR": "Blood warning   Eu expliquei o horário de upload em meu post comunitário",
-   "ru": "Кровавое предупреждение   Я объяснил график загрузки в моем сообществе",
-   "th": "การเตือนเลือด   ฉันอธิบายเวลาอัพโหลดในโพสต์ชุมชนของฉัน",
-   "vi": "Blood warning ♰ Tôi giải thích lịch trình tải lên trong bài đăng cộng đồng của tôi",
-   "zh-Hans": "血警告  <unk> 我在我的社区帖子中解释了上传时间表",
-   "zh-Hant": "血警告  <unk> 我在我的社區帖子中解釋了上傳時間表"
-  },
-  "Born with two left hands! (Offbeat, with my own voice added)": {
-   "en": "Born with two left hands! (Offbeat, with my own voice added)",
-   "es": "¡Nacido con dos manos izquierdas! (Offbeat, con mi propia voz añadida)",
-   "id": "Dilahirkan dengan dua tangan kiri! (Offbeat, dengan suara saya sendiri ditambahkan)",
-   "ja": "左手で生まれた! (オフビート、自分の声で追加)",
-   "pt-BR": "Nascido com duas mãos esquerda! (Offbeat, com minha própria voz adicionada)",
-   "ru": "Родился с двумя левыми руками! (Offbeat, с моим собственным голосом добавил)",
-   "th": "เกิดด้วยสองมือซ้าย! (Offbeat, ด้วยเสียงของฉันเองเพิ่ม)",
-   "vi": "Sinh ra với hai tay trái! (Offbeat, với giọng nói của riêng tôi thêm)",
-   "zh-Hans": "出生在左手!(Offbeat,与我的自己的声音添加)",
-   "zh-Hant": "出生在左手!(Offbeat,與我的自己的聲音添加)"
-  },
-  "Chesi fan video for Episode 4! | 팀나빠": {
-   "en": "Chesi fan video for Episode 4!",
-   "es": "Chesi fan video for Episodio 4!",
-   "id": "Chesi fan video for Episode 4!",
-   "ja": "Chesi fan video for エピソード4! ティムナバ",
-   "pt-BR": "Chesi fan video for Episódio 4!",
-   "ru": "Chesi fan video for Episode 4! ¦ ¦ ̄ ̄ ¦",
-   "th": "Chesi fan video for Episode 4! <unk> <unk>",
-   "vi": "Chesi fan video for Episode 4! Ấn Độ",
-   "zh-Hans": "Chesi fan video for Episode 4! <unk> <unk>",
-   "zh-Hant": "Chesi fan video for Episode 4! <unk> <unk>"
-  },
-  "Chesi’s Strange Convenience Store | @체시-chesi": {
-   "en": "Chesi’s Strange Convenience Store  @chesi-chesi",
-   "es": "Chesi’s Strange Convenience Store",
-   "id": "Chesi’s Strange Convenience Store",
-   "ja": "Chesi’s Strange Convenience Store  ワイ ワイ @チェシー-チェシー",
-   "pt-BR": "Chesi’s Strange Convenience Store   ─ Chesi-chesi",
-   "ru": "Chesi’s Strange Convenience Store",
-   "th": "Chesi’s Strange Convenience Store ควย @Chesi-chesi",
-   "vi": "Chesi’s Strange Convenience Store  @Chesi-chesi",
-   "zh-Hans": "Chesi’s Strange Convenience Store <unk> @Chesi-chesi",
-   "zh-Hant": "Chesi’s Strange Convenience Store <unk> @Chesi-chesi"
-  },
-  "Collab (페콜) with Chichu! @Chichu_n2b": {
-   "en": "Collab with Chichu! @Chichu_n2b",
-   "es": "Collab (Pecol) with Chichu! @Chichu_n2b",
-   "id": "Collab (Pekol) dengan Chichu! @Chichu_n2b",
-   "ja": "Collab (ペコル) with Chichu! @Chichu_n2b",
-   "pt-BR": "Collab (Pecol) with Chichu! @Chichu_n2b",
-   "ru": "Collab (PECOL) with Chichu! @Chichu_n2b",
-   "th": "Collab (เปคอล) with Chichu! @Chichu_n2b",
-   "vi": "Collab (Pecol) with Chichu! @Chichu_n2b",
-   "zh-Hans": "Collab (PECOL) with Chichu! @Chichu_n2b",
-   "zh-Hant": "Collab (PECOL) with Chichu! @Chichu_n2b"
-  },
-  "Combining my favorite YouTubers in one drawing!": {
-   "en": "Combining my favorite YouTubers in one drawing!",
-   "es": "Combinando mis favoritos de YouTube en un dibujo!",
-   "id": "Menggabungkan YouTube favorit saya dalam satu lukisan!",
-   "ja": "私のお気に入りのYouTubersを一つの絵に組み合わせる!",
-   "pt-BR": "Combine os meus favoritos no YouTube em um desenho!",
-   "ru": "Сочетание моих любимых YouTubers в одном рисунке!",
-   "th": "การรวม YouTube ที่ชื่นชอบของฉันในหนึ่งวาด!",
-   "vi": "Kết hợp YouTube yêu thích của tôi trong một bản vẽ!",
-   "zh-Hans": "将我最喜欢的YouTubers结合在一个绘画中!",
-   "zh-Hant": "將我最喜歡的YouTubers結合在一個繪畫中!"
-  },
-  "Dame Dame × 처형박수 = ?": {
-   "en": "Dame Dame × Execution = ?",
-   "es": "Dame Dame × Ejecución = ?",
-   "id": "Lady Dame × Penganiayaan = ?",
-   "ja": "Dame Dame × 処刑 = ?",
-   "pt-BR": "Dame Dame × Execução = ?",
-   "ru": "Дама Дамма = ?",
-   "th": "Dame Dame × การประยุกต์ใช้ = ?",
-   "vi": "Dame Dame × Phục vụ = ?",
-   "zh-Hans": "Dame Dame × 处决 = ?",
-   "zh-Hant": "Dame Dame × 處決 = ?"
-  },
-  "Don’t let the coloring fool you!": {
-   "en": "Don’t let the coloring fool you!",
-   "es": "¡No dejes que los colores te engañan!",
-   "id": "Jangan biarkan warna-warni membingungkan Anda!",
-   "ja": "色がバカにならないで!",
-   "pt-BR": "Não deixe que a coloração te engane!",
-   "ru": "Не позволяйте цветовой глупости вас!",
-   "th": "อย่าปล่อยให้สีหลอกลวงคุณ!",
-   "vi": "Đừng để màu sắc điên rồ cho bạn!",
-   "zh-Hans": "不要让彩色疯狂!",
-   "zh-Hant": "不要讓彩色瘋狂!"
-  },
-  "Drawing my OC again after a while!": {
-   "en": "Drawing my OC again after a while!",
-   "es": "¡Retraje mi OC de nuevo después de un tiempo!",
-   "id": "Menggambar OC saya lagi setelah beberapa saat!",
-   "ja": "しばらくすると再びOCを描く!",
-   "pt-BR": "E eu retirei o meu OC depois de um tempo!",
-   "ru": "Снова выпустить мою OC через некоторое время!",
-   "th": "ดําเนินการ OC ของฉันอีกครั้งหลังจากบางเวลา!",
-   "vi": "Nhập lại OC của tôi sau một thời gian!",
-   "zh-Hans": "我的OC在一段时间后再次绘制!",
-   "zh-Hant": "我的OC在一段時間後再次繪製!"
-  },
-  "Drawing my OC in the Falling Meme! (A little offbeat)": {
-   "en": "Drawing my OC in the Falling Meme! (A little offbeat)",
-   "es": "¡Drawing my OC in the Falling Meme! (¡Una pequeña offbeat!)",
-   "id": "Menggambar OC saya di Meme Terjatuh! (A Little Offbeat)",
-   "ja": "ぼくのOCを落とすメイムで描く!(ちょっとしたオフビート)",
-   "pt-BR": "Descarregando o meu OC no Falling Meme! (um pouco offbeat)",
-   "ru": "Скачать мою OC в падающей меме! (маленький отбой)",
-   "th": "การวาด OC ของฉัน ใน The Falling Meme! (เล็กน้อย offbeat)",
-   "vi": "Nhấn OC của tôi trong Meme rơi! (một chút offbeat)",
-   "zh-Hans": "把我的OC在落下的Meme中绘制!(一小小跳动)",
-   "zh-Hant": "把我的OC在落下的Meme中繪製!(一小小跳動)"
-  },
-  "Episode 1 of Psychopath Game is almost ready!": {
-   "en": "Episode 1 of Psychopath Game is almost ready!",
-   "es": "¡El primer episodio del juego de psicopatía está casi listo!",
-   "id": "Episode 1 dari Game Psychopath hampir siap!",
-   "ja": "第1話 心理学のゲームは、ほぼ準備が整った!",
-   "pt-BR": "Episódio 1 de Psicopath Game está quase pronto!",
-   "ru": "Епизод 1 игры «Психопат» уже почти готов!",
-   "th": "Episode 1 ของเกม Psychopath เป็นเกือบพร้อม!",
-   "vi": "Chương 1 của Psychopath Game gần như đã sẵn sàng!",
-   "zh-Hans": "第1集 精神病游戏几乎准备好了!",
-   "zh-Hant": "第1集 精神病遊戲幾乎準備好了!"
-  },
-  "Fan art for 103!": {
-   "en": "Fan art for 103!",
-   "es": "¡Fan Art para 103!",
-   "id": "Sukses untuk 103!",
-   "ja": "ファンアート103!",
-   "pt-BR": "Fãs de arte para 103!",
-   "ru": "Искусство для 103!",
-   "th": "มือสมัครเล่นสําหรับ 103!",
-   "vi": "Phim nghệ thuật 103!",
-   "zh-Hans": "第103章 爱情!",
-   "zh-Hant": "第103章 愛情!"
-  },
-  "Fan art for 햄보카도! ❤️": {
-   "en": "Fan art for hamburger!",
-   "es": "¡Fan art for hamburguesas! ❤️",
-   "id": "Fan art untuk hamburger juga! ❤️",
-   "ja": "ハンボカのためのファンアート!",
-   "pt-BR": "Fãs de arte para o hambúrguer! ❤️",
-   "ru": "Фан-арт для гамбургеров! ❤️",
-   "th": "Fan art for แฮมบ็อกโก! ❤️",
-   "vi": "Fan art for hamburger! ❤️",
-   "zh-Hans": "Fan art for 汉堡! ❤️",
-   "zh-Hant": "Fan art for 漢堡! ❤️"
-  },
-  "Giving 체육이 a haircut | 44교시 생존수업": {
-   "en": "Giving Fitness a haircut  44-year-old survival class",
-   "es": "Giving Deporte a haircut  44 lecciones de supervivencia",
-   "id": "Giving olahraga a haircut♰ 44Kelas kelangsungan hidup",
-   "ja": "Giving スポーツ a haircut♰ 44 生存レッスン",
-   "pt-BR": "Giving Exercício a haircut♰ 44a aula de sobrevivência",
-   "ru": "Обучение на 44-й классе по выживанию.",
-   "th": "Giving การออกกําลังกาย a haircutibh 44 การเรียนการออกกําลังกาย",
-   "vi": "Giving thể thao một haircut♰ 44Thể loại sinh tồn",
-   "zh-Hans": "Giving 体育 性交 A Haircut < 44 分 生存课程",
-   "zh-Hant": "Giving 體育 性交 A Haircut < 44 分 生存課程"
-  },
-  "GoGo Friends: Which member gave you the worst first impression?": {
-   "en": "GoGo Friends: Which member gave you the worst first impression?",
-   "es": "GoGo Friends: ¿Qué miembro le dio la peor primera impresión?",
-   "id": "GoGo Friends: anggota mana yang memberi Anda kesan pertama yang paling buruk?",
-   "ja": "GoGo Friends: どのメンバーがあなたに最悪の最初の印象を与えたのですか?",
-   "pt-BR": "GoGo Friends: Qual membro lhe deu a pior primeira impressão?",
-   "ru": "GoGo Friends: Какой член дал вам худшее первое впечатление?",
-   "th": "GoGo เพื่อน: สมาชิกใดให้ความประทับใจแรกที่ร้ายแรงที่สุด?",
-   "vi": "GoGo Friends: Thành viên nào cho bạn ấn tượng đầu tiên tồi tệ nhất?",
-   "zh-Hans": "GoGo Friends:哪个成员给了你最糟糕的第一印象?",
-   "zh-Hant": "GoGo Friends:哪個成員給了你最糟糕的第一印象?"
-  },
-  "Good luck to everyone taking exams! ❤️❤️": {
-   "en": "Good luck to everyone taking exams! ❤️❤️",
-   "es": "¡Buenos días a todos los que están tomando los exámenes!",
-   "id": "Selamat untuk semua yang mengikuti ujian!",
-   "ja": "みんなで試験を終えておめでとう!!",
-   "pt-BR": "Parabéns a todos que passam os exames!",
-   "ru": "Поздравляю всех с экзаменами!",
-   "th": "โชคดีกับทุกคนที่เข้าร่วมการสอบ! ❤️❤️",
-   "vi": "Chúc mừng tất cả mọi người tham gia kỳ thi! ❤️❤️",
-   "zh-Hans": "祝大家参加考试!好!",
-   "zh-Hant": "祝大家參加考試!好!"
-  },
-  "How’s my hand-drawn Gosegu fan art?": {
-   "en": "How’s my hand-drawn Gosegu fan art?",
-   "es": "¿Cómo es mi arte de fan Gosegu dibujada a mano?",
-   "id": "Bagaimana cara saya menggambarkan Gosegu fan art?",
-   "ja": "手で描かれたGoseguファンアートとは?",
-   "pt-BR": "Como é a minha arte de fã Gosegu?",
-   "ru": "Как выглядит мой рукоположенный Gosegu fan art?",
-   "th": "การออกแบบมือของฉัน Gosegu Fan Art เป็นอย่างไร?",
-   "vi": "Nghệ thuật fan Gosegu của tôi được vẽ bằng tay là gì?",
-   "zh-Hans": "我的手绘Gosegu粉丝艺术是什么样子?",
-   "zh-Hant": "我的手繪Gosegu粉絲藝術是什麼樣子?"
-  },
-  "I changed my art style a bit! How is it? (Full version if you like it!)": {
-   "en": "I changed my art style a bit! How is it? (Full version if you like it!)",
-   "es": "¿Cómo es mi estilo de arte? (versión completa si te gusta!)",
-   "id": "Saya mengubah gaya seni saya sedikit! bagaimana rasanya? (versi penuh jika Anda suka!)",
-   "ja": "私のスタイルを少し変更しました! どうですか? (完全版が好きなら!)",
-   "pt-BR": "Eu mudei meu estilo de arte um pouco! como é? (versão completa se você gostar!)",
-   "ru": "Я немного изменил свой стиль искусства!Как это? (полная версия, если вам нравится!)",
-   "th": "ฉันเปลี่ยนสไตล์ศิลปะของฉันเล็กน้อย! มันเป็นอย่างไร? (เวอร์ชันเต็มถ้าคุณชอบ!)",
-   "vi": "Tôi đã thay đổi phong cách nghệ thuật của tôi một chút! (thiết kế đầy đủ nếu bạn thích nó!)",
-   "zh-Hans": "我改变了我的艺术风格一点!它是什么样子?(如果你喜欢的话,完整版本!)",
-   "zh-Hant": "我改變了我的藝術風格一點!它是什麼樣子?(如果你喜歡的話,完整版本!)"
-  },
-  "I drew the Siren from Chiikawa!": {
-   "en": "I drew the Siren from Chiikawa!",
-   "es": "¡Tengo la sirena de Chiikawa!",
-   "id": "Saya mengambil sirene dari Chiikawa!",
-   "ja": "シリナをチイカワから引き出しました!",
-   "pt-BR": "Eu tiruei a sirena de Chiikawa!",
-   "ru": "Я взял сирен из Чикавы!",
-   "th": "ฉันได้ดึงซีรีนจาก Chiikawa!",
-   "vi": "Tôi đã lấy Siren từ Chiikawa!",
-   "zh-Hans": "我把西兰从西雅图拿出来了!",
-   "zh-Hant": "我把西蘭從西雅圖拿出來了!"
-  },
-  "I just felt like drawing 44교시 생존수업": {
-   "en": "I just felt like drawing the 44th Survival Class.",
-   "es": "Me sentía como dibujar 44 clases de supervivencia.",
-   "id": "Saya hanya merasa seperti menggambar 44Kelas Survival",
-   "ja": "僕は44年生のレッスンを描くような気がした。",
-   "pt-BR": "Eu só senti como desenhar 44a aula de sobrevivência",
-   "ru": "Я просто почувствовал, как рисуть 44-й класс выживания",
-   "th": "I just felt like drawing 44 หลักสูตรการอยู่รอด",
-   "vi": "I just felt like drawing 44Thể loại sinh tồn",
-   "zh-Hans": "我只是感觉像绘画44学期生存课",
-   "zh-Hant": "我只是感覺像繪畫44學期生存課"
-  },
-  "I just wanted to be friends! (1) | 44교시 생존수업": {
-   "en": "I just wanted to be friends! ( 1 )",
-   "es": "¡Yo sólo quería ser amigos! ( 1 )  44",
-   "id": "I just wanted to be friends! ( 1 )   四十四",
-   "ja": "I just wanted to be friends! ( 1 ) ラジオ 44 生存レッスン",
-   "pt-BR": "Eu só queria ser amigo! ( 1 2 )",
-   "ru": "Я просто хотел быть друзьями! ( 1 2 44)",
-   "th": "I just wanted to be friends! (1) < 44 หลักสูตรการอยู่รอด",
-   "vi": "I just wanted to be friends! (tạm dịch: Tôi chỉ muốn trở thành bạn bè!)",
-   "zh-Hans": "I just wanted to be friends! (1) <unk> 44 生存课",
-   "zh-Hant": "I just wanted to be friends! (1) <unk> 44 生存課"
-  },
-  "I just wanted to be friends! (2) | 44교시 생존수업": {
-   "en": "I just wanted to be friends! ( 2 )",
-   "es": "¡Yo sólo quería ser amigo! ( 2 )  44",
-   "id": "I just wanted to be friends! (I hanya ingin menjadi teman)",
-   "ja": "I just wanted to be friends! (2) ラジオ 44 生存レッスン",
-   "pt-BR": "I just wanted to be friends! ( 2 ) Avaliações de 44o Curso de Sobrevivência",
-   "ru": "Я просто хотел быть друзьями! ( 2 ) Школа 44",
-   "th": "I just wanted to be friends! ( 2 )  44 หลักสูตรการอยู่รอด",
-   "vi": "I just wanted to be friends! (tạm dịch: Tôi chỉ muốn trở thành bạn bè!)",
-   "zh-Hans": "I just wanted to be friends!(二)  44 生存课",
-   "zh-Hant": "I just wanted to be friends!(二)  44 生存課"
-  },
-  "I just wanted to be friends! (3) | 44교시 생존수업": {
-   "en": "I just wanted to be friends! ( 3 )  44",
-   "es": "¡Yo sólo quería ser amigo! ( 4 )",
-   "id": "I just wanted to be friends! ( 3 )   四十四 生存課程",
-   "ja": "I just wanted to be friends! (3) ラジオ 44 生存レッスン",
-   "pt-BR": "I just wanted to be friends! ( 3 )   44o Curso de sobrevivência",
-   "ru": "Я просто хотел быть друзьями! ( 3 ) Школа 44",
-   "th": "I just wanted to be friends! ( 3 )  44  การเรียนการอยู่รอด",
-   "vi": "I just wanted to be friends! (tạm dịch: Tôi chỉ muốn trở thành bạn bè!)",
-   "zh-Hans": "I just wanted to be friends! (3)  44 生存课",
-   "zh-Hant": "I just wanted to be friends! (3)  44 生存課"
-  },
-  "I just wanted to be friends! (4) | 44교시 생존수업": {
-   "en": "I just wanted to be friends! (44)  44th Survival Class",
-   "es": "Quiero ser amigo! 4o.",
-   "id": "I just wanted to be friends! (44)  44Kelas Survival",
-   "ja": "I just wanted to be friends!(4 ) ラジオ 44 生存レッスン",
-   "pt-BR": "I just wanted to be friends! (44) Avaliações de 44o curso de sobrevivência",
-   "ru": "Я просто хотел быть друзьями! (44) < 44>",
-   "th": "I just wanted to be friends! (4)  44  การเรียนการอยู่รอด",
-   "vi": "I just wanted to be friends! (44) Ăn học 44Thể loại:Sự tồn tại",
-   "zh-Hans": "I just wanted to be friends!(四)  44 生存课",
-   "zh-Hant": "I just wanted to be friends!(四)  44 生存課"
-  },
-  "I just wanted to be friends! | 44교시 생존수업": {
-   "en": "I just wanted to be friends!   44",
-   "es": "Quiero ser amigo!   44",
-   "id": "I just wanted to be friends!  44Kelas Keberadaan",
-   "ja": "I just wanted to be friends! ワイ 44 生存レッスン",
-   "pt-BR": "Eu só queria ser amigo!   44o curso de sobrevivência",
-   "ru": "Я просто хотел быть друзьями! ¦ 44 ¦ ¦",
-   "th": "I just wanted to be friends! < 44 หลักสูตรการอยู่รอด",
-   "vi": "I just wanted to be friends! Ấn Độ 44",
-   "zh-Hans": "I just wanted to be friends! <unk> 44 生存课",
-   "zh-Hant": "I just wanted to be friends! <unk> 44 生存課"
-  },
-  "I kept the original background | Pinterest": {
-   "en": "I kept the original background | Pinterest",
-   "es": "Mantengo el fondo original de Pinterest",
-   "id": "Saya menyimpan latar belakang asli dari Pinterest",
-   "ja": "オリジナルの背景を保存しました Pinterest",
-   "pt-BR": "Eu mantive o fundo original do Pinterest",
-   "ru": "Я сохранил оригинальный фон на Pinterest",
-   "th": "ฉันเก็บรวบรวมพื้นหลังเดิมของ Pinterest",
-   "vi": "Tôi đã giữ nền gốc của Pinterest",
-   "zh-Hans": "我保留了原始背景,Pinterest",
-   "zh-Hant": "我保留了原始背景,Pinterest"
-  },
-  "I really want to draw Belki lately@Belki (Note: This is one of Belki's favorite outfits)": {
-   "en": "I really want to draw Belki lately@Belki (Note: This is one of Belki's favorite outfits)",
-   "es": "Yo realmente quiero dibujar Belki lately@Belki (Nota: Este es uno de los vestidos favoritos de Belki)",
-   "id": "Saya benar-benar ingin menggambar Belki lately@Belki (Nota: Ini adalah salah satu pakaian favorit Belki)",
-   "ja": "私は本当にBelki lately@Belkiを描きたい(注:これはBelkiのお気に入りの服の1つです)",
-   "pt-BR": "Eu realmente quero desenhar Belki lately@Belki (Nota: Esta é uma das roupas favoritas de Belki)",
-   "ru": "Я действительно хочу нарисовать Belki lately@Belki (Примечание: это один из любимых одежды Belki)",
-   "th": "ฉันจริงๆต้องการทาสี Belki lately@Belki (หมายเหตุ: นี่เป็นชุดที่ชื่นชอบของ Belki)",
-   "vi": "Tôi thực sự muốn vẽ Belki lately@Belki (Note: Đây là một trong những trang phục yêu thích của Belki)",
-   "zh-Hans": "我真的想绘制Belki lately@Belki(注:这是Belki最喜欢的服装之一)",
-   "zh-Hant": "我真的想繪製Belki lately@Belki(注:這是Belki最喜歡的服裝之一)"
-  },
-  "I think Bacon turned out pretty well! 🥓": {
-   "en": "I think Bacon turned out pretty well! 🥓",
-   "es": "¡Creo que Bacon se hizo bastante bien!",
-   "id": "Saya pikir Bacon berjalan cukup baik!",
-   "ja": "やっぱりバコナはかなりうまくいったんですね!",
-   "pt-BR": "Eu acho que Bacon saiu bastante bem!",
-   "ru": "Я думаю, что Бакон оказался довольно хорошо!",
-   "th": "ฉันคิดว่า Bacon ได้ทํางานได้ดีมาก!",
-   "vi": "Tôi nghĩ Bacon đã làm khá tốt!",
-   "zh-Hans": "我想Bacon做得很好!",
-   "zh-Hant": "我想Bacon做得很好!"
-  },
-  "I think Luke’s part turned out well! | Mafia Game": {
-   "en": "I think Luke’s part turned out well! | Mafia Game",
-   "es": "Creo que la parte de Luke se ha ido bien! ♰ Mafia Game",
-   "id": "Saya pikir bagian Luke berjalan dengan baik! - Mafia Game",
-   "ja": "マフィア・ゲームがうまくいった! マフィー・ゲーム",
-   "pt-BR": "Eu acho que a parte de Luke saiu bem! ♰ Mafia Game",
-   "ru": "Я думаю, что часть Люка проделалась хорошо! - Mafia Game",
-   "th": "ฉันคิดว่าส่วนของ Luke ได้ดีขึ้น! ♰ Mafia Game",
-   "vi": "Tôi nghĩ phần của Luke đã làm tốt! - Mafia Game",
-   "zh-Hans": "我想卢克的一部分得到了好处! <unk> 黑手党游戏",
-   "zh-Hant": "我想盧克的一部分得到了好處! <unk> 黑手黨遊戲"
-  },
-  "I trapped 코루 in my phone! | Mafia Game": {
-   "en": "I trapped Coru in my phone! <unk> Mafia Game",
-   "es": "I trapped Coru in my phone! <unk> Mafia Juego",
-   "id": "I trapped Koro in my phone! <unk> Mafia Game",
-   "ja": "I trapped コルー in my phone!♰ マフィア ゲーム",
-   "pt-BR": "I trapped Coru in my phone! <unk> Mafia Game",
-   "ru": "I trapped Кору в моем телефоне! <unk> Mafia Game",
-   "th": "I trapped โคโร in my phone! <unk> Mafia Game",
-   "vi": "I trapped Coru in my phone! ♰ Mafia Game",
-   "zh-Hans": "I trapped 科鲁 in my phone! <unk> Mafia Game",
-   "zh-Hant": "I trapped 科魯 in my phone! <unk> Mafia Game"
-  },
-  "I used the 10B interview video as a reference!": {
-   "en": "I used the 10B interview video as a reference!",
-   "es": "¡Yo usé el video de la entrevista 10B como referencia!",
-   "id": "Saya menggunakan video wawancara 10B sebagai referensi!",
-   "ja": "10Bインタビュービデオを参考として使用しました!",
-   "pt-BR": "Eu usei o vídeo de entrevista 10B como referência!",
-   "ru": "Я использовал видео интервью 10Б в качестве ссылки!",
-   "th": "ฉันใช้วิดีโอสัมภาษณ์ 10B เป็นคําแนะนํา!",
-   "vi": "Tôi đã sử dụng video phỏng vấn 10B như một tham khảo!",
-   "zh-Hans": "我用了10B面试视频作为参考!",
-   "zh-Hant": "我用了10B面試視頻作爲參考!"
-  },
-  "If no one joins my collab (페콜), I’ll be so embarrassed 😭 Please tag me!": {
-   "en": "If no one joins my collab, I’ll be so embarrassed.",
-   "es": "Si nadie se une a mi colab (Pecol), I’ll be so embarrassed 😭 Please tag me!",
-   "id": "Jika tidak ada yang bergabung dengan kolab saya (Pecol), I’ll be so embarrassed <unk> Please tag me!",
-   "ja": "If no one joins my collab (ペコル) I’ll be so embarrassed ↓ Please tag me!",
-   "pt-BR": "Se ninguém se junta ao meu colab (Pecol), I’ll be so embarrassed <unk> Please tag me!",
-   "ru": "Если никто не присоединяется к моему коллабу, я буду так смущен <unk> Please tag me!",
-   "th": "If no one joins my collab, I’ll be so embarrassed 😭 Please tag me!",
-   "vi": "If no one joins my collab, I’ll be so embarrassed 😭 Please tag me!",
-   "zh-Hans": "If no one joins my collab, I’ll be so embarrassed ↓ Please tag me!",
-   "zh-Hant": "If no one joins my collab, I’ll be so embarrassed ↓ Please tag me!"
-  },
-  "Is anyone watching this late? Trick or treat! 🎃": {
-   "en": "Is anyone watching this late? Trick or treat! 🎃",
-   "es": "¿Alguien está mirando esto tarde? truco o trato!",
-   "id": "Apakah ada yang menonton ini terlambat? trik atau perlakuan!",
-   "ja": "誰か見て遅い? トリックか治療か!",
-   "pt-BR": "Alguém vê isso tarde? truque ou trata!",
-   "ru": "Кто-то смотрит на это поздно? трик или лечение!",
-   "th": "ใด ๆ ที่จะเห็นเรื่องนี้ช้าหรือไม่? เคล็ดลับหรือการรักษา!",
-   "vi": "Có ai nhìn thấy điều này muộn không? trick hoặc treat!",
-   "zh-Hans": "有没有人看过这个晚了?技巧或处理!",
-   "zh-Hant": "有沒有人看過這個晚了?技巧或處理!"
-  },
-  "Joining the fan art contest! @팬앝대회연_치이요": {
-   "en": "Joining the fan art contest!",
-   "es": "¡Junto al concurso de arte de fan!",
-   "id": "Bergabunglah dengan Konkurs Seni Fan!",
-   "ja": "ファンアーティストコンテストに参加! ファンアートコンテスト!",
-   "pt-BR": "Participar no Concurso de Fãs de Arte!",
-   "ru": "Присоединяйтесь к конкурсу фан-арт!",
-   "th": "Joining the fan art contest! @แฟนเทคนิคการแข่งขัน",
-   "vi": "Tham gia các cuộc thi nghệ thuật fan! @FanThuyết Minh",
-   "zh-Hans": "加入粉丝艺术竞赛! @ 粉丝艺术",
-   "zh-Hant": "加入粉絲藝術競賽! @ 粉絲藝術"
-  },
-  "Joining 꿈의악마’s Last Idol challenge!": {
-   "en": "Joining Dream Devil’s Last Idol Challenge!",
-   "es": "Unirse al Diablo de sueños’s Last Idol Challenge!",
-   "id": "Menerima Impian Iblis’s Last Idol Challenge!",
-   "ja": "サンタの最後のアイドルチャレンジ!",
-   "pt-BR": "Juntar-se ao sonho do demônio’s Last Idol Challenge!",
-   "ru": "«Последний идол» — последний идол!",
-   "th": "Joining ฝันของไดม์’s Last Idol challenge!",
-   "vi": "Tham gia Ước mơ của ma quỷ’s Last Idol Challenge!",
-   "zh-Hans": "加入 梦幻魔鬼’s Last Idol Challenge!",
-   "zh-Hant": "加入 夢幻魔鬼’s Last Idol Challenge!"
-  },
-  "Mafia Game is back! | Run Rabbit": {
-   "en": "Mafia Game is back! | Run Rabbit",
-   "es": "¡El juego de la mafia está de vuelta!  Run Rabbit",
-   "id": "Game Mafia Kembali! - Teka-teki Kembali",
-   "ja": "マフィアゲームが戻ってくる! ウサギを走る",
-   "pt-BR": "Jogo da Mafia está de volta! <Run Rabbit>",
-   "ru": "Игра Мафии возвращается! <Run Rabbit>",
-   "th": "เกม Mafia กลับมา! ไทย Run Rabbit",
-   "vi": "Trò chơi Mafia trở lại! - Run Rabbit",
-   "zh-Hans": "马菲亚游戏回来了! 跑兔子",
-   "zh-Hant": "馬菲亞遊戲回來了! 跑兔子"
-  },
-  "Mel: Help me out with this!!!!!! @멜로우TV": {
-   "en": "Mel: Help me out with this!!!!!!",
-   "es": "Mel: Help me out with this!!!!",
-   "id": "Mel: Help me out with this!!!!",
-   "ja": "Mel: Help me out with this!!!!!! @メロウTV",
-   "pt-BR": "Mel: Help me out with this!!!!!! @MeloTV",
-   "ru": "Mel: Help me out with this!!!!",
-   "th": "Mel: Help me out with this!!!!",
-   "vi": "Mel: Help me out with this!!!! @MeloutTV",
-   "zh-Hans": "Mel: Help me out with this!!!!!! @MeloTV",
-   "zh-Hant": "Mel: Help me out with this!!!!!! @MeloTV"
-  },
-  "Merry Christmas~~ A short tweening animation made with drawings": {
-   "en": "Merry Christmas~~ A short tweening animation made with drawings",
-   "es": "Merry Christmas ~ Una breve animación de tweening hecha con dibujos",
-   "id": "Merry Christmas ~ Animasi pendek yang dibuat dengan lukisan",
-   "ja": "クリスマスおめでとう♪ 短編アニメーション 絵画で作られた",
-   "pt-BR": "Feliz Natal - Uma animação de curta duração feita com desenhos",
-   "ru": "Поздравляем с Рождеством - короткая анимация, сделанная с рисунками",
-   "th": "สวัสดีคริสต์มาส~~ การ์ตูน Twining ที่สั้นทําด้วยภาพวาด",
-   "vi": "Hạnh Phúc Giáng Sinh ~ Một bộ phim hoạt hình ngắn được thực hiện với các bản vẽ",
-   "zh-Hans": "祝圣诞快乐～ 用绘画制作的短片动画",
-   "zh-Hant": "祝聖誕快樂～ 用繪畫製作的短片動畫"
-  },
-  "My Guma fan video took about a week! | @꿈의악마": {
-   "en": "My Guma fan video took about a week! <unk>",
-   "es": "My Guma fan video took about a week! <unk> <unk>",
-   "id": "My Guma fan video took about a week! <unk> @Mimpi Iblis",
-   "ja": "My Guma fan video took about a week! ワイヤー・デイモン",
-   "pt-BR": "My Guma fan video took about a week! <unk> <unk>",
-   "ru": "My Guma fan video took about a week! <unk> <unk>",
-   "th": "My Guma fan video took about a week! <unk> <unk>",
-   "vi": "My Guma fan video took about a week! <unk> <unk> 夢の悪魔",
-   "zh-Hans": "My Guma fan video took about a week! <unk> <unk>",
-   "zh-Hant": "My Guma fan video took about a week! <unk> <unk>"
-  },
-  "My OC and an imaginary pet take on the “I Don’t Wish You Unhappiness” challenge": {
-   "en": "My OC and an imaginary pet take on the “I Don’t Wish You Unhappiness” challenge",
-   "es": "Mi OC y un animal de origen imaginario toman el reto “No te quiero la infelicidad”",
-   "id": "OC saya dan hewan peliharaan imajinatif mengambil alih tantangan \"I Don't Wish You Unhappiness\"",
-   "ja": "私のOCと想像力のあるペットが「私はあなたに不幸を望んでいない」挑戦に参加します。",
-   "pt-BR": "Meu OC e um animal de estimação imaginário se juntam ao desafio \"Eu não quero que você infeliz\"",
-   "ru": "Мой ОК и воображаемая домашняя любимец принимают участие в вызове «Я не хочу, чтобы вы недовольны»",
-   "th": "OC ของฉันและสัตว์เลี้ยงที่มีความคิดสร้างสรรค์ใช้กับท้าทาย \"I Don't Wish You Unhappiness\"",
-   "vi": "OC của tôi và một con vật nuôi tưởng tượng đi vào thách thức \"Tôi không muốn bạn thất vọng\"",
-   "zh-Hans": "我的OC和一个想象性的宠物参加了“我不希望你不幸”的挑战",
-   "zh-Hant": "我的OC和一個想象性的寵物參加了“我不希望你不幸”的挑戰"
-  },
-  "My fan art of 월수’s 목수! That mask was tricky": {
-   "en": "My fan art of the moon’s wood! that mask was tricky",
-   "es": "La máscara era tricky! - The mask was tricky",
-   "id": "My fan art of Walsu’s kayu! That mask was tricky",
-   "ja": "My fan art of ウォルシュ’s 木! That mask was tricky",
-   "pt-BR": "O meu fã de arte de Lula’s madeira! That mask was tricky",
-   "ru": "My fan art of Уолсу’s дерево! That mask was tricky",
-   "th": "My fan art of โลก’s ไม้! That mask was tricky",
-   "vi": "Lời bài hát: That Mask Was Tricky",
-   "zh-Hans": "My fan art of 毛泽东’s 木材! That mask was tricky",
-   "zh-Hant": "My fan art of 毛澤東’s 木材! That mask was tricky"
-  },
-  "My first Gacha edit! What do you think?": {
-   "en": "My first Gacha edit! What do you think?",
-   "es": "Mi primer edit Gacha, ¿qué piensas?",
-   "id": "Saya pertama kali edit Gacha! apa pendapat Anda?",
-   "ja": "私の最初のガッシャ編集!どう思いますか?",
-   "pt-BR": "Meu primeiro Gacha edit! o que você acha?",
-   "ru": "Моя первая Gacha edit! что вы думаете?",
-   "th": "ของฉันครั้งแรก Gacha edit! คุณคิดอะไร?",
-   "vi": "Gacha edit đầu tiên của tôi! bạn nghĩ gì?",
-   "zh-Hans": "我的第一个Gacha编辑!你怎么看?",
-   "zh-Hant": "我的第一個Gacha編輯!你怎麼看?"
-  },
-  "My first upload! A Dorothy fan video": {
-   "en": "My first upload! A Dorothy fan video",
-   "es": "Mi primer upload! un video de Dorothy fan",
-   "id": "Saya pertama kali upload! a Dorothy fan video",
-   "ja": "私の最初のアップロード! A Dorothy ファン ビデオ",
-   "pt-BR": "Meu primeiro upload! um fã de Dorothy vídeo",
-   "ru": "Моя первая загрузка! A Dorothy fan video",
-   "th": "ของฉันครั้งแรก upload! A Dorothy fan วีดีโอ",
-   "vi": "Lời bài hát: A Dorothy Fan Video",
-   "zh-Hans": "我的第一个上传! A Dorothy 粉丝视频",
-   "zh-Hant": "我的第一個上傳! A Dorothy 粉絲視頻"
-  },
-  "My hand hurts after making this 😢 I loved the 집사TV musical!": {
-   "en": "My hand hurts after making this I loved the houseTV musical!",
-   "es": "Mi mano lesiona después de hacer esto 👍 I loved the casaTV musical!",
-   "id": "Saya suka musik ini, saya suka musik ini!",
-   "ja": "My hand hurts after making this ↓ I loved the ホームテレビミュージカル!",
-   "pt-BR": "Meu braço dói depois de fazer isso <unk> Eu amei o musical da TV!",
-   "ru": "Моя рука болит после того, как сделал это <unk> I loved the Домашняя ТВ музыка!",
-   "th": "My hand hurts after making this 👍 I loved the บ้านTV musical!",
-   "vi": "My hand hurts after making this 👍 I loved the nhà TV nhạc!",
-   "zh-Hans": "My hand hurts after making this ↓ I loved the 主演TV musical!",
-   "zh-Hant": "My hand hurts after making this ↓ I loved the 主演TV musical!"
-  },
-  "My yandere character": {
-   "en": "My yandere character",
-   "es": "El personaje Yandere",
-   "id": "Karakter Yandere",
-   "ja": "ヤンダーの性格",
-   "pt-BR": "Meu caráter Yandere",
-   "ru": "Мой друг персонаж",
-   "th": "ของฉัน Yandere คุณภาพ",
-   "vi": "Nhân vật Yandere",
-   "zh-Hans": "我的Yandere性格",
-   "zh-Hant": "我的Yandere性格"
-  },
-  "My 유피아게임 video is here!": {
-   "en": "My video game is here!",
-   "es": "¡Mi video de juego es aquí!",
-   "id": "Video game ini ada di sini!",
-   "ja": "私のユーピーゲームビデオはこちら!",
-   "pt-BR": "Meu vídeo de jogo é aqui!",
-   "ru": "Мой видеоролик здесь!",
-   "th": "วิดีโอเกมของฉันที่นี่!",
-   "vi": "Video game của tôi ở đây!",
-   "zh-Hans": "我的游戏视频在这里!",
-   "zh-Hant": "我的遊戲視頻在這裏!"
-  },
-  "Nappa General Hospital | Mellow TV Fan Video": {
-   "en": "Nappa General Hospital | Mellow TV Fan Video",
-   "es": "SiguienteSiguienteNeppa Hospital General Mellow TV Fan Video",
-   "id": "Rumah Sakit Umum Nappa Mellow TV Fan Video",
-   "ja": "ナップパ 一般病院  青色 TV ファン ビデオ",
-   "pt-BR": "Atividades do Hospital de Nappa Mellow TV Fan Video",
-   "ru": "Наппа Генерал Больница Mellow ТВ Фан Видео",
-   "th": "Nappa General Hospital Mellow วีดีโอ Fan",
-   "vi": "Nappa General Hospital Mellow TV Fan Video",
-   "zh-Hans": "Nappa 一般医院 <unk> Mellow TV Fan 视频",
-   "zh-Hant": "Nappa 一般醫院 <unk> Mellow TV Fan 視頻"
-  },
-  "Next week is packed. I want to finish this and get back to drawing!": {
-   "en": "Next week is packed. I want to finish this and get back to drawing!",
-   "es": "La próxima semana está envasada. quiero terminar esto y volver a dibujar!",
-   "id": "Minggu depan sudah selesai. saya ingin menyelesaikan ini dan kembali untuk menggambar!",
-   "ja": "来週はパッケージです!これを完成させ、再び絵を描くことに戻りたい!",
-   "pt-BR": "A próxima semana está embalada. quero terminar isso e voltar a desenhar!",
-   "ru": "Следующая неделя упакована. я хочу закончить это и вернуться к рисунку!",
-   "th": "สัปดาห์ที่ถัดไปจะบรรจุ ฉันต้องการที่จะเสร็จสิ้นสิ่งนี้และกลับไปที่วาดภาพ!",
-   "vi": "Tuần sau là gói. tôi muốn kết thúc điều này và trở lại để vẽ!",
-   "zh-Hans": "下周是包装的,我想完成这一点,然后回到绘画!",
-   "zh-Hant": "下週是包裝的,我想完成這一點,然後回到繪畫!"
-  },
-  "One school nurse, as requested! The PE teacher is a bonus ❤️ | 44교시 생존수업": {
-   "en": "One school nurse, as requested! The PE teacher is a bonus ❤️   44th school nurse as requested",
-   "es": "One school nurse, as requested! The PE teacher is a bonus ❤️   44 lecciones de supervivencia",
-   "id": "One school nurse, as requested! The PE teacher is a bonus ❤️ <unk> 44Kelas kelangsungan hidup",
-   "ja": "One school nurse, as requested! The PE teacher is a bonus ❤️  44 学期生存レッスン",
-   "pt-BR": "One school nurse, as requested! The PE teacher is a bonus ❤️  44a aula de sobrevivência",
-   "ru": "One school nurse, as requested! The PE teacher is a bonus ❤️  44 уроки выживания",
-   "th": "One school nurse, as requested! The PE teacher is a bonus ❤️  44   การเรียนการออกกําลังกาย",
-   "vi": "One school nurse, as requested! The PE teacher is a bonus ❤️ <unk> 44Thể loại sinh tồn",
-   "zh-Hans": "One school nurse, as requested! The PE teacher is a bonus ❤️ <unk> 44 教学生存课程",
-   "zh-Hant": "One school nurse, as requested! The PE teacher is a bonus ❤️ <unk> 44 教學生存課程"
-  },
-  "Pink suits us! 💗 | 히어로 동물즈": {
-   "en": "Pink suits us!   Hero animals",
-   "es": "¡Pink suits us! <unk> <unk> Héroe Animales",
-   "id": "Pink Suits Us!   英雄 hewan",
-   "ja": "ピンクは私たちに合う!  ヒーロー 動物たち",
-   "pt-BR": "Pink suits us! <unk> <unk> Héroe Animais",
-   "ru": "Pink suits us!   Герой животных",
-   "th": "Pink suits us! <unk> <unk> โฮโร่สัตว์",
-   "vi": "Pink suits us!   Động vật anh hùng",
-   "zh-Hans": "Pink Suits Us!  英雄 动物",
-   "zh-Hant": "Pink Suits Us!  英雄 動物"
-  },
-  "Please ignore the floating candle 😭 @이다_팬앝대회": {
-   "en": "Please ignore the floating candle",
-   "es": "Please ignore the floating candle 😭 @da_Planet",
-   "id": "Please ignore the floating candle (Proses untuk mengabaikan bunga bunga)",
-   "ja": "Please ignore the floating candle ↓ @ダン・ファンコンテスト",
-   "pt-BR": "Please ignore the floating candle  @a_fãs",
-   "ru": "Please ignore the floating candle ↓ @да_Пан-Конкурс",
-   "th": "Please ignore the floating candle 🙏🏻 @ดี_การแข่งขัน",
-   "vi": "Please ignore the floating candle (Lời khuyên)",
-   "zh-Hans": "Please ignore the floating candle <unk> @ 是_ 球迷比赛",
-   "zh-Hant": "Please ignore the floating candle <unk> @ 是_ 球迷比賽"
-  },
-  "Please ignore the missing wings at the start ㅠㅠ | Baumkuchen End Roll": {
-   "en": "Please ignore the missing wings at the start ㅠㅠ | Baumkuchen End Roll",
-   "es": "Por favor, ignore las alas perdidas en el comienzo ᅲᅲ Baumkuchen End Roll",
-   "id": "Silakan mengabaikan sayap yang hilang pada permulaan ᅲᅲ Baumkuchen End Roll",
-   "ja": "初めに欠けている翼を無視してください ↓↓ Baumkuchen End Roll",
-   "pt-BR": "Por favor, ignore as asas perdidas no começo ᅲᅲ Baumkuchen End Roll",
-   "ru": "Пожалуйста, игнорируйте пропавшие крылья на начальном этапе ᅲᅲ Baumkuchen End Roll",
-   "th": "โปรด ignore the missing wings at the start ᅲᅲ Baumkuchen End Roll",
-   "vi": "Vui lòng bỏ qua các cánh bị mất ở đầu   Baumkuchen End Roll",
-   "zh-Hans": "请忽略在开始时缺失的翅膀   巴姆库切恩终点轮子",
-   "zh-Hant": "請忽略在開始時缺失的翅膀   巴姆庫切恩終點輪子"
-  },
-  "Psychopath Game, Ep. 1: Her Note (Reupload)": {
-   "en": "Psychopath Game, Ep. 1: Her Note (Reupload)",
-   "es": "Psicopath Game, Episodio 1: Su nota (Reupload)",
-   "id": "Game Psikopat, Episode 1: Tanda-tanda Dia (Putar kembali)",
-   "ja": "心理学のゲーム、エピソード1:彼女のノート(再アップロード)",
-   "pt-BR": "Psicopath Game, Episódio 1: Sua Nota (Re-upload)",
-   "ru": "Психопатская игра, Эпизод 1: Ее заметка (Перенаправлено)",
-   "th": "เกมจิตเวช, ฉบับที่ 1: ความหมายของเธอ (อัพโหลดใหม่)",
-   "vi": "Trò chơi tâm thần, Chương 1: Ghi chú của cô ấy (Reupload)",
-   "zh-Hans": "心理学游戏,第1集:她的笔记(重载)",
-   "zh-Hant": "心理學遊戲,第1集:她的筆記(重載)"
-  },
-  "Psychopath Game: Purple | “What if you spill the ink?!” 🩸": {
-   "en": "Psychopath Game: Purple | “What if you spill the ink?!” 🩸",
-   "es": "Psicopatía Juego: Purple Chateau “¿Qué pasa si rompe la tinta?!”",
-   "id": "Game Psikopat: Purple♰ “Bagaimana jika Anda menghancurkan tinta?!”",
-   "ja": "心理学ゲーム:ピアノの<「あなたがインクを壊すならどうする?」",
-   "pt-BR": "Jogo de Psicopata: Purple Chateau “O que acontece se você quebrar a tinta?!”",
-   "ru": "Психопатская игра: Пурпурная «Что делать, если вы разрываете коктейль?»",
-   "th": "เกมจิตเวช: Purple ควย “อะไรถ้าคุณปลดลอก ink?!”",
-   "vi": "Trò chơi tâm lý học: Purple♰ “Làm thế nào nếu bạn xé đĩa?!”",
-   "zh-Hans": "心理学游戏:紫色<unk>子“你打破墨水怎么办?”",
-   "zh-Hant": "心理學遊戲:紫色<unk>子“你打破墨水怎麼辦?”"
-  },
-  "Pure Vanilla Cookie and Shadow Milk Cookie play chess! | CookieRun: Kingdom": {
-   "en": "Pure Vanilla Cookie and Shadow Milk Cookie play chess! | CookieRun: Kingdom",
-   "es": "Pure Vanilla Cookie y Shadow Milk Cookie juega al ajedrez! <unk> CookieRun: Reino",
-   "id": "Pure Vanilla Cookie dan Shadow Milk Cookie bermain catur! <unk> CookieRun: Kingdom",
-   "ja": "純粋なヴァニラ・クッキーと影のミルク・クッキがチェスをプレイする! <unk> CookieRun: Kingdom",
-   "pt-BR": "Pure Vanilla Cookie e Shadow Milk Cookie jogo de xadrez!  CookieRun: Reino",
-   "ru": "Чистый Ванильский Куклы и Сянка Молочный Куклы играют в шахматы! <unk> CookieRun: Kingdom",
-   "th": "คุกกี้แวนิลบริสุทธิ์และคุกกี้นมเงาเล่นช็อก! <unk> CookieRun: พระราชอาณาจักร",
-   "vi": "Pure Vanilla Cookie và Shadow Milk Cookie chơi cờ cờ! ♰ CookieRun: Vương quốc",
-   "zh-Hans": "纯瓦尼拉 Cookie 和 阴影牛奶 Cookie 玩棋! <unk> CookieRun: 王国",
-   "zh-Hant": "純瓦尼拉 Cookie 和 陰影牛奶 Cookie 玩棋! <unk> CookieRun: 王國"
-  },
-  "Rabbit Hole cards | @Chichu_n2b": {
-   "en": "Rabbit Hole cards | @Chichu_n2b",
-   "es": "Cortes de caballos de caballo @Chichu_n2b",
-   "id": "Kartu Hole Rabbit @Chichu_n2b",
-   "ja": "ラビット ホール カード  @Chichu_n2b",
-   "pt-BR": "Cápsulas de Cápsula Cápsul @Chichu_n2b",
-   "ru": "Карты коньяка / Chichu_n2b",
-   "th": "ตุ๊กตา Hole บัตร ควย @Chichu_n2b",
-   "vi": "Thỏ Hole thẻ mảnh @Chichu_n2b",
-   "zh-Hans": "兔子洞 卡片 <unk> @Chichu_n2b",
-   "zh-Hant": "兔子洞 卡片 <unk> @Chichu_n2b"
-  },
-  "Remaking my very first video! @DorothyGames": {
-   "en": "Remaking my very first video! @DorothyGames",
-   "es": "¡Remake mi primer video! @DorothyGames",
-   "id": "Menarik video pertama saya! @DorothyGames",
-   "ja": "初めてのビデオをリリース! @DorothyGames",
-   "pt-BR": "Remake meu primeiro vídeo! @DorothyGames",
-   "ru": "Сделайте мой первый видеоролик! @DorothyGames",
-   "th": "Remaking ของฉัน วิดีโอแรกมาก! @DorothyGames",
-   "vi": "Tải về video đầu tiên của tôi! @DorothyGames",
-   "zh-Hans": "重新播放我的第一段视频! @DorothyGames",
-   "zh-Hant": "重新播放我的第一段視頻! @DorothyGames"
-  },
-  "Should I draw more by hand?": {
-   "en": "Should I draw more by hand?",
-   "es": "¿Debería hacer más de mano?",
-   "id": "Bisakah saya menggambar lebih banyak dengan tangan?",
-   "ja": "もっと手で描くべきか?",
-   "pt-BR": "Devo desenhar mais pela mão?",
-   "ru": "Нужно ли мне больше рисовать рукой?",
-   "th": "ฉันควรพิมพ์เพิ่มเติมด้วยมือหรือไม่",
-   "vi": "Tôi có nên vẽ nhiều hơn bằng tay không?",
-   "zh-Hans": "我要用手画更多吗?",
-   "zh-Hant": "我要用手畫更多嗎?"
-  },
-  "So much lag… Leave your Q&A questions in the comments!": {
-   "en": "So much lag… Leave your Q&A questions in the comments!",
-   "es": "¡Las preguntas de Q&A en los comentarios!",
-   "id": "Tinggalkan pertanyaan Q&A Anda di komentar!",
-   "ja": "Q&Aの質問をコメントに残して下さい!",
-   "pt-BR": "Deixe suas perguntas Q&A nos comentários!",
-   "ru": "Оставьте свои вопросы Q&A в комментариях!",
-   "th": "น้อยมาก... ปล่อยคําถาม Q&A ของคุณในความคิดเห็น!",
-   "vi": "Lời bài hát: Leave Your Q&A Questions in the Comments!",
-   "zh-Hans": "那么多彩......留下你的Q&A问题在评论中!",
-   "zh-Hant": "那麼多彩......留下你的Q&A問題在評論中!"
-  },
-  "Sorry I couldn’t upload every day! | 44교시 생존수업": {
-   "en": "Sorry I couldn’t upload every day!   四十四",
-   "es": "Sorry I couldn't upload every day!   ─ ─  ̄ ̄ ─ ̄",
-   "id": "Sorry I couldn’t upload every day!   ☆ ☆   ☆  ☆",
-   "ja": "Sorry I couldn’t upload every day! ラジオ 44 生存レッスン",
-   "pt-BR": "Sorry I couldn’t upload every day!                  √  √ √   √    √     √ □  □  □ □  □  □ √ ◦ □ ◦  ◦  ‒  ‒  ◦ ‒ ‒  ‒ □ ‒  ‒ √ ‒ ◦  ◦ ◦   ◦ √ ∙  ∙  ∙  ∙ √           ¤  ▸  ̄  ±    ̄  ̄ ",
-   "ru": "Sorry I couldn’t upload every day! ¦ ¦ ± ¦ ̄ ¦  ¦ ─ ¦ † ¦ ¤ ¦ √ ¦  ¦ ‒ ¦  ¦ □ ¦ ∙ ¦  ¦  ¦ ≥ ¦ ¬ ¦ ⇒ ¦ ≤ ¦ ◄ ¦ ¢ ¦ ƒ ¦ Ÿ ¦ ≈ ¦ ‰ ¦  ¦ 🎁 ¦  ¦  ¦  ¦  ¦ ⋅ ¦  ¦ ⇐ ¦ ▸ ¦ ➡ ¦ ↓ ¦ ￼ ¦ ∞ ¦  ¦  ¦ ¥ ¦  ¦ \u0000 ¦ ↔ ¦ ̊ ¦ ⁄ ¦ ◾ ¦",
-   "th": "Sorry I couldn’t upload every day!   การเรียนการรักษาชีวิต",
-   "vi": "Sorry I couldn’t upload every day!   Đọc thêm",
-   "zh-Hans": "Sorry I couldn’t upload every day!   生存课 四十四",
-   "zh-Hant": "Sorry I couldn’t upload every day!   生存課 四十四"
-  },
-  "Subak’s remix!": {
-   "en": "Subak’s remix!",
+  "#팬아트대회": {},
+  "#팬영상": {},
+  "#퍼플": {},
+  "#페인트통챌린지": {},
+  "#페콜": {},
+  "#퓨바#쉐밀#쿠키런킹덤#다메다메": {},
+  "#플레이리스트": {},
+  "#핀터레스트": {},
+  "#하츠네미쿠": {},
+  "#할로윈": {},
+  "#햄보카도": {},
+  "#혜요#권루트#리즘아도와줘": {},
+  "#홍챠": {},
+  "#훌라후프": {},
+  "#히어로동물즈": {},
+  "(음원: 유해나)": {
+   "en": "(Source : The Hunt)",
+   "es": "(Según la razón)",
+   "id": "(Bahasa Inggeris : Hujung",
+   "ja": "(出典: ユダヤ)",
+   "pt-BR": "(Não é bom)",
+   "ru": "(Стоит под названием Уайт)",
+   "th": "(แหล่งกําเนิด: โฮนต์)",
+   "vi": "(Tạm dịch: Lời khuyên)",
+   "zh-Hans": "(原文: 可口可乐)",
+   "zh-Hant": "(原文: 可口可樂)"
+  },
+  "(참고: 벨키님이 좋아하는 코디중 하나이다￼)": {
+   "en": "(Note: Belki is one of his favourite codes.)",
+   "es": "(Sí, es una de las películas favoritas de Belki)",
+   "id": "(Baca juga: Salah satu kode favorit Belki)",
+   "ja": "(注:ベルキーが好きなコディの一つです。",
+   "pt-BR": "(Este é um dos livros favoritos de Belki)",
+   "ru": "(Один из любимых кодистов Белки)",
+   "th": "(หมายเหตุ: บลกี่เป็นหนึ่งในโค้ดที่คุณชื่นชอบ)",
+   "vi": "(Điều này là một trong những bài viết yêu thích của Bella)",
+   "zh-Hans": "(注:贝尔基是你最喜欢的代码之一)",
+   "zh-Hant": "(注:貝爾基是你最喜歡的代碼之一)"
+  },
+  "(🩸주의!) 싸이코패스게임 퍼플. ??: 먹물흘리면 어떡해!!": {
+   "en": "What about the food? - What about the diet? - What to eat?",
+   "es": "¿Qué es la comida? ¿qué es la comida?, ¿qué es el alimento?",
+   "id": "Apa yang akan terjadi jika Anda makan? - Psikopat.",
+   "ja": "パイロット・パイロイト・パイロン? 食べるならどうするの?",
+   "pt-BR": "O que fazer com a alimentação? – O que fazer? – O Que fazer com a comida?",
+   "ru": "Психологическая диета: что делать, если вы едите?",
+   "th": "สะดวกทางจิตเวชศาสตร์: ถ้าคุณกินอะไร!",
+   "vi": "- Chị ơi, em có ăn gì không? - Chị hỏi: - Chị ăn gì không!",
+   "zh-Hans": "生理生理:吃什么?吃什么!吃什么?",
+   "zh-Hant": "生理生理:喫什麼?喫什麼!喫什麼?"
+  },
+  "(🩸주의)": {
+   "en": "( by the United States )",
+   "es": "( en el caso de los",
+   "id": "(dalam hal ini)",
+   "ja": "(の)",
+   "pt-BR": "( em um dia )",
+   "ru": "( в том числе и",
+   "th": "(การจัดงาน)",
+   "vi": "(Nhân viên)",
+   "zh-Hans": "( )",
+   "zh-Hant": "( )"
+  },
+  ")": {},
+  ") 🎬 편집: Alight Motion": {
+   "en": "Published by: Alight Motion",
+   "es": "Etiquetas: Alight Motion",
+   "id": "Pengarang: Alight Motion",
+   "ja": "編集者: Alight Motion",
+   "pt-BR": "Direção: Alight Motion",
+   "ru": "Исполнитель: Alight Motion",
+   "th": "ภาษาไทย: Alight Motion",
+   "vi": "Tác giả: Alight Motion",
+   "zh-Hans": "编辑: Alight Motion",
+   "zh-Hant": "編輯: Alight Motion"
+  },
+  "103님 팬아트 그렸어여!! ‘저는 INFP입니다’ 좋아하는 분들 같이 봐요.": {
+   "en": "“I’m INFP!” – I’m INF! – I’ve been INF!",
+   "es": "¡¡¡¡¡ ¡¡¡ ¡ ¡¡¡!¡¡¡¿¡¡¡Sí!¡¡ ¡¿¡¡ ¡!¡¡¿¿¡¡¿ ¡¡¡¿!¡¡! ¡¡¡ ¿¡¡¡! ¿¡¡ ¡!!¡¡¡Puedo a los que me gustan!¡¡",
+   "id": "“Saya adalah orang-orang yang menyukai INFP.",
+   "ja": "ファンアート103!『私はINFPです』好きな人たちと一緒に見る。",
+   "pt-BR": "Acho que eu sou um rapaz! #103 Eu sou um rapaza! #104 Eu sou um fã!",
+   "ru": "«Я – один из любимых!» — «Я – одна из любимых».",
+   "th": "103 แพนต์! “ฉันเป็น INFP” ดูกับคนที่คุณชอบ",
+   "vi": "“Tôi là người yêu mến INFP!” – “Tôi yêu INFP!”",
+   "zh-Hans": "第103章 我是Infp!我喜欢的人",
+   "zh-Hant": "第103章 我是Infp!我喜歡的人"
+  },
+  "103님 팬아트!!": {
+   "en": "The 103th Fan!",
+   "es": "¡103 ¡Pantón!",
+   "id": "103. dan yang lain!",
+   "ja": "第103話 ファンタジー!!",
+   "pt-BR": "103. o Senhor do Senhor!",
+   "ru": "103-й фэнтекс!",
+   "th": "103 ชาย!",
+   "vi": "Chương 103 - Thần Khí!",
+   "zh-Hans": "第103章 天才!",
+   "zh-Hant": "第103章 天才!"
+  },
+  "10B 면접 볼 때 그 영상을 참고해서 만든 ‘가희실격’이에여!": {
+   "en": "10B interview with the video that you’ve made!",
+   "es": "¡En el video de la entrevista de 10B, ¡¡¡¡¡ ¡¡¡!",
+   "id": "10B, yang membuat video itu menjadi ‘kecelakaan’!",
+   "ja": "10Bインタビューで、その動画を参照して作った「ガーシュタッチ」!",
+   "pt-BR": "10B: O vídeo que você faz é um “mortal”!",
+   "ru": "В интервью 10B вы увидите видео, которое вы создали!",
+   "th": "10B วิดีโอการสัมภาษณ์ที่ทําให้คุณ \"ไม่ดี\"!",
+   "vi": "10B: Xem video này khi xem video này!",
+   "zh-Hans": "10B面试时,你看到了这个“失败”的视频!",
+   "zh-Hant": "10B面試時,你看到了這個“失敗”的視頻!"
+  },
+  "10B 우노 영상이에여! 자막은… 포기했어여 ㅋㅋ": {
+   "en": "10B Uno video! subtitle... abandoned.",
+   "es": "10o B. ¡¡¡¡¡ ¡¡¡ ¡ ¡¡¡! ¡¡¡¿¡¡¡!¡¡¡¿¿¡¡ ¡!¡¡ ¡¿¡¡!",
+   "id": "10b. dan di dalamnya. . . . .",
+   "ja": "10B ウノビデオ! サブタイトル...あきらめました",
+   "pt-BR": "10o B. O vídeo está em jogo.",
+   "ru": "10 Б. Взрыв в видео! - Отказался",
+   "th": "10B วิดีโอ Unno! ใบสมัคร... ตกลงไป",
+   "vi": "10B video của Uno! chữ ký... đã từ bỏ",
+   "zh-Hans": "10B 视频!字幕...放弃了!",
+   "zh-Hant": "10B 視頻!字幕...放棄了!"
+  },
+  "10b님 오심!) 10b님의 우노^^(자막포기)": {
+   "en": "10b! 10b. 10b.",
+   "es": "¡¡¡¡¡ ¡¡¡ ¡ ¡¡¡! ¡¡¡¿¡¡¡!¡¡¡¿¿¡¡ ¡¿¡¡¿!¡¡ ¡!¡¡!",
+   "id": "10b. dan 10b. yang akan datang.",
+   "ja": "10Bのウノー! 10Bのオノー!",
+   "pt-BR": "10b! 10b! e 10b!",
+   "ru": "10 Б Б Б Б В В В В Б В В Б",
+   "th": "10b มา! 10b ของเรา!",
+   "vi": "10b (tạm dịch: 10b) - 10b (Tạm dịch: Tạm dịch: B) - 10B (tạm Dịch: B)",
+   "zh-Hans": "10b 来吧! 10b 来吧! 10B 来吧。",
+   "zh-Hant": "10b 來吧! 10b 來吧! 10B 來吧。"
+  },
+  "10b면접볼때 그 영상을 참고했습니다!!": {
+   "en": "I watched the video at the 10th time!!",
+   "es": "¡¡¡¡¡ ¡¡¡ ¡ ¡¡¡! ¡¡¡¿¡¡¡¿¿¡¡ ¡¿¡¡!¡¡¡ ¿¡¡¡!",
+   "id": "Saya sudah menonton video ini selama 10 menit!!",
+   "ja": "10 ビデオを観てきました!!",
+   "pt-BR": "Eu vi o vídeo em 10 minutos!!",
+   "ru": "10 видео, которые мы увидели!",
+   "th": "10 วิดีโอที่ฉันได้ดู !!",
+   "vi": "Mình đã xem 10 video này rồi!!",
+   "zh-Hans": "看完这张10张视频!",
+   "zh-Hant": "看完這張10張視頻!"
+  },
+  "1일1영 못해서 미안해여! 오뎅들ㅠㅠ": {
+   "en": "Sorry for not having one day!",
+   "es": "¡Sinceros por no ser 1 día!",
+   "id": "Maafkan saya karena tidak bisa melakukannya 1 hari.",
+   "ja": "1日1回も行かないのがごめんなさい!",
+   "pt-BR": "Desculpe por não ter 1 dia!",
+   "ru": "Прошу прощения за 1 день!",
+   "th": "ขอขอบคุณที่ 1 วันไม่ได้!",
+   "vi": "Xin lỗi vì không có 1 ngày!",
+   "zh-Hans": "1天不见了,对不起!",
+   "zh-Hant": "1天不見了,對不起!"
+  },
+  "200명 감사해여!! 풀버전도 기대해주세여 ❤️": {
+   "en": "Thank you for the 200! 🙂 I look forward to you.",
+   "es": "¡Gracias a los 200! ¡Esperamos que la versión completa sea!",
+   "id": "Terima kasih atas 200 kali!Selengkapnya",
+   "ja": "200名様のおかげです! プールバージョンも期待しています。",
+   "pt-BR": "Obrigado por 200 pessoas!Obrigado por todos!",
+   "ru": "Благодарю вас за 200 раз!Посмотрите!",
+   "th": "ขอบคุณ 200 คน! โปรดรอเวอร์ชันเต็ม",
+   "vi": "Cảm ơn các bạn! 200 lượt xem",
+   "zh-Hans": "谢谢你! 期待你! 希望你! 祝你!",
+   "zh-Hant": "謝謝你! 期待你! 希望你! 祝你!"
+  },
+  "200명감사해요!! 풀버전 장착하겠습니다 많관부!": {
+   "en": "Thank you for the 200! 🙂 I’m going to get a lot of money!",
+   "es": "¡Gracias a los 200! ¡¡¡¡¡ ¡¡¡ ¡ ¡¡¡!",
+   "id": "Terima kasih! 200 orang! saya akan menyiapkan banyak!",
+   "ja": "こんにちは! こんばんばん! こっちは! 200名!",
+   "pt-BR": "Obrigado! 200 pessoas! o que eu vou fazer!",
+   "ru": "Благодарю вас за 200! - Поздравляю вас!",
+   "th": "ขอบคุณ 200 คน! ปลั๊กเวอร์ชันจะติดตั้งจํานวนมาก!",
+   "vi": "Cảm ơn các bạn! 200 lượt xem!",
+   "zh-Hans": "谢谢你!我会把你当成一百个!",
+   "zh-Hant": "謝謝你!我會把你當成一百個!"
+  },
+  "44교시 생존수업 | 친구가 되고 싶었을 뿐인데! (4)": {
+   "en": "I just wanted to be a friend of the 44th Grade of Survival!",
+   "es": "Quiero ser mi amigo de la escuela de 44 años.",
+   "id": "Saya hanya ingin menjadi teman saya di kelas 44.",
+   "ja": "44 生存レッスン ワイは友達になりたかった! (4)",
+   "pt-BR": "Quero ser um amigo de 44 anos!",
+   "ru": "Я хочу быть друзьями 44-го класса!",
+   "th": "ฉันต้องการที่จะเป็นเพื่อนของโรงเรียนสี่สิบเกรด! (4)",
+   "vi": "Tôi chỉ muốn trở thành một người bạn trong lớp 44 của sinh tồn!",
+   "zh-Hans": "四十四年生生,我只想成为朋友!",
+   "zh-Hant": "四十四年生生,我只想成爲朋友!"
+  },
+  "44교시 생존수업 ‘친구가 되고 싶었을 뿐인데!’ 1편이에여. 여기서부터 봐주세여!": {
+   "en": "44th School of Survival: I just wanted to be a friend! 1st part.",
+   "es": "¡Sólo quiero ser mi amigo! 4o.- ¡Vamos a ver aquí!",
+   "id": "“Saya hanya ingin menjadi teman di kelas 44, saya hanya ingin menjadi kawan di kelas 4!”",
+   "ja": "44 生存レッスン「友達になりたかっただけ!」第1部 こっちから見てください!",
+   "pt-BR": "4o Dia da Vida: “Você quer ser um amigo!",
+   "ru": "«Четырехдесятидесятилетний урок «Я хочу быть другом!» — «Я хочу стать другом!»",
+   "th": "หลักสูตรการอยู่รอด 44 “ฉันต้องการที่จะเป็นเพื่อน!” ส่วนหนึ่ง. ดูจากที่นี่!",
+   "vi": "Chương 44: Tôi chỉ muốn trở thành một người bạn thôi! - Chương 1 - Hãy nhìn từ đây!",
+   "zh-Hans": "44 生存课“我只是想成为朋友!”第一部分,从这里看!",
+   "zh-Hant": "44 生存課“我只是想成爲朋友!”第一部分,從這裏看!"
+  },
+  "44교시 생존수업 ‘친구가 되고 싶었을 뿐인데!’ 3편이에여. 2편에 이어서 봐주세여!": {
+   "en": "I’d like to be a friend of the 44th class, I’d just want to be a girlfriend! 3.",
+   "es": "¡Sólo quiero ser mi amigo! 4o.- ¡Vamos a ser amigos!",
+   "id": "Saya ingin menjadi teman saya di kelas 44, saya ingin menjadi teman! 3.",
+   "ja": "生存レッスン44「友達になりたかっただけ!」第3部で2番目に続けて見てください!",
+   "pt-BR": "4o – “Você quer ser um amigo, eu quero ser um amigo!” 2o – “Eu quero ser um homem, eu quero estar um amigo!”",
+   "ru": "«Я хочу быть другом, я хочу быть другом!» — 2 ст.",
+   "th": "หลักสูตรการอยู่รอด 44 “ฉันต้องการที่จะเป็นเพื่อน!” ในส่วนที่ 3 ลองไปข้างหน้า!",
+   "vi": "Chương 44: Tôi chỉ muốn trở thành một người bạn! - Chương 3 - Xem tiếp!",
+   "zh-Hans": "生存课44“我只是想成为朋友!”第三部分,第二部分,继续看看!",
+   "zh-Hant": "生存課44“我只是想成爲朋友!”第三部分,第二部分,繼續看看!"
+  },
+  "44교시 생존수업 ‘친구가 되고 싶었을 뿐인데!’ 4편이에여. 3편 다음 이야기로 이어서 봐주세여!": {
+   "en": "I want to be a friend! 4th, 4th, 3th, and next story!",
+   "es": "¡Sólo me gustaría ser amigo! 4a parte. 3a parte.",
+   "id": "“Saya hanya ingin menjadi teman saya, saya hanya ingin menjadi kawan saya, saya ingin menjadi temanku, saya ingin jadi temanku, dan saya ingin menjadi kawanku, saya akan menjadi temanku.",
+   "ja": "44 生存レッスン「友達になりたかっただけ!」第4話 次の3話に続けて見てください!",
+   "pt-BR": "4o – “Você quer ser um amigo, você quer ser um irmão, você quer ficar um amigo, ele quer ser um homem, você quer estar um amigo, eu quer estar um homem, ele quer estar um irmão”.",
+   "ru": "«Четырехдесятидесяти лет назад» — «Я хочу быть другом!» — «Через три года» — «После три года»",
+   "th": "หลักสูตรการอยู่รอด 44 “ฉันต้องการที่จะเป็นเพื่อน!” ส่วนที่ 4 องไปข้างหน้า! ส่วนที่ 3 อ่านต่อไป!",
+   "vi": "Chương 44: Tôi chỉ muốn trở thành một người bạn thôi! - Chương 4 - Xem tiếp!",
+   "zh-Hans": "44 生存课“我只是想成为朋友!” 第4集 第三集 继续下一个故事!",
+   "zh-Hant": "44 生存課“我只是想成爲朋友!” 第4集 第三集 繼續下一個故事!"
+  },
+  "44교시 생존수업 보건이랑 체육이를 ‘진짜’ 사람으로 만들면 어떨까여? ❤️": {
+   "en": "What if the 44th class survival health and sporting become a ‘real’ person?",
+   "es": "¿Qué es lo que hace que la vida y la vida de los 44 años sean “reales”?",
+   "id": "Apa yang akan terjadi jika Anda menganggap diri Anda sebagai orang yang “sebenar” dalam kehidupan sehari-hari?",
+   "ja": "44 生存の健康とスポーツを「本当の」人間にするにはどうすればよいですか?",
+   "pt-BR": "Como é que a vida e a vida de uma pessoa “real” se tornam uma pessoa “executiva”?",
+   "ru": "Что делать, если вы хотите, чтобы ваш ребенок был «истинным» человеком?",
+   "th": "44 หลักสูตรการรักษาสุขภาพและการออกกําลังกายจะทําให้คน \"จริง\" ❤️",
+   "vi": "Chương 44: Làm thế nào để sinh tồn và thể thao trở thành một người thực sự?",
+   "zh-Hans": "四十四年生生生健康和健身会怎样成为“真正”的人?",
+   "zh-Hant": "四十四年生生生健康和健身會怎樣成爲“真正”的人?"
+  },
+  "44교시 생존수업 체육이 머리 다듬어봤어여^^ 어떤 머리가 더 어울리나여?": {
+   "en": "The 44th Grade of Survival Training: What hair is better?",
+   "es": "¿Cuáles son los cabellos más adecuados para tu vida? 44",
+   "id": "44.Apakah yang lebih baik untuk rambut Anda?",
+   "ja": "44年生の生存レッスンで頭を振り回す?どちらの頭が一番適している?",
+   "pt-BR": "4o - O que é o cabelo mais adequado para você?",
+   "ru": "В 44-м классе вы пробоваете волосы, а какие волосы лучше?",
+   "th": "44 หลักสูตรการออกกําลังกายการกู้สึกผมใดที่เหมาะกับผม",
+   "vi": "Chương 44: Đôi tóc nào tốt hơn?",
+   "zh-Hans": "第44课 生存训练 头发 哪个头发更适合?",
+   "zh-Hant": "第44課 生存訓練 頭髮 哪個頭髮更適合?"
+  },
+  "44교시 생존수업으로 만든 ‘친구가 되고 싶었을 뿐인데!’예여. 친구가 되고 싶었던 마음을 담아봤어요.": {
+   "en": "I’d like to be a friend, I’d just want to be a friends, I’m just want to become a friend.",
+   "es": "44 “Yo sólo quería ser amigo, yo quería ser amigo”.",
+   "id": "“Saya ingin menjadi teman saya, saya ingin menjadi kawan saya, saya hanya ingin menjadi teman.",
+   "ja": "生存レッスンで作った「友達になりたかっただけだ!」 はい、友達になりたくなった心を抱きしめた。",
+   "pt-BR": "“Quero ser um amigo, eu queria ser um amigo”, diz o professor.",
+   "ru": "В 44-м классе «Я просто хотел быть другом!» я хотел быть другом.",
+   "th": "44 หลักสูตรการอยู่รอดของฉัน “ฉันต้องการที่จะเป็นเพื่อน” ใช่ฉันต้องการที่จะกลายเป็นเพื่อน",
+   "vi": "Chương 44: Tôi muốn trở thành bạn, tôi muốn trở thành một người bạn.",
+   "zh-Hans": "四十四年生生生课的“我只是想成为朋友!” 是的,我想成为朋友的心。",
+   "zh-Hant": "四十四年生生生課的“我只是想成爲朋友!” 是的,我想成爲朋友的心。"
+  },
+  "@10Btenb": {},
+  "@Chichu_n2b": {},
+  "@DorothyGames": {},
+  "@꿈의악마": {},
+  "@루나레_lunared": {},
+  "@멜로우TV": {},
+  "@벨키": {},
+  "@샤라_TV": {},
+  "@이다_팬앝대회": {},
+  "@준브레드": {},
+  "@체시-chesi": {},
+  "@팬앝대회연_치이요": {},
+  "Q&A | 어우 렉 걸려… 질문은 댓글에 적어주세요": {
+   "en": "Q&A A A A A L L L L... Ask your questions in a comment",
+   "es": "Q&A A A A A R R R R A R R A A R A R A A A C...",
+   "id": "Q&A A A A A R R R R A R R A A R A R A T T T T C T T T D T T T",
+   "ja": "Q&A ワイ・レイク... 質問をコメントに書いてください",
+   "pt-BR": "Q&A A A A A R R R R A R R A A R A R A A A P A R A P A A R",
+   "ru": "Q&A A A A A R R R R... Задайте вопрос в комментарии",
+   "th": "Q&A ระยํา ระย่า ระยับ ระยาย ระย้อนคําถาม",
+   "vi": "Q&A Ăn Ăn... Đọc câu hỏi trong bình luận",
+   "zh-Hans": "Q&A 阿布雷克 取... 请在评论中提问",
+   "zh-Hant": "Q&A 阿布雷克 取... 請在評論中提問"
+  },
+  "Subak님의 리믹스!!": {
+   "en": "The Subak’s Remix!",
    "es": "¡El remix de Subak!",
-   "id": "Remix dari Subak!",
-   "ja": "サバクのリミックス!",
-   "pt-BR": "O remix do Subak!",
+   "id": "Kemenangan dari Subak!",
+   "ja": "サバクのリミックス!!",
+   "pt-BR": "O Remoção do Subak!",
    "ru": "Ремикс Субака!",
-   "th": "Subak ของ remix!",
-   "vi": "Thay đổi Subak!",
-   "zh-Hans": "Subak的回归!",
-   "zh-Hant": "Subak的迴歸!"
+   "th": "ซูเบิ้ล!",
+   "vi": "Lời bài hát: Subak!",
+   "zh-Hans": "Subak的Remix!",
+   "zh-Hant": "Subak的Remix!"
   },
-  "Taking a little shortcut with this one…": {
-   "en": "Taking a little shortcut with this one…",
-   "es": "Tome un poco de recorte con esta...",
-   "id": "Mengambil sedikit singkat dengan ini satu ...",
-   "ja": "この1つで少し短縮して・・・。",
-   "pt-BR": "Com um pequeno corte com este...",
-   "ru": "Принимая небольшое сокращение с этим...",
-   "th": "ใช้สั้น ๆ น้อย ๆ กับหนึ่งนี้ ...",
-   "vi": "Nhờ một chút ngắn gọn với cái này...",
-   "zh-Hans": "要把这件小事短暂的...",
-   "zh-Hant": "要把這件小事短暫的..."
+  "Subak님의 리믹스로 만든 영상이에여! 리믹스 버전도 같이 들어봐여.": {
+   "en": "Look at the video of Subak's Remix!",
+   "es": "¡Escucha la versión de Remote! – ¡Escuchad la versión de la versión de Subak!",
+   "id": "Baca juga: Video yang dibuat oleh Subak dengan remix!",
+   "ja": "Subakのリミックスで作られたビデオ!リミックスのバージョンも聴いてください。",
+   "pt-BR": "Veja o vídeo do Subak com a versão do Remix!",
+   "ru": "Смотрите видео с ремиксом!Слушайте и ремикс.",
+   "th": "วิดีโอการจัดเรียงของ Subak! ดูเวอร์ชัน Remix",
+   "vi": "Nhìn lại video của Subak với phiên bản Remix!",
+   "zh-Hans": "您好! 您好 您好, 您好 ! 您好. 您好。",
+   "zh-Hant": "您好! 您好 您好, 您好 ! 您好. 您好。"
   },
-  "Thanks for 200 subscribers! The full version is coming!": {
-   "en": "Thanks for 200 subscribers! The full version is coming!",
-   "es": "¡Gracias por los 200 suscriptores!La versión completa está llegando!",
-   "id": "Terima kasih untuk 200 langganan! versi penuh datang!",
-   "ja": "200名のおかげで、全版が届きました!",
-   "pt-BR": "Obrigado por 200 assinantes!A versão completa está chegando!",
-   "ru": "Спасибо за 200 подписей!Полная версия наступает!",
-   "th": "ขอบคุณสําหรับสมาชิก 200! รุ่นเต็มมาถึง!",
-   "vi": "Cảm ơn 200 người đăng ký! phiên bản đầy đủ đang đến!",
-   "zh-Hans": "谢谢200名订阅者!完整版本即将到来!",
-   "zh-Hant": "謝謝200名訂閱者!完整版本即將到來!"
+  "[재업](출처:1_mokki) 현타 온다…..넘 밤티인데?": {
+   "en": "I’m going to go to the night. – I’m not going to go.",
+   "es": "¿Venimos a la noche? ¿no?",
+   "id": "“Apakah aku akan datang ke sana, malam itu?”",
+   "ja": "ナタが来る・・・ナタがやってくる?",
+   "pt-BR": "E aí vem a noite, a noite?",
+   "ru": "«Сейчас приходит ночью» — «Ночью»?",
+   "th": "(แหล่งข้อมูล: 1_mokki) นี่มา... นี่มา?",
+   "vi": "(Điều này có phải là một đêm không?)",
+   "zh-Hans": "明塔来了......那是夜晚吗?",
+   "zh-Hant": "明塔來了......那是夜晚嗎?"
   },
-  "That drop hurt 😭 | @멜로우TV": {
-   "en": "That drop hurt   @meloutTV",
-   "es": "That drop hurt   @MeloTV",
-   "id": "It's a little bit of it. - Melania",
-   "ja": "That drop hurt   @メロウTV",
-   "pt-BR": "That drop hurt <unk> <unk> @MeloTV",
-   "ru": "That drop hurt <unk> <unk> @MeloutTV",
-   "th": "That drop hurt <unk> <unk> @MeloutTV",
-   "vi": "That drop hurt 😭😭😭 @meloutTV",
-   "zh-Hans": "That drop hurt <unk> <unk> @ 梅洛TV",
-   "zh-Hant": "That drop hurt <unk> <unk> @ 梅洛TV"
+  "‘난 똥손으로 태어나!!’에 제 목소리도 넣어봤어여. 박자가 살짝 안 맞아도 들어주세여 ㅎㅎ": {
+   "en": "“I’m born with a shit hand!” I also put my voice.",
+   "es": "“¡Yo soy un hombre de mierda!”, le dijeron a su voz.",
+   "id": "“Aku terlahir dengan tangan kotor!” kata dia sambil menggelengkan suaraku.",
+   "ja": "「俺は、お尻の手で生まれた!」と声をあげて、バックが少しずつうまくいかないと聞く。",
+   "pt-BR": "“Você está com a minha voz, eu estou com a minha mão, eu estou a minha voz!”",
+   "ru": "«Я слышу, что у меня есть голос, и я слышу его, и он слышит, что я не слышу».",
+   "th": "“ฉันเกิดด้วยมือสกปรก!” ฉันใส่เสียงของฉัน! บูชไม่สามารถฟังได้",
+   "vi": "“Tôi đã sinh ra với một cái lưỡi!” tôi cũng nhắm vào giọng nói của tôi.",
+   "zh-Hans": "“我出生在屁股手!”我把我的声音放进了! 巴克不太好听。",
+   "zh-Hant": "“我出生在屁股手!”我把我的聲音放進了! 巴克不太好聽。"
   },
-  "The full Guma video is on its way! 🌈": {
-   "en": "The full Guma video is on its way! 🌈",
-   "es": "¡El video completo de Guma está en su camino!",
-   "id": "Video penuh Guma sudah di jalan!",
-   "ja": "完全なGumaビデオが登場!!",
-   "pt-BR": "O vídeo completo da Guma está em seu caminho!",
-   "ru": "Полный видеоролик «Гума» на своем пути!",
-   "th": "วีดีโอ Guma ทั้งหมดจะอยู่บนทางของมัน!",
-   "vi": "Video Guma đầy đủ đang trên đường đi!",
-   "zh-Hans": "完整的Guma视频即将到来!",
-   "zh-Hant": "完整的Guma視頻即將到來!"
-  },
-  "Today I’m going to be a squished slime!": {
-   "en": "Today I’m going to be a squished slime!",
-   "es": "¡Hoy voy a ser un malvado!",
-   "id": "Hari ini aku akan menjadi seorang yang tergelincir!",
-   "ja": "今日は、あのあいさつのスライムになる!",
-   "pt-BR": "Hoje eu vou ser uma espada de espada!",
-   "ru": "Сегодня я буду пустым слюнцем!",
-   "th": "วันนี้ฉันจะกลายเป็น slime ระยํา!",
-   "vi": "Hôm nay tôi sẽ là một người lười biếng!",
-   "zh-Hans": "今天,我将成为一个被打破的<unk>子!",
-   "zh-Hant": "今天,我將成爲一個被打破的<unk>子!"
-  },
-  "Turning 보건 and 체육이 into “real” people! | 44교시 생존수업": {
-   "en": "Turning health and fitness into “real” people!  44th Graduate Survival Classes",
-   "es": "Turning salud y deporte en “real” people!  44 clases de supervivencia",
-   "id": "Turning kesehatan dan olahraga menjadi “real” people! <unk> 44Kelas kelangsungan hidup",
-   "ja": "Turning 健康 and スポーツ で into “real” people! ♰ 44 生存レッスン",
-   "pt-BR": "Torning Saúde e Desporto em “real” people! <unk> 44a aula de sobrevivência",
-   "ru": "Здоровье и спорт в “реальные” люди! <unk> 44 уроки выживания",
-   "th": "Turning สุขภาพ and การออกกําลังกาย into “real” people!  44 หลักสูตรการอยู่รอด",
-   "vi": "Turning Sức khỏe and Thể thao into “real” people! ♰ 44Thể loại sinh tồn",
-   "zh-Hans": "Turning 健康 and 健身 into “real” people! <unk> 44 教学生存课程",
-   "zh-Hant": "Turning 健康 and 健身 into “real” people! <unk> 44 教學生存課程"
-  },
-  "Verity | This might be a little scary 😅": {
-   "en": "Verity | This might be a little scary 😅",
-   "es": "La verdad puede ser un poco temerosa.",
-   "id": "Kebenaran, ini bisa menjadi sedikit menakutkan.",
-   "ja": "真実の話 ちょっと怖いかもしれない。",
-   "pt-BR": "A verdade é que isso pode ser um pouco assustador.",
-   "ru": "Правда, это может быть немного пугающим.",
-   "th": "ความจริง  นี่อาจเป็นเล็กน้อยกลัว",
-   "vi": "Sự thật, điều này có thể hơi sợ hãi.",
-   "zh-Hans": "真相  这可能有点可怕。",
-   "zh-Hant": "真相  這可能有點可怕。"
-  },
-  "Yamada Perfect fan video! This took some work": {
-   "en": "Yamada Perfect fan video! This took some work",
-   "es": "Yamada Perfect fan video! ¡Esto llevó un poco de trabajo",
-   "id": "Yamada Perfect fan video! ini mengambil beberapa pekerjaan",
-   "ja": "Yamada Perfect ファンビデオ!これは仕事をしばらくした",
-   "pt-BR": "Yamada Perfect fan video! isso levou algum trabalho",
-   "ru": "Yamada Perfect fan video! это заняло некоторую работу",
-   "th": "Yamada Perfect fan video! นี้ใช้เวลาบางงาน",
-   "vi": "Yamada Perfect fan video!Điều này mất một số công việc",
-   "zh-Hans": "Yamada 完美的粉丝视频! 这需要一些工作",
-   "zh-Hant": "Yamada 完美的粉絲視頻! 這需要一些工作"
-  },
-  "Yes, they’re both my original characters!": {
-   "en": "Yes, they’re both my original characters!",
-   "es": "¡Sí, ambos son mis personajes originales!",
-   "id": "Ya, keduanya adalah karakter asli saya!",
-   "ja": "二人ともオリジナルのキャラクターです!",
-   "pt-BR": "Sim, ambos são meus personagens originais!",
-   "ru": "Да, они оба мои первоначальные персонажи!",
-   "th": "ใช่พวกเขาทั้งสองเป็นตัวละครเดิมของฉัน!",
-   "vi": "Có, cả hai đều là nhân vật ban đầu của tôi!",
-   "zh-Hans": "是的,他们都是我的原始角色!",
-   "zh-Hant": "是的,他們都是我的原始角色!"
-  },
-  "[Reupload] (Credit: 1_mokki) Reality check… this is kinda cringe, right?": {
-   "en": "[Reupload] (Credit: 1_mokki) Reality check… this is kinda cringe, right?",
-   "es": "[Reupload] (Crédito: 1_mokki) Realidad verifica... esto es kinda cringe, ¿verdad?",
-   "id": "[Re-upload] (Kredit: 1_mokki) Reality check... ini adalah kinda cringe, bukan?",
-   "ja": "[再アップロード] (クレジット: 1_mokki) 現実チェック...これはキンダ・クリングですよね?",
-   "pt-BR": "[Re-upload] (Crédito: 1_mokki) Realidade check... este é kinda cringe, certo?",
-   "ru": "[Перенаправлено] (Кредит: 1_mokki) Реальность проверяет... это кинда кринг, не так ли?",
-   "th": "[อัพโหลดใหม่] (เครดิต: 1_mokki) จริงตรวจสอบ... นี่คือ kinda cringe ไม่?",
-   "vi": "[Re-upload] (Credit: 1_mokki) Thực tế kiểm tra... đây là kinda cringe, phải không?",
-   "zh-Hans": "[重新加载] (信用: 1_mokki) 现实检查......这是 kinda cringe,对吗?",
-   "zh-Hant": "[重新加載] (信用: 1_mokki) 現實檢查......這是 kinda cringe,對嗎?"
+  "‘친구가 되고 싶었을 뿐인데!’ 2편 왔어여! 44교시 생존수업 1편 다음 이야기예요.": {
+   "en": "“I just wanted to be a friend!” 2nd part came! 44th class survival 1st story.",
+   "es": "¡Quieres ser amigo! 2o! 4o. de la clase de supervivencia.",
+   "id": "“Saya ingin menjadi teman!” 2 episode! 44 kelas survival 1 episode berikutnya.",
+   "ja": "「友達になりたかっただけ!」第2話!第44回生存レッスン第1話。",
+   "pt-BR": "“Eu só queria ser um amigo!” 2a parte! 44a aula de sobrevivência 1a parte.",
+   "ru": "«Я хочу быть друзьями!» — 2 ст. 44 Уровень выживания.",
+   "th": "“ฉันต้องการที่จะเป็นเพื่อน!” ส่วนที่ 2 มา! 44 บทเรียนการอยู่รอดบทเรียนที่ 1",
+   "vi": "“Tôi chỉ muốn trở thành một người bạn thôi!” – Chương 44 – Chương 44: Cuộc sống tiếp theo.",
+   "zh-Hans": "“我只是想成为朋友!”第2集来了!第44课生存第一集。",
+   "zh-Hant": "“我只是想成爲朋友!”第2集來了!第44課生存第一集。"
   },
   "‘친구가 되고 싶었을 뿐인데!’ 44교시 생존수업 영상이에여. 같은 제목의 다른 편도 채널에 있어요!": {
    "en": "“I just wanted to be a friend!” 44th class survival video. on the other side channel of the same title!",
@@ -1068,6 +573,54 @@
    "zh-Hans": "“我只是想成为一个朋友!”44学期生存课视频,在同一标题的另一侧频道上!",
    "zh-Hant": "“我只是想成爲一個朋友!”44學期生存課視頻,在同一標題的另一側頻道上!"
   },
+  "가챠 처음 해봤어여! 찌추 참고해서 만들어봤는데 어때요?": {
+   "en": "I’ve tried it for the first time. – I’ve done it for the second time.",
+   "es": "¿Por qué no? ¿por qué? ¿por que? ¿porqué? ¿porque? ¿por eso? ¿por lo que?",
+   "id": "Aku baru pertama kali menggunakannya, tapi bagaimana dengan itu?",
+   "ja": "初回のコレクションを試してみたのですが、どうですか?",
+   "pt-BR": "A primeira vez que eu fiz isso, eu tentei fazer um pedaço, mas o que?",
+   "ru": "Я впервые попробовала, а как же? - Я уже попробовала. - Я уже пробовала.",
+   "th": "แคสติ๊กเกอร์! ฉันพยายามที่จะทํามันเป็นครั้งแรก แต่คุณจะทําอย่างไร",
+   "vi": "Lần đầu tiên tôi thử thách, tôi đã thử thách và làm gì?",
+   "zh-Hans": "这是我第一次尝试了!我试过了,我怎么办?",
+   "zh-Hant": "這是我第一次嘗試了!我試過了,我怎麼辦?"
+  },
+  "가챠 처음한건데 어때요?(찌추 참고)": {
+   "en": "It was the first time, but what?",
+   "es": "La primera vez que lo hacemos, ¿cómo?",
+   "id": "Ini adalah kali pertama, bagaimana dengan itu?",
+   "ja": "初めてのカタツムリ、どうしたの?",
+   "pt-BR": "É a primeira vez que você faz isso, e o que?",
+   "ru": "Первый раз в жизни, а что?",
+   "th": "แคช แคช เป็นครั้งแรก อย่างไร?",
+   "vi": "Lần đầu tiên là Gai, thì sao?",
+   "zh-Hans": "是的,是的,这是第一次,怎么样?",
+   "zh-Hant": "是的,是的,這是第一次,怎麼樣?"
+  },
+  "갑자기 페인트통 챌린지!! 🎨": {
+   "en": "Suddenly a painting challenge!",
+   "es": "¡¡¡¡¡ ¡¡ ¡¡¡ ¡ ¡¡¡! ¡ ¡¡ ¡ ¡ ¡¡! ¡¡¡ ¡¡¡!",
+   "id": "Tiba-tiba, sebuah tantangan yang menakutkan!",
+   "ja": "突然、ピンバックチャレンジ!!",
+   "pt-BR": "Imagine um desafio!",
+   "ru": "И вдруг выйдет вызов! →",
+   "th": "ปัจฉะนั้นทาสี Challenge!",
+   "vi": "Đột nhiên là một thách thức!",
+   "zh-Hans": "突然的彩虹挑战!",
+   "zh-Hant": "突然的彩虹挑戰!"
+  },
+  "갑자기 해보고 싶어서 페인트통 챌린지 해봤어여! 🎨": {
+   "en": "I suddenly wanted to try and try a painting challenge!",
+   "es": "¡De repente, me gustaría hacer un desafío de pintura!",
+   "id": "Aku ingin mencoba, aku ingin mencobanya!",
+   "ja": "やっぱり、やっぱりピアノチャレンジを試してみました!",
+   "pt-BR": "Eu queria fazer isso de repente, e eu queria fazer um desafio de pintura!",
+   "ru": "Я хотел попробовать, и я попробовал картонный вызов!",
+   "th": "ผมอยากจะพยายามอย่างรวดเร็วและฉันพยายามท้าทายสี!",
+   "vi": "Tôi muốn thử một lần nữa, tôi đã thử một thách thức màu sắc!",
+   "zh-Hans": "突然想尝试一下,我试着画画!",
+   "zh-Hant": "突然想嘗試一下,我試着畫畫!"
+  },
   "고고프렌즈 멤버들 첫인상 기억나여? 모찌엘이랑 백현, 처음 봤을 때 어땠어여?": {
    "en": "How did you remember the first impressions of Gogoprends members?Mozheel and Beyonce, how did you see them for the first time?",
    "es": "¿Recuerdas las primeras impresiones de los miembros de Gogofrenz?Mozela y Bakhun, ¿cómo te has visto por primera vez?",
@@ -1079,6 +632,78 @@
    "vi": "Bạn có nhớ những ấn tượng đầu tiên của các thành viên của Gogofren không?Mozheel và Bakhun, khi bạn nhìn thấy lần đầu tiên thì sao?",
    "zh-Hans": "哥哥朋友们的第一印象,你还记得吗?莫塞尔和白阳,你第一次见到什么?",
    "zh-Hant": "哥哥朋友們的第一印象,你還記得嗎?莫塞爾和白陽,你第一次見到什麼?"
+  },
+  "고세구 손그림 그려봤어염! ‘고양이가 세상을 구한다’ 좋아하는 이파리들 어때여?": {
+   "en": "What is the favourite “cats save the world”?",
+   "es": "¿Qué es lo que los gatos quieren salvar el mundo?",
+   "id": "Apa yang Anda sukai dari “Kucing Menyelamatkan Dunia”?",
+   "ja": "「猫が世界を救う」の好きなイパリ人はどうですか?",
+   "pt-BR": "Como é que o gato salva o mundo? - O gato salva a vida.",
+   "ru": "Как вы думаете, что кошки спасают мир?",
+   "th": "ชาวเอฟเฟรี่ที่ชื่นชอบ \"แมวช่วยโลก\"",
+   "vi": "Những con mèo yêu thích thế giới như thế nào?",
+   "zh-Hans": "“猫能拯救世界”最喜欢的“猫能拯拯救世界”?",
+   "zh-Hant": "“貓能拯救世界”最喜歡的“貓能拯拯救世界”?"
+  },
+  "과 페콜": {
+   "en": "and Pecola.",
+   "es": "Y el Pécola.",
+   "id": "dan Pecola",
+   "ja": "そしてペコル。",
+   "pt-BR": "E o PECOL",
+   "ru": "и Пекаль",
+   "th": "และแพคเกจ",
+   "vi": "Và Pecola",
+   "zh-Hans": "和佩科尔",
+   "zh-Hant": "和佩科爾"
+  },
+  "구마 팬영상 풀버전 올리기 전에 살짝 보여드려여 🌈": {
+   "en": "Show it a little before you upload the full version.",
+   "es": "A continuación te mostramos un poco antes de subir la versión completa.",
+   "id": "Coba tunjukkan sedikit sebelum memutar video.",
+   "ja": "パッケージをアップする前に少し見せて下さい。",
+   "pt-BR": "Faça um pouco antes de fazer o vídeo.",
+   "ru": "Посмотрите, покажешь немного, прежде чем выйти на экран.",
+   "th": "แสดงให้เห็นวิดีโอนวิดีโอก่อนที่จะอัพเกรด",
+   "vi": "Nhìn xem trước khi tải lên video.",
+   "zh-Hans": "请在上传之前稍微看一看。",
+   "zh-Hant": "請在上傳之前稍微看一看。"
+  },
+  "구마 팬영상이에여!! 일주일쯤 걸려서 드디어 올려요. 구마 좋아하는 분들 같이 봐여!": {
+   "en": "It takes a week and you can finally see the likes of it!",
+   "es": "¡Durante una semana, ¡a ver a los que más le gustan!",
+   "id": "Anda akan menghabiskan waktu lebih dari seminggu untuk menonton video ini!Selengkapnya",
+   "ja": "やっと1週間もかかりました! やっとお気に入りの方たちと一緒に見てください!",
+   "pt-BR": "Acho que é uma semana para ver o que você gosta de fazer!",
+   "ru": "Посмотрите, как это выглядит на протяжении недели!Посмотрите, кто вам нравится!",
+   "th": "วีดีโอที่ยอดเยี่ยม! ใช้เวลาประมาณหนึ่งสัปดาห์เพื่อดูคนที่คุณชื่นชอบ!",
+   "vi": "Chúc các bạn có thể tham khảo thêm: Xem thêm: Xem các bạn yêu thích!",
+   "zh-Hans": "好吧!好吧! 好吧,好吧! 一周后,大家一起来看看!",
+   "zh-Hant": "好吧!好吧! 好吧,好吧! 一週後,大家一起來看看!"
+  },
+  "구마 풀버전올리고 있으니 많관부!🌈": {
+   "en": "A lot of people are getting up! 🙂",
+   "es": "¡Tienes que subir, ¡muy gente!",
+   "id": "Tentu saja, ada banyak yang mengangkat! 🙂",
+   "ja": "こんにちは! こんばんは! たくさん!",
+   "pt-BR": "É muito grande, é muito grande! 🙂",
+   "ru": "У нас много подъема!",
+   "th": "ปลั๊กฟอยล์ที่เพิ่มขึ้น!",
+   "vi": "Đã có quá nhiều người đi lên!",
+   "zh-Hans": "多 多!",
+   "zh-Hant": "多 多!"
+  },
+  "구마팬영상!!..(약 7일동안 )": {
+   "en": "The movie is a video! (for about 7 days)",
+   "es": "¡Vídeo de la película! (en 7 días)",
+   "id": "Video yang menarik! (dalam 7 hari)",
+   "ja": "ビデオ(約7日間)",
+   "pt-BR": "O vídeo é um filme! (em torno de 7 dias)",
+   "ru": "Скриншоты на видео! (около 7 дней)",
+   "th": "วิดีโอโคมเปญ !! (ประมาณ 7 วัน )",
+   "vi": "- Đã có 7 ngày rồi! - Video:",
+   "zh-Hans": "可口可乐!(7天左右)",
+   "zh-Hant": "可口可樂!(7天左右)"
   },
   "굳은성에서 유다를 기다리는 모노는 무채 수집가예요. 유다에게 슬픔도 기쁨도 모두 없애 주겠다고 속삭여요.": {
    "en": "Mono, who is waiting for Judah in the firmness, is an unreliable collector, who tells Judah that he will remove all the sadness and joy.",
@@ -1104,6 +729,126 @@
    "zh-Hans": "坚固的集合",
    "zh-Hant": "堅固的集合"
   },
+  "그냥 만들어본 밥풀님 탄생설이에여! 팀나빠 2권도 샀어요ㅎㅎ 야르하다.": {
+   "en": "I've just bought two books! - I've bought two books.",
+   "es": "¡Muy bueno! -le preguntó a su hermano. -Tengo dos libros que he comprado.",
+   "id": "Saya hanya membeli dua buah buku!Selengkapnya",
+   "ja": "生まれたおじいちゃん!チーム2本も買いました。",
+   "pt-BR": "Acho que você já está com a equipe! 2 livros para comprar!",
+   "ru": "И я хочу, чтобы у вас был мой брат! - Я купил два книги.",
+   "th": "ฉันได้ซื้อ 2 ชิ้นของฉัน! คู่ของฉันได้ซื้อ 2 คู่ของเธอ!",
+   "vi": "- Thưa ông, tôi đã mua được 2 chiếc đĩa đĩa rồi!",
+   "zh-Hans": "是的,我还买了两本书!我还买了一本书。",
+   "zh-Hant": "是的,我還買了兩本書!我還買了一本書。"
+  },
+  "그냥만든 밥풀님 탄생설(팀나빠2권 샀어요. 야르하다.)": {
+   "en": "I'm just getting a baby baby (I'm just buying a baby baby).",
+   "es": "¡Sólo me he dado la luz de mi bebé! (más...)",
+   "id": "Saya hanya ingin membeli 2 buah buku (saya hanya ingin membeli 1 buah buku).",
+   "ja": "ちなみに、生まれつきのバンコク(生まれつくのバンバン)を買いました。",
+   "pt-BR": "Acho que é uma boa ideia para o meu filho (dois livros).",
+   "ru": "И вот, как вы думаете, я рождаюсь с Вами (в том числе и с Вами).",
+   "th": "เพียงแค่ซื้อหนังสือของฉัน (ฉันซื้อหนังสือของ 2 คน)",
+   "vi": "- Chị ơi, em chỉ có 2 cái búp bê (được mua rồi)",
+   "zh-Hans": "是的,我买了两个小组(我买了两张小组)。",
+   "zh-Hant": "是的,我買了兩個小組(我買了兩張小組)。"
+  },
+  "기타 알림 있음": {
+   "en": "Guitar Notification.",
+   "es": "Guitarra de aviso.",
+   "id": "Gitar yang diperingatkan.",
+   "ja": "ギターの通知",
+   "pt-BR": "Guitarra de notícias",
+   "ru": "Гитарелизуйте",
+   "th": "การแจ้งเตือนของกีตาร์",
+   "vi": "Ghi chú guitar",
+   "zh-Hans": "吉他有通知",
+   "zh-Hant": "吉他有通知"
+  },
+  "꿈의 악마 마지막 아이돌 챌린지 참가합니다!!": {
+   "en": "The Devil's Dream Last Idol Challenge!",
+   "es": "¡Participar en el último desafío idol del diablo de sueños!!",
+   "id": "Berpartisipasi dalam The Devil of Dreams Last Idol Challenge!!",
+   "ja": "夢の悪魔の最後のアイドルチャレンジに参加!!",
+   "pt-BR": "Sonho do Diabo Última Idol Challenge Participa!!",
+   "ru": "Участник последней идоловой вызовы «Дьявола мечты»!!",
+   "th": "การเข้าร่วมในท้าทายไอโดลสุดท้ายของฝันของไดม์!!",
+   "vi": "Tham gia trong Ước mơ của ma quỷ cuối cùng Idol Challenge!!",
+   "zh-Hans": "梦想的魔鬼参加最后的偶像挑战!!!",
+   "zh-Hant": "夢想的魔鬼參加最後的偶像挑戰!!!"
+  },
+  "꿈의악마님 마지막 아이돌 챌린지에 저도 참여했어여! 🌈": {
+   "en": "I also participated in the last idol challenge of the Dream Devil!",
+   "es": "¡Yo también he participado en el último desafío del diablo de los sueños!",
+   "id": "Saya juga ikut dalam tantangan terakhir Idul Adha!",
+   "ja": "夢の悪魔の最後のアイドルチャレンジにも参加しました!",
+   "pt-BR": "Eu também participei do último desafio do ídolo!",
+   "ru": "В последний раз я приехал в «Идоль-Тхельн»!",
+   "th": "ฉันเข้าร่วมในท้าทายไอโดลสุดท้ายของฝันของพระเจ้า",
+   "vi": "Tôi cũng đã tham gia vào cuộc thử thách Idol cuối cùng của Đấng Của Quỷ!",
+   "zh-Hans": "梦幻魔鬼的最后一个偶像挑战,我也参加了!",
+   "zh-Hant": "夢幻魔鬼的最後一個偶像挑戰,我也參加了!"
+  },
+  "나는 오늘 찌그러진 슬라임이 될끄야!!!(음원:행복한피자빵)": {
+   "en": "I’m going to be a crazy slime today!!!",
+   "es": "¡¡¡¡¡ ¡¡¡Estoy hoy en el mundo de la salmón!!",
+   "id": "Hari ini saya akan menjadi slime yang bergetar!!!",
+   "ja": "今日は、おかしなスライムになる!!!",
+   "pt-BR": "Hoje eu vou ser um salmão de pizzas!!",
+   "ru": "Сегодня я хочу быть счастливым! (исключение)",
+   "th": "ฉันจะกลายเป็น slame นมโตวันนี้!!!",
+   "vi": "Hôm nay tôi sẽ trở thành một người lười biếng!!!",
+   "zh-Hans": "今天,我要成为一只<unk>脏的<unk>子!!!(源:幸福的披萨)",
+   "zh-Hant": "今天,我要成爲一隻<unk>髒的<unk>子!!!(源:幸福的披薩)"
+  },
+  "나빠 종합병원(": {
+   "en": "The General Hospital (",
+   "es": "En el hospital (",
+   "id": "Rumah sakit yang buruk (",
+   "ja": "病気の病気(",
+   "pt-BR": "do hospital de saúde (",
+   "ru": "Недостаток больницы (",
+   "th": "ภาวะที่ผิดปกติ",
+   "vi": "Bệnh viện Khác (",
+   "zh-Hans": "可怕的医院(",
+   "zh-Hant": "可怕的醫院("
+  },
+  "난 똥손으로 태어나!!(박자안맞음주의)(+내목소리추가)": {
+   "en": "I was born with a shit!",
+   "es": "¡Yo nací con la mano de la espada!",
+   "id": "Aku lahir dengan tangan kotor!!",
+   "ja": "俺は、ひっそりで生まれた!!(笑)",
+   "pt-BR": "Eu nasci com a mão de um gato! (em inglês)",
+   "ru": "Я рождаюсь с грязными руками!",
+   "th": "ฉันเกิดด้วยมือกระเทย!!",
+   "vi": "Tôi sinh ra bằng tay bẩn! (tạm dịch: Tôi sinh ra với tay bẩn)",
+   "zh-Hans": "我生在屁股上!我生在屁屁股上!!!",
+   "zh-Hant": "我生在屁股上!我生在屁屁股上!!!"
+  },
+  "내 자캐로 떨어지는 밈 그리기!(박자 안 맞음 주의) (참고, 음원: 체시)": {
+   "en": "And I will put it down to my shadows!",
+   "es": "¡Muy que me caiga la cabeza! (muy que me quede la cabeza)",
+   "id": "“Sesungguhnya aku telah menghalangmu dari beribadah kepada-Ku, dan aku telah beribadah kepadamu.”",
+   "ja": "わたしのを下ろす(を下げる)。",
+   "pt-BR": "E eu vou cair na minha cova!",
+   "ru": "«Пойди на мою землю!» — «Пойда на мою»",
+   "th": "ระยําของฉัน (การสังเกต: จิ๋ม)",
+   "vi": "(Như vậy, tôi sẽ bị đâm vào cái bẫy của tôi)",
+   "zh-Hans": "我的子(子)在我的子里(子)。",
+   "zh-Hant": "我的子(子)在我的子裏(子)。"
+  },
+  "내자캐와 애완동물(실제아님)과 함께하는“난 너의 불행을 바라지 않아”챌린지!!": {
+   "en": "“I don’t expect your misfortune, I don’t want your misfortunate, I don't want your unfortunate.”",
+   "es": "¡No te voy a hacer mal, no te voy a ver mal, no me voy a ver malo, no te quiero mal!",
+   "id": "“Sesungguhnya aku tidak menghendaki kebahagiaanmu dan tidak menghendakannya kepada binatang buas dan binatang-binatang buas.”",
+   "ja": "「わたしはあなたがたの不幸を望んでいない」と、ナザカとペット(現実アウト)と共に挑戦する。",
+   "pt-BR": "“Não quero o teu mal e a tua desgraça!” (Challenge)",
+   "ru": "«Я не надеюсь на то, что ты и твое животное будут несчастны» (Иоанн.",
+   "th": "“ฉันไม่หวังความเสียหายของคุณ” Challenge!",
+   "vi": "“Tôi không mong đợi sự bất hạnh của bạn với các loài động vật (tôi không mong muốn sự bất hạnh với bạn)!”",
+   "zh-Hans": "和纳扎卡和宠物(真主)一起“我不希望你的不幸”挑战!",
+   "zh-Hant": "和納扎卡和寵物(真主)一起“我不希望你的不幸”挑戰!"
+  },
   "네이버웹툰 ‘쪽팔려게임’으로 만든 영상이에여!": {
    "en": "A video made by the “Smoke Game”!",
    "es": "¡Vídeo de la película de la “Game of Thrones”!",
@@ -1115,6 +860,114 @@
    "vi": "Tải về trò chơi trực tuyến \"Nhạc Chuông\" tại Hà Nội!",
    "zh-Hans": "以“网球”为主的视频!",
    "zh-Hant": "以“網球”爲主的視頻!"
+  },
+  "님 기묘한편의점!": {
+   "en": "A strange point!",
+   "es": "¡Un extraño punto!",
+   "id": "Yang anehnya!",
+   "ja": "奇妙な点です!",
+   "pt-BR": "O estranho ponto!",
+   "ru": "Необычная вещь!",
+   "th": "น่าประหลาดใจ!",
+   "vi": "Thật kỳ lạ!",
+   "zh-Hans": "奇怪的点!",
+   "zh-Hant": "奇怪的點!"
+  },
+  "님 레빗홀 카드예여! 레빗홀 좋아하는 분들 같이 봐요.": {
+   "en": "Look at the likes of Rebecca!",
+   "es": "¡Vamos a ver a todos los que les gusta el Louvre!",
+   "id": "Lihatlah orang-orang yang menyukai Rebecca.",
+   "ja": "レヴィットホール!レヴィートホールが好きな人たちと一緒に",
+   "pt-BR": "Olhe para as pessoas que gostam de Rebecca!",
+   "ru": "Посмотрите на людей, которые любят Левит Холл.",
+   "th": "รู้สึกดีกับคนที่คุณรัก! รู้สึกที่ดีกับคนที่คุณชอบ!",
+   "vi": "Xem thêm: Những người yêu thích Rebecca",
+   "zh-Hans": "好吧!好吧!你喜欢的莱比特。",
+   "zh-Hant": "好吧!好吧!你喜歡的萊比特。"
+  },
+  "님 야마다 퍼펙트 팬영상이에여! 만들기 힘들었따.. 참고: 고앵2": {
+   "en": "I'm hard to make a perfect fan video! note: Gong2",
+   "es": "¡Hay un video perfecto! es muy difícil de hacer!",
+   "id": "Oh ya, ya, ya! sangat sulit untuk membuat video!",
+   "ja": "やっぱり、やっぱりやっぱりハンカチ! やっぱんハンカシ! やっちゃう! やんちゃう!",
+   "pt-BR": "Acho que é muito difícil fazer o vídeo! 2o.",
+   "ru": "Итак, я не могу сказать, что это неплохо! - Иоанн Гейтс",
+   "th": "นี่คือวิดีโอที่สมบูรณ์แบบ! มันเป็นเรื่องยากที่จะทํา. หมายเหตุ: กอง 2",
+   "vi": "- Thật khó để làm được! - Thật không khó để làm. - Thật dễ để làm.",
+   "zh-Hans": "是的,你是完美的粉丝视频! 难以创建! 注意: 戈安2",
+   "zh-Hant": "是的,你是完美的粉絲視頻! 難以創建! 注意: 戈安2"
+  },
+  "님 팬영상… 힘들어…": {
+   "en": "The movie... hard...",
+   "es": "El video es difícil...",
+   "id": "Video yang sangat sulit...",
+   "ja": "ファンビデオ...難しい...",
+   "pt-BR": "O filme é... difícil...",
+   "ru": "Фильмы... Трудно...",
+   "th": "วีดีโอ... ยาก...",
+   "vi": "Phim của bạn... Khó...",
+   "zh-Hans": "电影《难......难......",
+   "zh-Hant": "電影《難......難......"
+  },
+  "님 한번더 우려먹기": {
+   "en": "worry again.",
+   "es": "Una vez más preocupado.",
+   "id": "Aku khawatir sekali lagi.",
+   "ja": "もう一度心配。",
+   "pt-BR": "E mais uma vez preocupado.",
+   "ru": "Опять обеспокоен",
+   "th": "ปกังวลอีกครั้ง",
+   "vi": "Một lần nữa lo lắng",
+   "zh-Hans": "再一次担心。",
+   "zh-Hant": "再一次擔心。"
+  },
+  "님과 페콜했어여! 이번 페콜은 어떻게 나왔나 봐주세여.": {
+   "en": "Look at how this Pecola came out.",
+   "es": "¡Mira cómo ha llegado este Paco!",
+   "id": "Lihatlah apa yang terjadi di sini. - Pecola.",
+   "ja": "こんにちは!このペコルがどのようにやってきたか見てください。",
+   "pt-BR": "Olha como foi o Pecado!",
+   "ru": "Посмотрите, как вышел этот пекол.",
+   "th": "สวัสดีว่าคุณจะพบว่ามันมาถึงอย่างไร",
+   "vi": "- Thưa Thầy, Thầy đã làm gì rồi, Thầy nhìn Thầy làm gì rồi.",
+   "zh-Hans": "神啊!你看这片皮克是怎么出来的。",
+   "zh-Hant": "神啊!你看這片皮克是怎麼出來的。"
+  },
+  "님으로 한 번 더 만들어봤어여. 또 우려먹기지만 재밌게 봐주세여!": {
+   "en": "I've done it again, but I'm very pleased!",
+   "es": "¡Ya lo he hecho una vez más, ¡¡¡¡¡ ¡¡¡ ¡ ¡¡¡!¡¡¡",
+   "id": "Aku mengajakmu untuk berbuat sesuatu lagi, tapi bersenang-senang lagi!",
+   "ja": "もう一度見てみたけど、楽しめます!",
+   "pt-BR": "E eu já tive um pouco de medo, mas fique divertido!",
+   "ru": "Итак, я еще раз это сделал, но это будет весело!",
+   "th": "ขอแสดงให้เห็นว่าคุณจะทําสิ่งนี้อีกครั้ง แต่สนุก!",
+   "vi": "Lại một lần nữa, anh lại vui vẻ, nhưng lại vui vẻ!",
+   "zh-Hans": "再一次,再一次,又一次,又次,又次!又次,再一次!又次!再一次!",
+   "zh-Hant": "再一次,再一次,又一次,又次,又次!又次,再一次!又次!再一次!"
+  },
+  "님의 기묘한 편의점이에여! 글씨는 체시님이 쓰셨어요.": {
+   "en": "It is a strange thing! the text was written by Chase.",
+   "es": "¡Qué maravilla! lo escribió Chase.",
+   "id": "Kabar yang luar biasa yang ditulis oleh Chase.",
+   "ja": "おかげさまで! チェスが書いた記事です。",
+   "pt-BR": "O que é estranho? - O texto foi escrito por Chase.",
+   "ru": "Неудивительно, что написал Чейси.",
+   "th": "น่าประหลาดใจของคุณ! คําอธิบายที่เขียนโดยเชช",
+   "vi": "- Thật là kỳ lạ! - Chen viết.",
+   "zh-Hans": "奇怪的意思!你写的就是查西。",
+   "zh-Hant": "奇怪的意思!你寫的就是查西。"
+  },
+  "다 했으니 그림이나 쳐1그릴게여": {
+   "en": "I’ve done it all, I’ve painted it all.",
+   "es": "Todo lo que he hecho es dibujar.",
+   "id": "Aku akan melakukannya, aku akan melukis dan melukis.",
+   "ja": "すべてを描き、グリーン。",
+   "pt-BR": "Tudo isso, e eu vou fazer uma foto.",
+   "ru": "Все сделал, рисую и рисую.",
+   "th": "ฉันจะทําทุกอย่างและวาดภาพ",
+   "vi": "Tôi đã làm tất cả, tôi sẽ vẽ 1",
+   "zh-Hans": "一切,我要画一幅画。",
+   "zh-Hant": "一切,我要畫一幅畫。"
   },
   "다른 친구들 만나기": {
    "en": "Meet other friends.",
@@ -1128,6 +981,18 @@
    "zh-Hans": "遇见其他朋友",
    "zh-Hant": "遇見其他朋友"
   },
+  "다메다메✖️처형박수=? 구독부탁합니다": {
+   "en": "DAMEDAMED <unk>️Publication= please subscribe",
+   "es": "─ ─  ̄ ̄ ─ ̄  ◄ ̄ ◄ ─ ◄",
+   "id": "Langkah 1 – Langkah 1 - Langkah 2 – Langkah 2 - Langkah 3 – Langkah 3",
+   "ja": "ダメダメ ↓️ プレミアム=? サブスクリプションお願いします",
+   "pt-BR": "Acompanhamento do ano?   Companhamento do dia",
+   "ru": "Дамаск ⭐️ ⭐️ Дамаск - ⭐️",
+   "th": "โดเมด ️ ใบสมัครโปรด",
+   "vi": "Lời bài hát: Lời Chúc Ơi Ơi",
+   "zh-Hans": "<unk>月 月  月? 请订阅",
+   "zh-Hant": "<unk>月 月  月? 請訂閱"
+  },
   "다메다메랑 처형박수를 합치면 어떻게 될까여? 두 개를 같이 넣어봤어여 ✖️": {
    "en": "What would you do if you had a Dammedame and a Deadline? 2 years ago",
    "es": "¿Qué ocurriría si se hiciera un castigo? 2 años.",
@@ -1139,6 +1004,42 @@
    "vi": "- Cái gì sẽ xảy ra nếu bạn cùng nhau đi chơi với Dammedamer? - Hai người cùng nhau đi xem.",
    "zh-Hans": "那么,如果达米达和处决赌博会发生什么呢?我把两个人一起去吧。",
    "zh-Hant": "那麼,如果達米達和處決賭博會發生什麼呢?我把兩個人一起去吧。"
+  },
+  "다시 올려봐여… 다시 보니까 왜 이렇게 밤티 같지 ㅠㅠ 출처: 1_mokki": {
+   "en": "I'm going to see again, and I'm looking again, why it's like this night.",
+   "es": "¿Por qué no? ¿por qué? ¿por que? ¿porque? ¿porqué? ¿porquê? ¿por quê? ¿Por qué? ¿Por que? ¿Porquê?",
+   "id": "Lihat lagi, kenapa tidak ada yang seperti ini? 1_mokki",
+   "ja": "どうしてこんなに夜のようになんか? 再び見てみよう! 出典: 1_mokki",
+   "pt-BR": "Olha, por que eu não vou voltar a ver o que é que eu estou fazendo? 1_mokki",
+   "ru": "Посмотрите, как это выглядит, и почему это не так? - 1",
+   "th": "ขึ้นไป... ขึ้นไปดูว่าทําไมมันเป็น Nightti แหล่ง: 1_mokki",
+   "vi": "Xem thêm: Tại sao lại có một cái gì đó như thế này? 1_mokki",
+   "zh-Hans": "再来看看......再来看看,为什么不像那天晚上? 来源: 1_mokki",
+   "zh-Hant": "再來看看......再來看看,爲什麼不像那天晚上? 來源: 1_mokki"
+  },
+  "다음 주 스케줄이 빡빡해서 후다닥 만들었어여. 이제 그림 그리러 갑니다!": {
+   "en": "The next week’s schedule is tight and we’re going to paint now!",
+   "es": "La semana que viene, la semana que viene y la semana que llega, la hora de hacer un dibujo.",
+   "id": "Minggu depan, saya akan melanjutkan, dan saya akan melakukannya!",
+   "ja": "来週のスケジュールは厳しく、後ろに作ったので、今は絵を描くことに進んでいます!",
+   "pt-BR": "A semana que vem é muito difícil, vamos fazer uma foto!",
+   "ru": "На следующей неделе мы распланируемся, и теперь мы собираемся делать картины.",
+   "th": "สัปดาห์ที่ถัดไปมีแผนที่ที่เข้มงวดแล้วเราจะไปวาด!",
+   "vi": "Tuần sau, tôi đã có một kế hoạch rất chặt chẽ, bây giờ tôi sẽ đi chụp ảnh!",
+   "zh-Hans": "下周的日程安排很紧,现在我要画画吧!",
+   "zh-Hant": "下週的日程安排很緊,現在我要畫畫吧!"
+  },
+  "다음주 너무 스케줄이 빡빡해여. 이거 만들고 빨리 그려야지": {
+   "en": "The next week’s schedule is too tight, you need to make it quickly.",
+   "es": "La semana que viene es muy dura, lo haremos y lo haremos rápidamente.",
+   "id": "Minggu depan, jadwalnya sangat ketat dan harus cepat.",
+   "ja": "来週のスケジュールが厳しいので、早めに作ってくださいね。",
+   "pt-BR": "A próxima semana é muito difícil, e você precisa fazer isso rapidamente.",
+   "ru": "На следующей неделе это будет очень тяжело, и мы будем делать это быстро.",
+   "th": "สัปดาห์ที่ถัดไปมีแผนที่ยากมากและต้องทําสิ่งนี้อย่างรวดเร็ว",
+   "vi": "Tuần sau, kế hoạch sẽ rất khó khăn, nên nhanh chóng thực hiện.",
+   "zh-Hans": "下周时间太紧了,要做得快。",
+   "zh-Hant": "下週時間太緊了,要做得快。"
   },
   "달토끼 우체국 견습 배달원": {
    "en": "The Rabbit Postal Service Provider",
@@ -1152,6 +1053,78 @@
    "zh-Hans": "兔子邮局接收员",
    "zh-Hant": "兔子郵局接收員"
   },
+  "도로시 팬영상 |": {
+   "en": "Dorothy Fan Video",
+   "es": "DOROSY PANTAS VIDEO",
+   "id": "Doraemon dengan video",
+   "ja": "ドロシー・ファンビデオ",
+   "pt-BR": "Dorações do filme.",
+   "ru": "Доросси фан-видео",
+   "th": "ดอร์ซี่ วิดีโอแฟนซี",
+   "vi": "Phim Phim Doraemon",
+   "zh-Hans": "多洛西 粉丝 视频",
+   "zh-Hant": "多洛西 粉絲 視頻"
+  },
+  "둘 다 제 자캐 맞아여 ㅎㅎ 두 캐릭터 중 어느 쪽이 더 취향인가여?": {
+   "en": "What of the two characters do you like more?",
+   "es": "¿Qué es lo que más me gustan los dos personajes?",
+   "id": "Siapakah yang lebih menyukai kedua karakter tersebut?",
+   "ja": "二人で、どちらのキャラクターが一番好き?",
+   "pt-BR": "Afinal, qual dos personagens que você gosta mais?",
+   "ru": "Какой из этих двух персонажей вам больше нравится?",
+   "th": "คุณชอบตัวละครใดของตัวละครใด ๆ ที่คุณชอบ?",
+   "vi": "Cả hai đều là những nhân vật nào mà bạn thích hơn?",
+   "zh-Hans": "两人,你最喜欢哪个角色?",
+   "zh-Hant": "兩人,你最喜歡哪個角色?"
+  },
+  "둘다 자캐가 맞긴해(넘 날먹인가?…)": {
+   "en": "Both are right. (more...)",
+   "es": "¿Todo el mundo tiene razón? (todo el mundo está bien)",
+   "id": "Apakah keduanya benar? :D",
+   "ja": "ふたりは正しい(笑)",
+   "pt-BR": "Ambos têm razão (ou não? )",
+   "ru": "И все они в порядке (или не в порядке).",
+   "th": "ทั้งสองคนมีข้อดีหรือไม่?",
+   "vi": "Cả hai đều đúng rồi (cả hai đều có đúng không?)",
+   "zh-Hans": "两人都好吗?(笑)",
+   "zh-Hant": "兩人都好嗎?(笑)"
+  },
+  "떡락해서 슬프다요ㅠㅠㅠㅠㅠ(": {
+   "en": "I am sad and sad.",
+   "es": "Y me siento triste (",
+   "id": "Aku sedih dan sedih (",
+   "ja": "悲しくなって(笑)",
+   "pt-BR": "É triste e triste (",
+   "ru": "И я был печален и печален.",
+   "th": "ระยําและเศร้า",
+   "vi": "Thật buồn và buồn (",
+   "zh-Hans": "可悲的,可悲的。",
+   "zh-Hant": "可悲的,可悲的。"
+  },
+  "루크부분잘나온듯?": {
+   "en": "Like Luke?",
+   "es": "¿Como Lucas?",
+   "id": "Seperti halnya Lucy?",
+   "ja": "ルーキーのよう?",
+   "pt-BR": "Como o Lucas?",
+   "ru": "Как у Луки?",
+   "th": "รูคสติ้ง",
+   "vi": "Lucky như thế nào?",
+   "zh-Hans": "路克好吗?",
+   "zh-Hant": "路克好嗎?"
+  },
+  "마겜 올려봄": {
+   "en": "Mariah up.",
+   "es": "Maradona en la primavera",
+   "id": "Marquez naik",
+   "ja": "マッサージ上昇",
+   "pt-BR": "Marca em cima.",
+   "ru": "Маргарита поднялась",
+   "th": "มะเกิลขึ้น",
+   "vi": "Mùa xuân lên",
+   "zh-Hans": "马克思 春天",
+   "zh-Hant": "馬克思 春天"
+  },
   "마음의 색을 담는 마법 물질": {
    "en": "The Magic of the Color of the Mind.",
    "es": "El color mágico de la mente.",
@@ -1163,6 +1136,78 @@
    "vi": "Màu sắc ma thuật của tâm hồn",
    "zh-Hans": "心灵颜色的魔法物质",
    "zh-Hant": "心靈顏色的魔法物質"
+  },
+  "마피아게임 베이컨이에여 🥓 이번엔 베이컨이 꽤 잘 나온 것 같은데 어때여?": {
+   "en": "I think Bacon is pretty good this time.",
+   "es": "Bueno, esta vez, el bacon está muy bien, ¿cómo?",
+   "id": "Tapi, kali ini, saya pikir Bacon sudah cukup baik.",
+   "ja": "マフィア・ゲーム・ベイコーン、今度はベイコーンをかなりうまくやったと思うけど、どうしたの?",
+   "pt-BR": "Acho que o jogo de Bacon foi muito bom desta vez, mas o que?",
+   "ru": "На этот раз, как вы думаете, «Беккон» оказался очень хорошим.",
+   "th": "บีคอนเกมบีคอนฉันคิดว่ามันดีมากในครั้งนี้ แต่อย่างไร?",
+   "vi": "Lần này, tôi nghĩ rằng Bacon đã khá tốt, nhưng điều đó là gì?",
+   "zh-Hans": "马皮亚游戏贝康,我觉得这次贝康很好,怎么办?",
+   "zh-Hant": "馬皮亞遊戲貝康,我覺得這次貝康很好,怎麼辦?"
+  },
+  "메리 크리스마스~~! 그림을 움직여서 짧은 크리스마스 트위닝 애니메이션을 만들어봤어여.": {
+   "en": "Mary Christmas ~~! I moved the picture and made a short Christmas twining animation.",
+   "es": "¡Maria Navidad! me movió la imagen y creó una breve animación de Navidad Twining.",
+   "id": "Mari Natal ~~! saya menggerakkan gambar dan membuat animasi Natal Twining pendek.",
+   "ja": "クリスマス・メアリーを動かして、短いクリスマスツインニングアニメーションを作りました。",
+   "pt-BR": "Acho que a gente está fazendo uma pequena foto de Natal.",
+   "ru": "Потому что я сделал короткий рождественский твининг.",
+   "th": "Mary Christmas~~! ฉันเคลื่อนย้ายภาพและสร้างภาพเคลื่อนไหวคริสต์มาสสสั้น ๆ",
+   "vi": "Mary Christmas~! tôi chuyển hình và tạo ra một bộ phim hoạt hình Giáng sinh ngắn.",
+   "zh-Hans": "玛丽圣诞!我移动图像,创建了一个短暂的圣诞双重动画。",
+   "zh-Hant": "瑪麗聖誕!我移動圖像,創建了一個短暫的聖誕雙重動畫。"
+  },
+  "메리크리스마스~~ 그림으로 만든 짧은 트위닝 애니메이션": {
+   "en": "Christmas – a short twinning animation made with paintings",
+   "es": "Animación de Navidad con una corta imagen",
+   "id": "Karya-karya yang singkat yang dibuat dengan gambar Natal.",
+   "ja": "クリスマス・クリスマスで作られた短いツインニングアニメーション",
+   "pt-BR": "Um pequeno desenho de Natal feito com a pintura.",
+   "ru": "Короткая рождественская анимация, сделанная с картинкой",
+   "th": "มาริคริสต์มาส ~ รูปแบบ Twining ออนิเมชั่นสั้น",
+   "vi": "Giáng sinh - Một bức tranh ngắn",
+   "zh-Hans": "玛丽圣诞 - 以绘画制作的短片动画",
+   "zh-Hant": "瑪麗聖誕 - 以繪畫製作的短片動畫"
+  },
+  "멘션 꼭 부탁드려여!": {
+   "en": "Please give me a comment!",
+   "es": "¡Pregúntate por favor la mención!",
+   "id": "Tolong beri komentar!",
+   "ja": "メンテナンスをお願いします!",
+   "pt-BR": "Por favor, faça uma mensagem!",
+   "ru": "Пожалуйста, обращайтесь к нам с менталом!",
+   "th": "โปรดแจ้งเตือน",
+   "vi": "Xin vui lòng gửi lời khuyên!",
+   "zh-Hans": "请留言!",
+   "zh-Hant": "請留言!"
+  },
+  "멜님: 이거 좀 도와조!!!!!!(": {
+   "en": "Help me with this!!!",
+   "es": "¡Ayúdanos a esto!!",
+   "id": "Bantu saya dengan hal ini!!!",
+   "ja": "こんにちは、これを手伝ってください!!!",
+   "pt-BR": "Ajudem você a fazer isso!!!",
+   "ru": "Помогите нам в этом!!!",
+   "th": "นี่คือการช่วยคุณ!!!",
+   "vi": "Chị ơi, hãy giúp em nhé!!!",
+   "zh-Hans": "梅尔:请帮忙!!!",
+   "zh-Hant": "梅爾:請幫忙!!!"
+  },
+  "멜로우님을 그려서 짧은 팬 애니메이션을 만들었어여! “이거 좀 도와조!!!!!!” 멜님은 대체 무슨 일이에여 ㅋㅋㅋ": {
+   "en": "I’ve made a short fan animation with Melow! “Help this a little!!!!” Melow is what’s going on.",
+   "es": "¡Hay que hacer un poco de animación para los fans de Melow! “¡Ayúdanos a esto!!!!” ¿Qué pasa con Melow?",
+   "id": "“Bantuan, aku akan membantu kamu, dan aku akan membantu kalian, dan aku harus membantu kalian, aku akan menolong kalian, aku harus menolong kalian.”",
+   "ja": "メロウを描いて短いファンアニメーションを作りました! 「これを少し助けてください!!!!!!」メロウは何が起きているのか。",
+   "pt-BR": "Acho que a gente tem um pouco de ajuda para fazer isso! – Melissa!",
+   "ru": "Попробуйте помочь вам в этом! — написал он. — Попробуем вам в этом.",
+   "th": "นี่คือสิ่งที่ผมคิดว่าผมคิดว่าฉันคิดว่าผมหมายความว่าผมคิดถึงผมหมายความว่าจะเป็นสิ่งที่ผมคิดถึงฉันหมายความว่าฉันหมายความว่าจะจะเป็นสิ่งที่ผมคิดว่าจะเป็นสิ่งที่ฉันคิดว่าฉันหมายถึงผมหมายถึงฉันหมายถึงฉัน",
+   "vi": "“Tôi có thể làm một cái gì đó để làm cho một người hâm mộ ngắn ngủi! ” Melow nói với tôi, “Hãy giúp đỡ điều này!!!”",
+   "zh-Hans": "梅洛的画作,创作了一个短暂的粉丝动画! “这点帮忙!!!!!!”梅洛怎么办?",
+   "zh-Hant": "梅洛的畫作,創作了一個短暫的粉絲動畫! “這點幫忙!!!!!!”梅洛怎麼辦?"
   },
   "모노": {
    "en": "Mono",
@@ -1188,6 +1233,90 @@
    "zh-Hans": "莫诺能对犹大说些什么?",
    "zh-Hant": "莫諾能對猶大說些什麼?"
   },
+  "미쿠로 플레이리스트!!🩵🩵": {
+   "en": "MICRO PLAYLIST! 🙂",
+   "es": "¡Michael de Málaga! →",
+   "id": "Pemain Miku!",
+   "ja": "ミクロ・プレイリスト!!",
+   "pt-BR": "MICRO PLAYLIST!",
+   "ru": "Микроклипт Микроклапт!",
+   "th": "ไมโครเกม!",
+   "vi": "Miko Miko!",
+   "zh-Hans": "米库罗游戏名单!!",
+   "zh-Hant": "米庫羅遊戲名單!!"
+  },
+  "밈": {
+   "en": "밈",
+   "es": "밈",
+   "id": "밈",
+   "ja": "밈",
+   "pt-BR": "밈",
+   "ru": "밈",
+   "th": "밈",
+   "vi": "밈",
+   "zh-Hans": "밈",
+   "zh-Hant": "밈"
+  },
+  "배경은 그대로 붙였어요!": {
+   "en": "The background is fixed!",
+   "es": "¡El escenario está bien!",
+   "id": "Langkah-langkah itu tetap diatur!",
+   "ja": "背景は正確に!",
+   "pt-BR": "A cena foi feita!",
+   "ru": "Позади они устроили!",
+   "th": "แสดงให้เห็นได้ชัด",
+   "vi": "Cái hình đã được vứt bỏ!",
+   "zh-Hans": "背景是相同的!",
+   "zh-Hant": "背景是相同的!"
+  },
+  "백점만점을": {
+   "en": "The point point.",
+   "es": "Centenario",
+   "id": "Titik titik",
+   "ja": "百点点",
+   "pt-BR": "Centenas de pontos",
+   "ru": "Сто точек",
+   "th": "จุดหมายเลข",
+   "vi": "điểm trăm",
+   "zh-Hans": "百点点",
+   "zh-Hant": "百點點"
+  },
+  "베리티인데 좀 무서울수 있어요😅": {
+   "en": "Berry, I can be scared.",
+   "es": "Bernardo, me puede avergonzar.",
+   "id": "Berry, aku bisa takut.",
+   "ja": "ベルティはちょっと怖い。",
+   "pt-BR": "Berry pode ter medo.",
+   "ru": "Берлин может быть немного испуган.",
+   "th": "บาร์ไทน์ฉันอาจกลัว",
+   "vi": "Berry có thể sợ hãi.",
+   "zh-Hans": "贝里蒂,我很害怕。",
+   "zh-Hant": "貝里蒂,我很害怕。"
+  },
+  "베이컨 잘나온듯?🥓": {
+   "en": "Bacon is good?",
+   "es": "¿Bayern está bien?",
+   "id": "Apakah Bacon baik-baik saja?",
+   "ja": "ベイコンはうまくいく?",
+   "pt-BR": "O Bacon está bem?",
+   "ru": "Бейконе все хорошо?",
+   "th": "บีคอนดีขึ้นหรือไม่",
+   "vi": "Bacon có tốt không?",
+   "zh-Hans": "贝克顿好吗?",
+   "zh-Hant": "貝克頓好嗎?"
+  },
+  "보건❤️체육이 ‘진짜’ 사람만들기!": {
+   "en": "You are “real” people!",
+   "es": "¡Sí, ¡es una persona “verdadera”!",
+   "id": "Mereka adalah “orang-orang” yang benar!",
+   "ja": "「真実」の人間を「真実」に!",
+   "pt-BR": "Afinal, a gente é “verdadeira”!",
+   "ru": "Это «истинные» люди!",
+   "th": "ดูเหมือนว่าเด็ก ๆ เป็นคน “จริง”!",
+   "vi": "Nhìn thấy những người “tự thật”!",
+   "zh-Hans": "看上去是“真正”的人!",
+   "zh-Hant": "看上去是“真正”的人!"
+  },
   "빨간내복야코를 이번엔 조금 다른 그림체로 그려봤어여! 예전 그림체랑 어디가 제일 달라 보이나여? 반응 좋으면 풀버전 ㄱㄱ": {
    "en": "This time I saw a little different painting of the Red Node Yako! what looks different from the old painting?",
    "es": "¿Dónde está el color rojo? ¿cuál es la mejor imagen? ¿cual es la mejor foto? ¿cuánto es la mejor película?",
@@ -1199,6 +1328,18 @@
    "vi": "Lần này, tôi đã nhìn thấy một hình ảnh màu đỏ với một hình ảnh khác một chút!Những hình ảnh cũ và hình ảnh khác nhau là gì?Những phản ứng tốt nhất là phiên bản đầy đủ.",
    "zh-Hans": "红衣雅科,这次我看到了另一个图像!以前的图像和哪个看起来更好?回应好,全版啊!",
    "zh-Hant": "紅衣雅科,這次我看到了另一個圖像!以前的圖像和哪個看起來更好?回應好,全版啊!"
+  },
+  "사생수그냥 그리고 싶었음": {
+   "en": "I wanted and wanted.",
+   "es": "La vida y quisiera",
+   "id": "Hidup dan ingin",
+   "ja": "プライベートで欲しかった",
+   "pt-BR": "Eu só queria e queria.",
+   "ru": "Жизнь и желание.",
+   "th": "ชีวิตส่วนตัวและต้องการ",
+   "vi": "Cá nhân và muốn",
+   "zh-Hans": "生活,我只想。",
+   "zh-Hant": "生活,我只想。"
   },
   "새해복많이받으세요❤️❤️(간단한 트위닝)": {
    "en": "Happy New Year ❤️❤️❤️",
@@ -1212,6 +1353,42 @@
    "zh-Hans": "祝你新年快乐❤️❤️",
    "zh-Hant": "祝你新年快樂❤️❤️"
   },
+  "손그림 그려봤어여! 더 그릴까요?": {
+   "en": "Have you seen the painting? more?",
+   "es": "¿Quieres ver más? ¿Quieras ver más?",
+   "id": "Anda bisa melihatnya! lebih banyak lagi?",
+   "ja": "手のひらを描いた!もっと描く?",
+   "pt-BR": "Você já viu o desenho! mais?",
+   "ru": "Посмотрите на рисунок!Что делать?",
+   "th": "คุณได้วาดภาพมือ! คุณจะวาดภาพเพิ่มเติมหรือไม่?",
+   "vi": "Đọc thêm: Đọc thêm?",
+   "zh-Hans": "手指画了!还能画吗?",
+   "zh-Hant": "手指畫了!還能畫嗎?"
+  },
+  "수험생들 화이팅하세요!❤️❤️": {
+   "en": "Congratulations to the students! ❤️❤️",
+   "es": "¡Bienvenidos a todos! ❤️❤️",
+   "id": "Selamat datang! ❤️❤️❤️",
+   "ja": "こんにちは! ❤️❤️❤️",
+   "pt-BR": "Bem-vindo aos alunos! ❤️❤️",
+   "ru": "Добро пожаловать! ❤️❤️",
+   "th": "ยินดีต้อนรับสู่ผู้เชี่ยวชาญ! ❤️❤️",
+   "vi": "Chúc các bạn thành công nhé! ❤️❤️",
+   "zh-Hans": "祝你好!",
+   "zh-Hant": "祝你好!"
+  },
+  "수험생분들한테 보내는 짧은 응원이에여. 다들 진짜 고생 많으셨어요! ❤️": {
+   "en": "I'm very happy with the kids, all of you have a lot of trouble!",
+   "es": "¡Un poco de apoyo a todos vosotros! ¡Todos vosotros vosotros!",
+   "id": "Sekian artikel yang saya sampaikan kepada semua orang.Selengkapnya",
+   "ja": "みなさんに送ってくれた短いアドバイスで、みんな大変でした! ❤️",
+   "pt-BR": "Acho que a gente tem um pouco de apoio para todos!Você está muito feliz!",
+   "ru": "Свои короткие призывы, все они были очень тяжелыми!",
+   "th": "การสนับสนุนที่สั้น ๆ ไปยังผู้เข้าร่วมการฝึกอบรม. ทุกคนประสบความสําเร็จอย่างมาก! ❤️",
+   "vi": "Đã có những lời khuyên ngắn ngủi, mọi người đều rất buồn! ❤️",
+   "zh-Hans": "给大家留下一个短暂的支持!大家都很痛苦!",
+   "zh-Hant": "給大家留下一個短暫的支持!大家都很痛苦!"
+  },
   "슬라임 변신": {
    "en": "Slam transformed.",
    "es": "El Slam se transforma.",
@@ -1223,6 +1400,102 @@
    "vi": "Slam chuyển đổi",
    "zh-Hans": "斯莱姆转变",
    "zh-Hant": "斯萊姆轉變"
+  },
+  "싸이코패스게임 1화 | 그녀의 쪽지 (재업)": {
+   "en": "Psychopathy Game 1 episode   ̄ ̄",
+   "es": "Psicopás 1o Episodio A su lado (Financial)",
+   "id": "Psikopasi Permainan 1 episode   (Pekerjaan)",
+   "ja": "サイコパスゲーム 第1話 彼女の側面(財務)",
+   "pt-BR": "Psicopássico jogo 1o episódio  Sua parte (finance)",
+   "ru": "Психопасса игра 1 эпизод   ─ ─ ̄ ̄ ─  ̄  ¦ ─ ¦ ¦ ̄ ¦  ± ¦  ¦ ± ̄ ± ± √ ¦ √ ̄ √ ±  ̄  ± ≥ ± ̊ ± ≤ ± ‰ ± ¢ ± ƒ ±  ± ï ± ¬ ± ≈ ± ∈ ± ¥ ± ÷ ± ¤ ± Ÿ ±  ±  ±  ±  ± ∙ ± ‒ ± † ±  ± 🎁 ± ↔ ± □ ± ◦ ± ≠ ± ◄ ± ∞ ±  √ √  √ ≤ √ ≥ √ ",
+   "th": "เกมส์ Psychopaths 1 องศาจ เธอ ปาก (ธุรกิจ)",
+   "vi": "Trò chơi Psychopaths Phần 1Chúng tôi Ấn Độ của cô ấy (Hành động)",
+   "zh-Hans": "精神病游戏第一集  她的片段(财务)",
+   "zh-Hant": "精神病遊戲第一集  她的片段(財務)"
+  },
+  "싸이코패스게임 1화 ‘그녀의 쪽지’ 다시 올려요! 그 쪽지엔 뭐가 적혀 있을까여?": {
+   "en": "The psychopathic game episode 1 “His side” again! what’s written on that side?",
+   "es": "¿Qué es lo que está escrito en el capítulo 1 de la novela? ¿qué está escrito en ella?",
+   "id": "Baca Juga : Psikopos 1 episode “Pandangan Anda” kembali! apa yang akan ditulis di halaman itu?",
+   "ja": "サイコパスゲーム第1話「彼女の側面」を再びアップします!その側面に何が書かれていますか?",
+   "pt-BR": "O primeiro jogo de Psicopás é “O seu lado”! o que está escrito nele?",
+   "ru": "«Пиаковская игра 1» — «Она» — что в ней написано?",
+   "th": "เกมคุกกี้ 1 Episode \"หน้าของเธอ\" กลับไป! สิ่งที่เขียนไว้ในหน้านั้น?",
+   "vi": "Cái này là cái gì? 1 cái này là cái nào? 1 cái kia là cái gì.",
+   "zh-Hans": "第1集 神秘游戏《她的脚》!那边写着什么?",
+   "zh-Hant": "第1集 神祕遊戲《她的腳》!那邊寫着什麼?"
+  },
+  "싸이코패스게임 1화 예고 | 곧 완성돼요!ㅠㅠ": {
+   "en": "Psychopath game 1 is soon completed!",
+   "es": "¡El juego de Psicopás 1 se acaba pronto!",
+   "id": "Psikopos 1 episode ini akan segera selesai!",
+   "ja": "ピアノ・パスゲーム第1話 もうすぐ終わる!",
+   "pt-BR": "O primeiro jogo de Psicopás será concluído!",
+   "ru": "Психологическая игра «Первая» скоро закончится!",
+   "th": "เกมคุกกี้ 1 Episode โพสต์ ฯลฯ จะเสร็จสิ้น!",
+   "vi": "Chương 1 - Phim Của Sư Tử sắp kết thúc!",
+   "zh-Hans": "第1集 神经病毒预告片即将完成!",
+   "zh-Hant": "第1集 神經病毒預告片即將完成!"
+  },
+  "싸이코패스게임 1화 완성이 얼마 안 남았어여! 본편 전에 살짝 올려봐요 ㅠㅠ": {
+   "en": "I have a little bit of a psychopathic game. - I have a bit of it before.",
+   "es": "¡No te queda mucho tiempo! 1a edición de la serie.",
+   "id": "Tidak lama lagi saya akan menghabiskan waktu untuk memulai game ini.Selengkapnya",
+   "ja": "サイコパスゲームはまだまだ終わらない! 少し先にアップする!",
+   "pt-BR": "Não há mais tempo para o jogo de psicanálise! 1o.",
+   "ru": "Неожиданно, что у вас еще не было первых игр! 1 ст.",
+   "th": "เกมคุกกี้ 1 ระยะเวลาไม่เพียงพอ! ลองไปข้างหน้า",
+   "vi": "Chưa bao giờ có một cái gì đó nữa. - Chưa bao lâu nữa! - Chưa có một cái nào đó nữa. – Chưa bao ngày nữa.",
+   "zh-Hans": "第1集 精神病游戏还不够完!在本节之前再来吧!",
+   "zh-Hant": "第1集 精神病遊戲還不夠完!在本節之前再來吧!"
+  },
+  "싸이코패스게임 퍼플 등장! “먹물 흘리면 어떡해!!” 🩸 표현 주의해주세여.": {
+   "en": "The psychopathic game popper appears! “What do you do when you eat!”",
+   "es": "¡Como se puede comer! - ¡Como es el alimento! - ¡¡Como es la comida! -¡Como se hace la comida!",
+   "id": "“Kalau makan, apa yang harus kamu lakukan?” tanya dia.",
+   "ja": "ピアノ・パープルゲーム登場! 「食べるならどうする!」  言い換えれば注意してください。",
+   "pt-BR": "“O que você faz com a alimentação!”, diz o psicólogo.",
+   "ru": "«Что делать, если вы едете!» — говорит он.",
+   "th": "การเล่นเกมปูเปิ้ล! “ถ้าคุณกินอะไร!” หมายเหตุ",
+   "vi": "“Như thế nào là món ăn của bạn!” – “Những gì mà bạn có thể làm được khi ăn!”",
+   "zh-Hans": "心理病游戏普普尔出现了! “吃了什么!”  表达注意!",
+   "zh-Hant": "心理病遊戲普普爾出現了! “喫了什麼!”  表達注意!"
+  },
+  "아무도 페콜 안 해주면… 정말 부끄러울 거야ㅠㅠ (멘션 꼭!)": {
+   "en": "If no one gets it, you’ll be ashamed.",
+   "es": "Si no lo haces nadie, me verás avergonzado.",
+   "id": "Jika tidak ada yang memanggil saya, saya akan merasa malu.",
+   "ja": "だれもパッケージをしないと、恥ずかしがるでしょう(メニューは確かに!)",
+   "pt-BR": "E se ninguém não fizer isso, será vergonha!",
+   "ru": "Если кто-то не поймет вас, то вам будет стыдно!",
+   "th": "หากไม่มีใครจะทําให้คุณเป็นผู้ที่ผิดพลาด - คุณจะกลัวจริงๆ!",
+   "vi": "Nếu không có ai làm gì thì sẽ xấu hổ lắm! (tạm dịch)",
+   "zh-Hans": "如果没有人会打电话,我会很尴尬。",
+   "zh-Hant": "如果沒有人會打電話,我會很尷尬。"
+  },
+  "안 보이지만 벨키님이 훌라후프를 돌리고 있어여! 공이 좀 이상해 보일 수도 있어요ㅎㅎ": {
+   "en": "I don't know, but Belki's turning the Huluff! the ball may seem strange.",
+   "es": "No lo veo, pero Belki está volviendo a Huluff!El balón puede parecer algo extraño.",
+   "id": "Tidak ada yang tahu, tapi Belki sedang memutar Huluff! bola mungkin kelihatan aneh.",
+   "ja": "見えないけど、ベルキーはハラフフを振り回している!ボールはちょっと変なものだと思う。",
+   "pt-BR": "Não sei, mas o Belki está voltando o Huluff! a bola pode parecer estranha.",
+   "ru": "Я не знаю, но Бэлки, как он играет в «Хулахуф», может показаться странным.",
+   "th": "ฉันไม่เห็น แต่เบลกี้กําลังหมุนฮอลลาฟฟ! ลูกบอลอาจดูแปลก ๆ",
+   "vi": "Không biết, nhưng Betty đang quay lại với Huluff! bóng có vẻ hơi kỳ lạ.",
+   "zh-Hans": "看不见,但贝尔基正在转向胡拉胡夫!球可能看起来有点奇怪。",
+   "zh-Hant": "看不見,但貝爾基正在轉向胡拉胡夫!球可能看起來有點奇怪。"
+  },
+  "안보이지만 벨키님이 훌라우프를 타면서 하고 있습니다(공이 좀 이상할수 있어요)": {
+   "en": "I don't know, but Belki is driving the Huluff (the ball may be somewhat strange)",
+   "es": "No lo veo, pero Belki está en el Huluff (el balón puede ser extraño)",
+   "id": "Tidak, tapi Belki sedang berlari ke Huluff (bukan hal aneh)",
+   "ja": "見えないけど、ベルキーはハラウフに乗っている(ボールはちょっと不思議だ)",
+   "pt-BR": "Não sei, mas o Belki está jogando em Huluff (a bola pode ser estranha)",
+   "ru": "Неудивительно, но Бэлки играет на хулуф (больт может быть странным).",
+   "th": "ฉันไม่เห็น แต่เบลกี้กําลังขับรถฮอลลอฟ (ลูกบอลอาจเป็นเรื่องแปลก)",
+   "vi": "- Không biết, nhưng Betty đang đi chơi với Huluff (có thể là một chút kỳ lạ).",
+   "zh-Hans": "看不见,贝尔基正在骑胡拉夫(球可能有点奇怪)",
+   "zh-Hant": "看不見,貝爾基正在騎胡拉夫(球可能有點奇怪)"
   },
   "암 치료로 머리카락을 잃은 유다에게 컬러 슬라임이 찾아왔어요. 유다의 마음에 따라 달라지는 슬라임이 초록빛 머리카락이 되어 줬지요.": {
    "en": "The color slime came to Judah who lost his hair for cancer treatment, and the slime that changed according to Judah's mind turned his green hair.",
@@ -1236,6 +1509,18 @@
    "zh-Hans": "因癌症治疗而失去头发的犹达,得到了彩色滑雪,根据犹达的心灵而改变的滑雪,变成了绿色的头发。",
    "zh-Hant": "因癌症治療而失去頭髮的猶達,得到了彩色滑雪,根據猶達的心靈而改變的滑雪,變成了綠色的頭髮。"
   },
+  "얀데레 캐릭터": {
+   "en": "Yandex Character",
+   "es": "El personaje de Jander",
+   "id": "Karakter Yandey",
+   "ja": "ヤンデレの性格",
+   "pt-BR": "Caracterização de Jandeira",
+   "ru": "Характер Яндере",
+   "th": "ตัวละครของ Janderé",
+   "vi": "Nhân vật Yandex",
+   "zh-Hans": "杨德雷的角色",
+   "zh-Hant": "楊德雷的角色"
+  },
   "어우 렉 걸려여… 그래도 Q&A 질문은 받아요! 궁금했던 거 댓글에 남겨주세여.": {
    "en": "Q&A, but I’m going to ask you what you’ve asked.",
    "es": "¿Quieres saber qué es lo que es lo que está pasando? ¿Q&A? ¿Quieras saber qué es el tema?",
@@ -1247,6 +1532,187 @@
    "vi": "- Thưa ông, tôi có câu hỏi về Q&A, nhưng anh có câu hỏi.",
    "zh-Hans": "Q&A 答案: 答案,我问你! 答案是答案。",
    "zh-Hant": "Q&A 答案: 答案,我問你! 答案是答案。"
+  },
+  "영상이에여. 떡락해서 좀 슬프다요ㅠㅠ": {
+   "en": "Video: I am sad and sad.",
+   "es": "En el video, me siento muy triste.",
+   "id": "Video ini sangat menyedihkan dan menyedihkan.",
+   "ja": "ビデオで、ちょっと悲しいです。",
+   "pt-BR": "O vídeo é um pouco triste.",
+   "ru": "На видео, я очень засмучен.",
+   "th": "วิดีโอนี้ฉันรู้สึกเศร้า",
+   "vi": "Video: Thật buồn lắm.",
+   "zh-Hans": "视频,我很悲伤。",
+   "zh-Hant": "視頻,我很悲傷。"
+  },
+  "오늘은 44교시 생존수업 과학괴물이 그리고 싶었어여. 그래서 그려봤습니다!": {
+   "en": "Today I was a 44-year-old survival class scientist and I wanted it, so I saw it!",
+   "es": "¡Hoy es el día 44 de la clase de supervivencia de la ciencia monstruosa, y así lo he visto!",
+   "id": "Hari ini, saya ingin belajar tentang ilmu pengetahuan dan keempat, jadi saya ingin melakukannya!",
+   "ja": "今日は44年生の生存学習モンスターが欲しかったので、絵を描いた!",
+   "pt-BR": "Hoje eu queria um monstro de ciência sobrevivente de 44 anos, então eu queria!",
+   "ru": "Сегодня я хочу, чтобы у меня был 44-й класс научных монстров, и я хотел, чтобы он увидел!",
+   "th": "วันนี้ฉันอยากจะได้รับการศึกษาทางวิทยาศาสตร์ที่ 44 เคล็ดลับการอยู่รอดและดังนั้นฉันได้วาดมัน!",
+   "vi": "Hôm nay, tôi đã có một lớp học sinh tồn tại 44 và tôi muốn, vì vậy tôi đã vẽ nó!",
+   "zh-Hans": "今天是44学期生存学怪物,所以我想画!",
+   "zh-Hant": "今天是44學期生存學怪物,所以我想畫!"
+  },
+  "오늘은 가볍게 하나 올려봐여 ㅎㅎ": {
+   "en": "Let me get light today.",
+   "es": "Hoy se levanta ligeramente.",
+   "id": "Hari ini, sedikit saja.",
+   "ja": "今日は軽く上昇します。",
+   "pt-BR": "Hoje, levante um pouco.",
+   "ru": "Сегодня можно легко подняться.",
+   "th": "วันนี้ให้มันง่ายขึ้น",
+   "vi": "Hôm nay hãy nhẹ nhàng lên.",
+   "zh-Hans": "今天,轻轻地举起。",
+   "zh-Hant": "今天,輕輕地舉起。"
+  },
+  "오늘은 찌그러진 슬라임이 될 거예여!!! 음원은 행복한피자빵이에요.": {
+   "en": "Today it will be a crazy slam! the sound is a happy pizza bread.",
+   "es": "¡Hoy será un salmón de salmón! ¡El sonido es un pan de pizza feliz!",
+   "id": "Hari ini akan menjadi makanan ringan!SelengkapnyaSelengkapkanSelengkap",
+   "ja": "今日は、おいしいお菓子です!! こんにちは、おいしくて、おいししくて!!",
+   "pt-BR": "Hoje é um dia de pizzas! - Acho que é um dia feliz!",
+   "ru": "Сегодня я хочу быть счастливым! - Счастливый пиццевый хлеб!",
+   "th": "วันนี้คุณจะกลายเป็น slame น่ารัก !! เสียงคือความสุขของปิซา",
+   "vi": "Hôm nay sẽ là một món ăn ngon! - Hôm nay là một món bánh mì ngon!",
+   "zh-Hans": "今天,我要做一件好事!!!我要吃一件好吃的披萨。",
+   "zh-Hant": "今天,我要做一件好事!!!我要喫一件好喫的披薩。"
+  },
+  "오뎅들 기다려줘서 고마워여! 이번엔 44교시 생존수업 영상 들고 왔어요.": {
+   "en": "Thank you for waiting! this time I’ve got the 44th Graduate Survival Video.",
+   "es": "¡Gracias por la visita! esta vez me he presentado un video de 44o curso de supervivencia.",
+   "id": "Terima kasih untuk menunggu! kali ini saya membawa 44 kelas survival video.",
+   "ja": "こんにちは!今度は44回の生存ビデオを持ち込んで頂きました。",
+   "pt-BR": "Obrigado por terem recebido o vídeo da 44a edição.",
+   "ru": "Спасибо за то, что вы пришли сюда! 44-й класс.",
+   "th": "ขอบคุณที่รอไป! เท่านี้ฉันได้นําไปใช้วิดีโอการออกกําลังกาย 44 องศา",
+   "vi": "Cảm ơn các bạn đã chờ đợi! lần này tôi đã mang theo 44 lớp sinh tồn video.",
+   "zh-Hans": "谢谢你!我有44个生存课的视频。",
+   "zh-Hant": "謝謝你!我有44個生存課的視頻。"
+  },
+  "오랜만에 제 자캐 그려봤어여! | 자캐 그리기": {
+   "en": "I’ve been looking at it for a long time! – I’ve seen it for a while.",
+   "es": "Hace mucho tiempo que me he visto! 😂😂😂",
+   "id": "Sudah lama aku melihatnya!Selengkapnya",
+   "ja": "久しぶりに見た! 久しびりに見た!!",
+   "pt-BR": "Eu já vi isso há muito tempo! - Acho que é uma coisa muito boa.",
+   "ru": "Я давно видел, как я себя чувствую! - Скриншоты",
+   "th": "ฉันเคยเห็นกระเจี๊ยวของฉันเป็นเวลานาน!  จิ๋ม",
+   "vi": "Đã lâu rồi em đã nhìn thấy anh! - Thôi, anh đã nhìn thấy em.",
+   "zh-Hans": "久久久久,我看见了!  雅克 画",
+   "zh-Hant": "久久久久,我看見了!  雅克 畫"
+  },
+  "오랜만에 제 자캐 들고 왔어여! 제가 만든 캐릭터를 다시 그리니까 반갑네여 ㅎㅎ": {
+   "en": "I'm glad you've got me back! I'm happy you've made me back.",
+   "es": "¡Hay mucho tiempo que me he vuelto a hacer! -¡¡¡¡ ¡¡¡¡!",
+   "id": "Aku senang sekali bisa mengembalikan karakter yang aku buat.",
+   "ja": "久しぶりに、僕のキャラクターを再び作ってくれて嬉しいです。",
+   "pt-BR": "Eu estou muito feliz por voltar a fazer o personagem que eu tenho feito.",
+   "ru": "Я очень рад, что я вернулся к тому, что я сделал.",
+   "th": "ยินดีต้อนรับสู่ Jake ของฉันมานานแล้ว! มีความสุขที่จะสร้างตัวละครที่ฉันสร้างขึ้นอีกครั้ง",
+   "vi": "- Thật vui vì đã có một lần nữa, tôi đã có một nhân vật mà tôi đã tạo ra.",
+   "zh-Hans": "很高兴能再来!我很高兴你能再来我创作的角色。",
+   "zh-Hant": "很高興能再來!我很高興你能再來我創作的角色。"
+  },
+  "와 페콜!!": {
+   "en": "Go to Pecola!",
+   "es": "¡¡¡¡¡ ¡¡ ¡¡¡ ¡ ¡¡¡ y ¡¡¡!",
+   "id": "Maka datanglah Pecola!",
+   "ja": "ペコル!!",
+   "pt-BR": "Vem o Pecol!",
+   "ru": "А вот Пекаль!",
+   "th": "มาไปแพคเกจ!",
+   "vi": "Chào Pecola!",
+   "zh-Hans": "来吧,佩科!",
+   "zh-Hant": "來吧,佩科!"
+  },
+  "와 페콜했어여!! 체셔랑 팀나빠, 멜로우 좋아하는 분들 같이 봐요.": {
+   "en": "Look together with Cheshire and the team, and those who love Meloo.",
+   "es": "¡Vamos a ver a todos los que amamos a los chicos y a los que amemos a los chicas!",
+   "id": "Lihatlah, teman-teman dan teman-teman yang suka melodi.",
+   "ja": "チェッシャー、チームナパ、メロウの好きな人たちと一緒に!",
+   "pt-BR": "Olhe para os que gostam de Melbourne! – Olhe para o Melbourne!",
+   "ru": "Посмотрите, как это выглядит! - Посмотрите на людей, которые любят Мелоу.",
+   "th": "แข็งไป! แข็งมา! แข่งมา! แกล็งมา! ใส่มา! แกร็งมา!",
+   "vi": "Hãy cùng xem những người yêu mến Cheshire và Melo!",
+   "zh-Hans": "和你一起去看! 查理和团队,喜欢梅洛的人!",
+   "zh-Hant": "和你一起去看! 查理和團隊,喜歡梅洛的人!"
+  },
+  "와 함께한 페콜이에여! 🩸 표현이 있으니 보기 전에 참고해주세여.": {
+   "en": "You are here, Pecola! you have a word, let me see it before you see it.",
+   "es": "¡Pero, por favor, póngase en contacto con vosotros! –preguntó el hombre antes de que lo vean.",
+   "id": "“Wahai Abu Bakar, sesungguhnya kamu telah berbuat baik kepadaku, dan sesungguhnya kamu sudah berbuat baik kepada orang-orang yang berbuat baik.”",
+   "ja": "こんにちは! ペコリ! こんのちは! とりあえず、見る前に、お話しします。",
+   "pt-BR": "E, por isso, o Senhor, antes de ver, faça o que você diz.",
+   "ru": "Итак, если вы хотите, чтобы у вас было какое-то слово, то сначала посмотрите на него.",
+   "th": "สวัสดี! โปรดดูก่อนที่จะแสดงคําพูดของคุณ",
+   "vi": "- Thưa Thầy, Thầy có một câu nói, trước khi xem thì hãy xem.",
+   "zh-Hans": "和你一起来吧,佩科利!你有句话,在你看之前,请注意。",
+   "zh-Hant": "和你一起來吧,佩科利!你有句話,在你看之前,請注意。"
+  },
+  "요유즈": {},
+  "요즘따라 벨키님이 그리고 싶네": {
+   "en": "Well, I want Betty now.",
+   "es": "Hoy en día, el Bélgica quiere.",
+   "id": "Aku ingin Betty hari ini.",
+   "ja": "今日もベルキーが欲しいです。",
+   "pt-BR": "Hoje em dia, o Belize quer.",
+   "ru": "В последнее время Бэльги",
+   "th": "บลกี้และฉันต้องการ",
+   "vi": "Hôm nay, Betty muốn",
+   "zh-Hans": "今天,贝尔基也想。",
+   "zh-Hant": "今天,貝爾基也想。"
+  },
+  "요즘따라 벨키님이 그리고 싶어서 벨키님이 좋아하는 코디 중 하나로 그려봤어여! 어떤가요? 🎨": {
+   "en": "Well, I’ve been looking for one of my favorite codes for Belki!",
+   "es": "¿Qué es lo que me gustó en la actualidad? ¿qué es lo que te gustó en el mundo? ¿cómo es lo que le gusta en el mundo?, ¿cómo lo que le encanta en el mundo?.",
+   "id": "Aku ingin melihatnya sebagai salah satu yang paling disukai oleh Belki.",
+   "ja": "今日、ベルキーが好きなコディの1つとして描いてみたい! どうですか?",
+   "pt-BR": "E, por exemplo, você já gostou de ser um dos seus favoritos, o que é?",
+   "ru": "И вот, как вы думаете, это был один из любимых кодистов, который вы увидели в последнее время.",
+   "th": "บลกี้และฉันต้องการที่จะวาดภาพเป็นหนึ่งในโค้ดที่คุณชื่นชอบ! อย่างไร?",
+   "vi": "Hôm nay, tôi đã từng xem một trong những bài hát yêu thích của anh, Betty!",
+   "zh-Hans": "好吧,你好,你好!你好!我好!你喜欢的,你喜欢的。",
+   "zh-Hant": "好吧,你好,你好!你好!我好!你喜歡的,你喜歡的。"
+  },
+  "우리 체시님에 대해서는요… | 체시 팬영상": {
+   "en": "About our Cheshire... Cheshire Fan Video",
+   "es": "En cuanto a nuestro Cheshire... Cheshire Fan Video",
+   "id": "Tentang kami Cheshire ... Cheshire Fan Video",
+   "ja": "チェシーについて... チェシー・ファンビデオ",
+   "pt-BR": "Sobre o nosso Cheshire... Cheshire Fan Vídeo",
+   "ru": "О нашем Чешском фильме...Чешский фан",
+   "th": "เกี่ยวกับเชช ของเรา...เชช วิดีโอ",
+   "vi": "Về Cheshire của chúng tôi ... Cheshire Fan Video",
+   "zh-Hans": "关于我们的切西... 关于切西的粉丝视频",
+   "zh-Hant": "關於我們的切西... 關於切西的粉絲視頻"
+  },
+  "우리 체시님에 대해서는요… 체시님 좋아하는 마음을 짧은 팬영상에 담아봤어여!": {
+   "en": "I’m sure you’ve seen your favourite chess in a short video!",
+   "es": "¡Sí, ¡a mi favorita, ¡a tu favorita, a tu favorita!",
+   "id": "Saya ingin tahu apa yang Anda sukai dari Chase dalam video singkat!",
+   "ja": "チャシーの好きな心を短いファンビデオで観てきました!",
+   "pt-BR": "O que eu gosto de fazer é ver o meu favorito em um vídeo de fã!",
+   "ru": "И вот, как я знаю, у меня есть любимый фильм о Чехи!",
+   "th": "เกี่ยวกับ Cheshi ของเรา... Cheshi ของคุณชอบใจในวิดีโอแฟน ๆ ที่สั้น ๆ!",
+   "vi": "Chắc chắn bạn sẽ thấy mình yêu thích của bạn trong một đoạn video ngắn.",
+   "zh-Hans": "关于我们切西的,我看到了切西最喜欢的心情在短片中!",
+   "zh-Hant": "關於我們切西的,我看到了切西最喜歡的心情在短片中!"
+  },
+  "우리는 핑크가 어울려!💗(히어로 동물즈)": {
+   "en": "We’re going to be pink! 🙂",
+   "es": "¡Nosotros somos los rojos! 🙂",
+   "id": "Kami akan menjadi merah jambu! 👍🏻",
+   "ja": "ピンクにふさわしい!!",
+   "pt-BR": "Vamos ficar com a rosa!",
+   "ru": "Мы розовые! ↓ ↓",
+   "th": "เราจะตรงกับสีชมพู! <unk> (ฮีโร่สัตว์)",
+   "vi": "Màu hồng là màu đỏ!",
+   "zh-Hans": "我们是粉红色的! ────",
+   "zh-Hant": "我們是粉紅色的! ────"
   },
   "원화로 만나요": {
    "en": "Meeting with the",
@@ -1260,6 +1726,54 @@
    "zh-Hans": "相遇 原文",
    "zh-Hant": "相遇 原文"
   },
+  "월수님의 목수님 팬아트예여! 가면 그리기가 진짜 쉽지 않네여 ㅎㅎ": {
+   "en": "Oh my brother, it’s not easy to do it.",
+   "es": "¡Muy fácil! - ¡No es fácil! - ¿No es fácil? - ¡No está fácil!",
+   "id": "Wahai para penggemar, tidaklah mudah untuk melakukannya.",
+   "ja": "ワルツァー・パナタさん! 行けば、本当に簡単じゃない。",
+   "pt-BR": "O Senhor do Senhor! não é fácil.",
+   "ru": "А ведь, господин Валерий, это не так просто.",
+   "th": "สัตว์ประหลาดของวาล์ว! ถ้าคุณไปมันไม่ง่าย",
+   "vi": "- Thưa Thầy, thưa Thầy Thầy, Thầy không phải là Thầy, không phải là thầy!",
+   "zh-Hans": "是的,老板,你去吧!不容易去吧!",
+   "zh-Hant": "是的,老闆,你去吧!不容易去吧!"
+  },
+  "월수님의 목수님으로 팬아트!!(목수님 가면 못해먹겠어요)": {
+   "en": "I'm not going to eat your puppy! - I'm going to eat you!",
+   "es": "¡¡¡¡¡ ¡¡¡ ¡ ¡¡¡! ¡¡¡¿¡¡¡¿¿¡¡ ¡¿¡¡¿ ¡¡¡ ¿¡¡¡! ¿¡¡¿! ¿¡¿¡¿¡ ¡¡¿¡! ¿¿¡¡ ¿¿¡¿¿¿¡¿!",
+   "id": "Aku akan makan di sini! (saya tidak akan makan di sana)",
+   "ja": "ワルツァーのパナタ! パナタのパナット!!",
+   "pt-BR": "O Senhor do Senhor! - O Senhor da Mãe!",
+   "ru": "«Волшебник!» — «Волшобник» — «Волошебник»",
+   "th": "สัตว์ประหลาดของวาล์ว! (คุณจะไปไม่ได้)",
+   "vi": "- Thưa thầy, thưa thầy, Thưa thầy! - Thưa Thầy, thưa Thầy! - Thầy thưa thầy!",
+   "zh-Hans": "是的,你是老板!我会吃的!",
+   "zh-Hant": "是的,你是老闆!我會喫的!"
+  },
+  "유기사 마피아게임 | 세라로 Run Rabbit! 마겜 또 왔어여!!": {
+   "en": "Run Rabbit! – Run Rabbit is coming again!",
+   "es": "¡Run Rabbit! ¡Maché vuelve!",
+   "id": "Kembali ke game Run Rabbit!",
+   "ja": "ラッキー・ラッキー ラッキ・ラッキ ラッキング・ラッキング!ラッキーはまた来た!!",
+   "pt-BR": "O que é o Cordeiro, o Cordeira, o Cordero!",
+   "ru": "Оригинальное название: Run Rabbit!",
+   "th": "เกมมาเฟียอินทรีย์ ภาษาเซรามี่ Run Rabbit! มามา!",
+   "vi": "Lời bài hát: Run Rabbit!",
+   "zh-Hans": "天主教的魔法游戏 谢拉罗 Run Rabbit! 马吉又来了!",
+   "zh-Hant": "天主教的魔法遊戲 謝拉羅 Run Rabbit! 馬吉又來了!"
+  },
+  "유기사 마피아게임 또 왔어여! 이번 유피아게임 팬영상은 세라로 만든 Run Rabbit이에여.": {
+   "en": "This game is a fan video of the Run Rabbit made by Serah.",
+   "es": "El juego es un video de fans de Run Rabbit, creado por Sera.",
+   "id": "Game ini adalah game yang dihasilkan oleh Run Rabbit.",
+   "ja": "このユーピアゲームファンビデオは、セラによって作られたRun Rabbitです。",
+   "pt-BR": "O jogo é um filme de fãs de um jogo de Upias, o Run Rabbit, criado pela Serra.",
+   "ru": "В этот раз, как и в предыдущем году, вышел сериал «Run Rabbit».",
+   "th": "เกมมาเฟียอินทรีย์มาอีกครั้ง! วิดีโอแฟนของเกมยูเฟียนี้เป็น Run Rabbit ที่สร้างขึ้นโดยเซรา",
+   "vi": "Lời bài hát: Run Rabbit - Run Rabbit",
+   "zh-Hans": "有机马菲亚游戏又来了!这个Upiya游戏的粉丝视频是由塞拉制作的Run Rabbit。",
+   "zh-Hant": "有機馬菲亞遊戲又來了!這個Upiya遊戲的粉絲視頻是由塞拉制作的Run Rabbit。"
+  },
   "유기사 마피아게임 세라랑 루크예여! 이번엔 루크 부분이 특히 잘 나온 것 같은데 어때여?": {
    "en": "This time, Luke’s part is good, what about it?",
    "es": "¿Qué es lo que está pasando? -Sinopsis: Esta vez, la parte de Lucas es muy buena, ¿cómo?",
@@ -1271,6 +1785,18 @@
    "vi": "Lần này, Lock đã có một phần đặc biệt tốt, thế nào?",
    "zh-Hans": "天文学家马菲亚游戏塞拉和卢克啊!这一次,卢克的部分似乎特别好,怎么样?",
    "zh-Hant": "天文學家馬菲亞遊戲塞拉和盧克啊!這一次,盧克的部分似乎特別好,怎麼樣?"
+  },
+  "유기사 마피아게임, 이번엔 유피아게임이에여!": {
+   "en": "This time, the game of the UFO!",
+   "es": "¡Este es el juego de la mafia, esta vez!",
+   "id": "Ini adalah game mafia, kali ini game mafia.",
+   "ja": "マフィアゲーム、今回はユーピアゲーム!",
+   "pt-BR": "Jogo de Física, desta vez, o jogo de Físicas!",
+   "ru": "На этот раз – мафиология, на этот раз - мафиопия.",
+   "th": "เกมอินทรีย์มาเฟีย, เท่านี้เกมยูเฟีย!",
+   "vi": "Lời bài hát: Lần này, Lần này!",
+   "zh-Hans": "有机马菲亚游戏,这次是尤比亚游戏!",
+   "zh-Hant": "有機馬菲亞遊戲,這次是尤比亞遊戲!"
   },
   "유다": {
    "en": "Yuda",
@@ -1284,18 +1810,7 @@
    "zh-Hans": "犹大",
    "zh-Hant": "猶大"
   },
-  "유다TV 200명 감사해여!! 풀버전도 기대해주세여 ❤️": {
-   "en": "Thank you for the 200th edition! 🙂",
-   "es": "¡Gracias a los 200!¡¡¡¡ ¡¡¡¡!",
-   "id": "Terima kasih kepada 200 orang!Selengkapnya",
-   "ja": "☆☆☆☆ ☆☆  ☆☆! ☆ ☆ ! ☆☆",
-   "pt-BR": "Obrigada a 200 pessoas!Você está esperando!",
-   "ru": "Благодарю вас за 200-летний этап!Посмотрите!",
-   "th": "ขอขอบคุณ 200 ชิ้นทีวี! โปรดรอเวอร์ชันเต็ม ❤️",
-   "vi": "Cảm ơn các bạn! 200 lượt xem",
-   "zh-Hans": "谢天谢地!谢天谢天谢!谢天天谢地,谢天谢。",
-   "zh-Hant": "謝天謝地!謝天謝天謝!謝天天謝地,謝天謝。"
-  },
+  "유다TV": {},
   "유다가 말랑세계로 향하는 문을 열 때도 토니가 함께해요. 위험한 순간이 다가오면 누구보다 용감하게 유다 곁을 지켜요.": {
    "en": "When Judah opens the door to the world of the dead, Tony is with him; when the dangerous moments come, keep Judah more courageous than anyone else.",
    "es": "Cuando Judá abre las puertas hacia el mundo de los malos, Tony está con él; cuando se acerca el momento peligroso, mantenga Judá con más valentía que nadie.",
@@ -1344,6 +1859,198 @@
    "zh-Hans": "为什么犹大的头发是绿色的?",
    "zh-Hant": "爲什麼猶大的頭髮是綠色的?"
   },
+  "유피아게임 나왔습니다!!": {
+   "en": "The game is out!!",
+   "es": "¡Hay un juego de juegos!!",
+   "id": "Game Yogyakarta sudah datang!!",
+   "ja": "ユーチューブゲームが登場!!",
+   "pt-BR": "Jogo de UFO! →",
+   "ru": "Игры Юпитера вышли!",
+   "th": "เกมยูเฟอร์มาแล้ว!!",
+   "vi": "Lời bài hát: Yupia!",
+   "zh-Hans": "尤菲亚游戏来了!",
+   "zh-Hant": "尤菲亞遊戲來了!"
+  },
+  "이다님 팬아트 대회 | 촛불 공중부양은 눈 감아주세요ㅠㅠ": {
+   "en": "The world championship of the candle is closing the eyes.",
+   "es": "El campeonato de la Cuerpo de Cuerpo cerrará los ojos.",
+   "id": "Sebut saja, lilin lilin yang menutup matamu.",
+   "ja": "イダ・ファンアートコンテスト ワイルド・アウトブーカンは目を閉じる",
+   "pt-BR": "O campeonato de luzes de luzes, feche os olhos.",
+   "ru": "Встреча с свечами, закройте глаза.",
+   "th": "ไฟฉายไฟฉาย ไฟฉลองไฟฉาย",
+   "vi": "Lời bài hát: Lời Chúa Cứu Thế Của Của Cây Cây",
+   "zh-Hans": "伊达·潘阿特竞赛  蜡烛 空气 关闭眼睛",
+   "zh-Hant": "伊達·潘阿特競賽  蠟燭 空氣 關閉眼睛"
+  },
+  "이다님 팬아트 대회 그림이에여! 촛불이 왜 공중에 떠 있냐구여… 그건 눈 감아주세여 ㅠㅠ": {
+   "en": "Why are the candles flying in the air? – I’m looking at it.",
+   "es": "¿Por qué las velas están en el aire? ¿por qué la vela está en el aire?.",
+   "id": "Mengapa lilin mengalir di udara, itu menutup mata.",
+   "ja": "なんでろうそくが空中に飛んでいるの? なんで目が閉じるの?",
+   "pt-BR": "Por que as velas estão voando no ar? – Por que as lâmpadas estão voando? – Por quê as velas são voando?",
+   "ru": "Почему свечи летят в воздухе? – Закрывает глаза.",
+   "th": "จิ๋มของขวัญ! ทําไมไฟเบอร์กลาสไหลในอากาศ... มันปิดดวงตา",
+   "vi": "Tại sao đèn lilin đang bay trong không khí? - Đánh giá.",
+   "zh-Hans": "伊达·潘阿特竞赛的画家!为什么蜡烛在空中闪烁......那就闭上眼睛了。",
+   "zh-Hant": "伊達·潘阿特競賽的畫家!爲什麼蠟燭在空中閃爍......那就閉上眼睛了。"
+  },
+  "이번 영상은 배경을 그대로 붙여서 만들어봤어여. 배경은 핀터레스트에서 봤어요.": {
+   "en": "This video was made in the background. the background was seen in Pinterest.",
+   "es": "La película se ha visto en el fondo y se ha visto a través de la película de Pinterest.",
+   "id": "Saya melihat video ini dengan cara yang sama, dan saya melihatnya di Pinterest.",
+   "ja": "このビデオは、背景に貼り付け、背景はフィンターレストで見た。",
+   "pt-BR": "A foto foi exibida e foi vista no Pinterest.",
+   "ru": "Это видео я увидел и увидел в Пинтерлесте.",
+   "th": "วิดีโอนี้จะถูกสร้างขึ้นตามพื้นหลังของฉันได้เห็นพื้นหลังในฟินเทอร์เลสต์",
+   "vi": "Mình đã xem video này rồi, mình đã xem video đó tại Pinterest.",
+   "zh-Hans": "这张照片是用背景拍摄的,我看到了背景在芬特雷斯特。",
+   "zh-Hant": "這張照片是用背景拍攝的,我看到了背景在芬特雷斯特。"
+  },
+  "이번에 손그림 그렸는데 어때염?": {
+   "en": "This time, I have painted, but what?",
+   "es": "Esta vez, ¿qué es la inflamación?",
+   "id": "Kali ini saya melukis, apa yang terjadi?",
+   "ja": "今回は手のひらを塗り、どうしたの?",
+   "pt-BR": "Desta vez, o que é a doença?",
+   "ru": "На этот раз у меня есть чертеж, а что?",
+   "th": "เท่านี้ฉันทาสีมือฉันทําอย่างไร",
+   "vi": "Lần này tôi đã vẽ, nhưng sao?",
+   "zh-Hans": "这次,我打了手指,怎么办?",
+   "zh-Hant": "這次,我打了手指,怎麼辦?"
+  },
+  "이번엔": {
+   "en": "This time",
+   "es": "Esta vez",
+   "id": "Kali ini",
+   "ja": "今回は",
+   "pt-BR": "Desta vez",
+   "ru": "На этот раз",
+   "th": "ครั้งนี้",
+   "vi": "Lần này",
+   "zh-Hans": "这一次",
+   "zh-Hant": "這一次"
+  },
+  "이번엔 베리티예여! 좀 무서울 수 있으니까 보기 전에 참고해주세여 😅": {
+   "en": "This time, Berry, you may be a bit scared, so let me see it before you see it.",
+   "es": "Bueno, Berti, esta vez me puede avergonzar, por lo que antes de verlo.",
+   "id": "Berry, kali ini aku takut, aku harus melihatnya sebelum aku melihatnya.",
+   "ja": "バリタイ!今度は怖いので、見る前に気をつけてください。",
+   "pt-BR": "Por isso, você pode ter medo, por isso, faça isso antes de ver.",
+   "ru": "Да, я не знаю, как это выглядит. — Я не знаю, что это такое. — Я думаю, что я не знаю. — Я хочу, чтобы ты увидел, как это происходит.",
+   "th": "นี่คือบาร์ตี้! คุณอาจกลัวบางอย่างดังนั้นคุณควรระวังก่อนที่จะเห็น",
+   "vi": "Lần này, anh có thể sợ hãi một chút, nên hãy xem trước khi xem.",
+   "zh-Hans": "伯利蒂啊!你可能有点害怕,所以在你看之前,请注意。",
+   "zh-Hant": "伯利蒂啊!你可能有點害怕,所以在你看之前,請注意。"
+  },
+  "이번엔 손그림이에여! 다음에도 손으로 그린 그림 올려볼까여?": {
+   "en": "Let’s take a picture with your hand next time?",
+   "es": "¿Quieres hacer una imagen de la mano? ¿cuál es la imagen de las manos?",
+   "id": "Lantas, kali ini kita akan lihat lagi gambar-gambar di tangan kita.",
+   "ja": "次回は、手のひらで絵を描いてみませんか?",
+   "pt-BR": "E aí, vamos fazer uma foto com as mãos?",
+   "ru": "На следующий раз, на следующий раз – на рисунок, на рисунок.",
+   "th": "เท่านี้! ถัดไปคุณจะวางภาพด้วยมือ?",
+   "vi": "Lần này, chúng ta có thể làm một bức tranh với bàn tay?",
+   "zh-Hans": "下一篇:下一篇:下手画画吗?",
+   "zh-Hant": "下一篇:下一篇:下手畫畫嗎?"
+  },
+  "이번엔 얀데레 캐릭터예여! 어떤 느낌인지 봐주세여.": {
+   "en": "This time, I think you are a man! see how it feels.",
+   "es": "¡Hay un personaje de Yandex! vea cómo se siente.",
+   "id": "Kali ini, saya akan melihat bagaimana perasaan Yandex.",
+   "ja": "ジャンデー・キャラクター!どう感じるか見てみてください。",
+   "pt-BR": "Acho que é um personagem de Yandex!Você vê como ele se sente.",
+   "ru": "Итак, на этот раз я хочу увидеть, как это выглядит.",
+   "th": "นี่เป็นตัวละครของ Jander! ดูว่าคุณรู้สึกอย่างไร",
+   "vi": "Lần này, anh là nhân vật của Yandere, hãy xem anh cảm thấy như thế nào.",
+   "zh-Hans": "这次,你是杨德雷的角色!看看你感觉如何。",
+   "zh-Hant": "這次,你是楊德雷的角色!看看你感覺如何。"
+  },
+  "이시간에 볼려나?암튼 토릭올 트릭!!!!": {
+   "en": "I’m going to see it at this time. -Tricol Trick!",
+   "es": "¿Quieres ver en este momento? ¡Tricol Trick!!!",
+   "id": "Apa yang akan saya lihat saat ini?Tricol Trick!!!",
+   "ja": "トリコル・トリック!!!",
+   "pt-BR": "Você vai ver isso agora?Triquete Trio!!!",
+   "ru": "Итак, что вы знаете о том, что это торикольный трик!!!",
+   "th": "คุณจะเห็นในเวลานี้? ทริกอลเทริก!!!",
+   "vi": "Chắc chắn sẽ có một cái gì đó như thế nào?Truy Trichol Trick!!!",
+   "zh-Hans": "此分类上一篇: 特里克·特里克!!!",
+   "zh-Hant": "此分類上一篇: 特里克·特里克!!!"
+  },
+  "저 날먹좀..": {
+   "en": "That flies.",
+   "es": "¡Este agujero...",
+   "id": "Tembaklah itu..",
+   "ja": "あの飛び...",
+   "pt-BR": "E esse fogo...",
+   "ru": "И этот палец...",
+   "th": "ปล่อยให้",
+   "vi": "Cái thở đó...",
+   "zh-Hans": "那只飞......",
+   "zh-Hant": "那隻飛......"
+  },
+  "저 이번에 그림체 좀 바꿨어요.어때요?(반응좋으면 풀버전 ㄱㄱ)": {
+   "en": "I have changed the picture this time.",
+   "es": "Esta vez me he cambiado la imagen, ¿cómo?",
+   "id": "Kali ini saya sudah mengubah gambarnya, bagaimana?",
+   "ja": "今回は画像を変えてみたのですが、どうでしょうか?",
+   "pt-BR": "Esta vez, eu mudei a imagem. - Como é?",
+   "ru": "На этот раз я изменил свой образ, а что?",
+   "th": "ฉันเปลี่ยนภาพของฉันครั้งนี้หรือไม่?",
+   "vi": "Lần này tôi đã thay đổi hình ảnh rồi, sao?",
+   "zh-Hans": "这一次,我改变了画面,怎么办?",
+   "zh-Hant": "這一次,我改變了畫面,怎麼辦?"
+  },
+  "저랑 페콜하실 분 있나여…? 아무도 안 하면 진짜 부끄러울 것 같아여 ㅠㅠ 참여하실 때": {
+   "en": "I think I’m really ashamed if anyone doesn’t do it.",
+   "es": "¿Quieres que alguien me engañe? ¿no te verás avergonzado si no lo haces?",
+   "id": "Siapa yang tidak akan merasa malu, kalau tidak ada yang akan merasa malu.",
+   "ja": "誰もいないと恥ずかしがるだろうか? 誰もそうでないと恥じるだろうか。",
+   "pt-BR": "E se você não tiver medo, você vai ficar com vergonha se você não estiver com ele.",
+   "ru": "А если кто-то с тобой не поймет, что я с тобой. - Я с тобой стыжусь.",
+   "th": "ฉันและคนอื่น ๆ ที่จะขัดแย้งหรือไม่? ถ้าไม่มีใครจะกลัวจริงๆเมื่อคุณเข้าร่วม",
+   "vi": "Có ai muốn nói chuyện với tôi không? nếu không có ai thì tôi sẽ thật sự xấu hổ khi bạn tham gia.",
+   "zh-Hans": "和我一起打架的人吗?如果没有人,我真的会感到羞愧。",
+   "zh-Hant": "和我一起打架的人嗎?如果沒有人,我真的會感到羞愧。"
+  },
+  "전시중독 맛보기": {
+   "en": "Taste of Exhibition.",
+   "es": "Taste de la exposición.",
+   "id": "Mencicipi makanan beracun",
+   "ja": "味わいの味わい",
+   "pt-BR": "Tente a exposição.",
+   "ru": "По вкусу.",
+   "th": "การดูดซับซ้อน",
+   "vi": "Ăn chay",
+   "zh-Hans": "品尝中毒",
+   "zh-Hant": "品嚐中毒"
+  },
+  "전시중독 맛보기예여! 짧게 먼저 보여드릴게요.": {
+   "en": "I'm going to show you shortly first.",
+   "es": "¡Muchas cosas! te lo mostraré brevemente.",
+   "id": "Coba coba! saya akan tunjukkan dulu.",
+   "ja": "味わいがいい! まず、少しずつ見せてあげます。",
+   "pt-BR": "Acho que é uma boa ideia!Vou mostrar-lhe em breve.",
+   "ru": "Подозреваемый! - Я вам покажу в первую очередь.",
+   "th": "สวัสดี! ฉันจะแสดงคุณอย่างสั้นแรก",
+   "vi": "Cảm nhận của bạn!Tôi sẽ giới thiệu cho bạn một cách ngắn gọn.",
+   "zh-Hans": "好吃!我会先给你介绍一下。",
+   "zh-Hant": "好喫!我會先給你介紹一下。"
+  },
+  "제 자캐랑 상상 속 애완동물로 ‘난 너의 불행을 바라지 않아’ 챌린지 해봤어여!": {
+   "en": "I’ve tried the challenge “I don’t expect your misfortune” with my jacar and imaginary pet!",
+   "es": "¡Yo no quiero que tu hija y tu hija sean un desafío!",
+   "id": "Saya dan anak-anak kucing yang saya bayangkan, \"Saya tidak mengharapkan ketidakbahagiaan Anda\" mencabar!",
+   "ja": "ジャッカと想像中のペットとして「私はあなたの不幸を望んでいない」チャレンジを試してみました!",
+   "pt-BR": "Eu não quero que o meu animal de estimação seja \"não quero que você seja infeliz\" e \"não espero que você esteja infeliz\".",
+   "ru": "«Я не хочу, чтобы у меня была моя мечта, я не хочу, что у меня будет моя мечта», — сказал он.",
+   "th": "ฉันพยายามที่จะท้าทาย \"ฉันไม่หวังความเสียหายของคุณ\" กับสัตว์เลี้ยงของฉันและจินตนาการ!",
+   "vi": "Tôi đã thử thách với gia đình và động vật trong trí tưởng tượng của tôi 'Tôi không mong đợi sự bất hạnh của bạn'!",
+   "zh-Hans": "我和我想象中的宠物“我不希望你的不幸”挑战!",
+   "zh-Hant": "我和我想象中的寵物“我不希望你的不幸”挑戰!"
+  },
   "제 자캐로 떨어지는 밈 그려봤어여! 참고 영상이랑 음원은 체시님 거예요. 박자 살짝 안 맞음 주의!": {
    "en": "I'm going to see you come down! video and sound is Cheshire.",
    "es": "¡Pero yo no me he dado la cabeza! -¡Pero yo me he dado el video! -¡¡Pero no me he hecho la cabeza!",
@@ -1355,6 +2062,18 @@
    "vi": "Chị ơi, em có thể nhìn thấy cái gì đó trong video và âm thanh của anh. - Chị ạ, em không thể nhìn thấy nó!",
    "zh-Hans": "看完我的子! 看完你的子,看完你的<unk>子,看完了你的子!",
    "zh-Hant": "看完我的子! 看完你的子,看完你的<unk>子,看完了你的子!"
+  },
+  "제가 좋아하는 유튜버들을 한 그림에 합쳐봤어여! 누가 보이나여?": {
+   "en": "I’ve seen a favorite YouTube picture, who’s it?",
+   "es": "¿Quieres ver a los que me gustan las fotos de YouTube?",
+   "id": "Saya suka dengan gambar-gambar di Youtube, siapa yang melihatnya?",
+   "ja": "好きなユーチューブの写真を集めてみました!誰が見てるの?",
+   "pt-BR": "Eu tenho uma foto do meu YouTube favorito, quem vê?",
+   "ru": "Я увидел в одной из моих любимых картин, а кто?",
+   "th": "ดูภาพของ YouTube ที่ฉันชื่นชอบ! ใครเห็น?",
+   "vi": "Mình đã xem video này trong một số hình ảnh yêu thích của mình, ai là ai?",
+   "zh-Hans": "我喜欢的YouTube图片,你看谁?",
+   "zh-Hant": "我喜歡的YouTube圖片,你看誰?"
   },
   "주문하신 44교시 생존수업 보건쌤 그림 나왔어여! 체육쌤은 서비스예요 ❤️": {
    "en": "The 44-year-old has been given a rescue.",
@@ -1368,17 +2087,305 @@
    "zh-Hans": "第44课 生存生存! 体育服务! ❤️",
    "zh-Hant": "第44課 生存生存! 體育服務! ❤️"
   },
-  "쪽팔려게임! | Naver Webtoon": {
-   "en": "The Naver Webtoon.",
-   "es": "Juego de Naver Webtoon",
-   "id": "Bermain dengan Naver Webtoon",
-   "ja": "ハンカチゲーム! ♰ Naver Webtoon",
-   "pt-BR": "Jogo de fãs! < Naver Webtoon",
-   "ru": "Игры Naver Webtoon",
-   "th": "เกมที่ซื่อสัตย์! <unk> Naver Webtoon",
-   "vi": "Tải về Naver Webtoon",
-   "zh-Hans": "网球游戏!  Naver Webtoon",
-   "zh-Hant": "網球遊戲!  Naver Webtoon"
+  "주문하신 보건쌤 나왔습니다!! 아! 체육쌤은 서비스!!❤️❤️": {
+   "en": "You have the service! ❤️❤️❤️",
+   "es": "¡¡¡¡¡ ¡¡¡ ¡ ¡¡¡! ¡¡¡¿¡¡¡!¡¡¡¿¿¡¡ ¡!¡¡ ¡¿¡¡!",
+   "id": "Anda sudah siap untuk melakukannya! ❤️❤️❤️",
+   "ja": "こんにちは! スポーツの仕方! こんのちは!",
+   "pt-BR": "O que você faz é fazer! ❤️❤️❤️",
+   "ru": "Пожалуйста, обратитесь к нам! - Пожалуйст, обратите внимание на ваш сайт!",
+   "th": "คุณจะได้รับคําสั่ง! ใช่! กีฬาบริการ!❤️❤️",
+   "vi": "Chị ơi, chị ơi, em có thể làm gì! ❤️❤️❤️",
+   "zh-Hans": "是的,你是我的! 是的! 是! 是啊! 是, 是啊!! 是啊, 是!",
+   "zh-Hant": "是的,你是我的! 是的! 是! 是啊! 是, 是啊!! 是啊, 是!"
+  },
+  "집사TV 뮤지컬 ‘천사와 악마’ 강추해여!! 이거 만드느라 손이 아팠어여 😢 음원은 유해나님이에요.": {
+   "en": "Home TV musical ‘Angels and Devils’ – Hurt the hand to make this, the sound is harmful God.",
+   "es": "¡Muchos ángeles y dioses! - ¡Mucho ángeles! - ¡¡Mucho a los ángeles!, ¡Muchas ángeles, ¡Muchan a los ándeles! -¡Muchan!",
+   "id": "Home TV Musikal ‘Malaikat dan Iblis’ Tembak! ini membuat tangan sakit, suara adalah jahat Allah.",
+   "ja": "ホーム テレビ ミュージカル「天使と悪魔」を押しつけて!これを作る手が痛い! 音は悪神です。",
+   "pt-BR": "O anjo e o demônio! - O anjo, o diabo! - O diabo! – O diabo.",
+   "ru": "Музыкальный фильм «Ангелы и дьяволы» – это больно!",
+   "th": "หน้าแรกTV เพลง “ศัตรูและศัตรมา” ระยํา! ใส่มือที่จะทําให้มันเจ็บปวด <unk> เสียงคือฮาห์พระเจ้า",
+   "vi": "Lời bài hát: The Angel And The Devil! - Lời Chúa Cứu Thế",
+   "zh-Hans": "家主电视音乐剧《天使与魔鬼》吹动!这手作作的痛苦啊!音源是恶神。",
+   "zh-Hant": "家主電視音樂劇《天使與魔鬼》吹動!這手作作的痛苦啊!音源是惡神。"
+  },
+  "집사TV 뮤지컬 강추!! 이거 하느라 손이 아픕니다😢": {
+   "en": "The music is painful to do this.",
+   "es": "¡Música de la canción! - ¡Tienes dolor en la mano!",
+   "id": "Home » Musik » Keguguran di Tangan Ini!",
+   "ja": "ホーム テレビ ミュージカル! 手が痛い!",
+   "pt-BR": "O músico de TV faz isso!",
+   "ru": "Музыкальный телеканал: это больно!",
+   "th": "หน้าแรก ช่องทีวีดนตรี! มันเป็นมือเจ็บปวด",
+   "vi": "Nhạc chuông ạ! ạ ạ ơi! ạ, tay em đau lắm!",
+   "zh-Hans": "主持人 音乐家!这手做得很痛!",
+   "zh-Hant": "主持人 音樂家!這手做得很痛!"
+  },
+  "짧은 영상이에여!": {
+   "en": "The short video!",
+   "es": "¡Un breve vídeo!",
+   "id": "Video yang singkat!",
+   "ja": "短い動画!",
+   "pt-BR": "Um vídeo curto!",
+   "ru": "Краткое видео!",
+   "th": "วิดีโอสั้น ๆ",
+   "vi": "Một video ngắn!",
+   "zh-Hans": "简短的视频!",
+   "zh-Hant": "簡短的視頻!"
+  },
+  "쪽팔려게임!": {
+   "en": "The game!",
+   "es": "Juego de despedida!",
+   "id": "Bermain dengan penipuan!",
+   "ja": "売春ゲーム!",
+   "pt-BR": "Jogo de fadas!",
+   "ru": "Игровой разрыв!",
+   "th": "การเล่นเกม",
+   "vi": "Trò chơi đùa!",
+   "zh-Hans": "打破游戏!",
+   "zh-Hant": "打破遊戲!"
+  },
+  "찌추님 레빗홀 카드!": {
+   "en": "The Levi’s Card!",
+   "es": "¡Carta de Rebecca!",
+   "id": "Kabarnya, Kartu Rabat Rabat!",
+   "ja": "レビットホールカード!",
+   "pt-BR": "Carteira de Leibniz!",
+   "ru": "Карта Ливерпуля!",
+   "th": "บัตรเล็บทฮอล์!",
+   "vi": "Thưa Thầy, thưa Thầy ơi, thưa thầy, thầy ơi!",
+   "zh-Hans": "李克强,李克强卡!",
+   "zh-Hant": "李克強,李克強卡!"
+  },
+  "찌추님 좋아하는 분들, 제가 그린 페콜도 보고 가세여! 찌추님이랑 페콜했어여! 어떤 장면이 제일 맘에 드나여?": {
+   "en": "I like the green peck, I like the peck, and I like the Peck, I love the peck.",
+   "es": "¿Qué es lo que más me gusta? ¿qué es lo que me gusta? - ¿qué es el que más me gustan? - ¿Qué es el que me gustan más? - ¿Quien es el que te gustan?",
+   "id": "Wahai orang-orang yang suka, lihatlah, aku juga suka, aku suka, aku juga menyukai, aku suka!",
+   "ja": "グリーン・ペコルも見て行け! グリーンのペコルとペコル! どのシーンが一番好きですか?",
+   "pt-BR": "Olá, eu gosto muito de você, eu gosto de você, você gosta muito de você!",
+   "ru": "А вот, как вы относитесь к «Зеленым» и «Зеленам»? - Я знаю, что вам больше всего нравится.",
+   "th": "ผู้ชายรักของชูชู, ฉันจะไปดูสีเขียวและชูชุ! ชูชุและชูเค! ชู่นี้เป็นสิ่งที่คุณชอบมากที่สุด?",
+   "vi": "- Thưa các bạn ơi, tôi cũng muốn xem các bạn ạ! - Thưa Thầy ơi, Thầy ạ! – Thầy ưa Thầy, Thầy thích Thầy ư? – Thầy thích thầy ư!",
+   "zh-Hans": "亲爱的朋友们,我和绿色佩科尔一起去看吧!你和皮科尔一起玩!你最喜欢哪个场景?",
+   "zh-Hant": "親愛的朋友們,我和綠色佩科爾一起去看吧!你和皮科爾一起玩!你最喜歡哪個場景?"
+  },
+  "찌추님과 페콜!(": {
+   "en": "Pick and Pick!",
+   "es": "¡Picola y Picola!",
+   "id": "Kucing dan Pecola!",
+   "ja": "ピッタリとピッタリー!!",
+   "pt-BR": "O Paco e o Paco!",
+   "ru": "И то и то, и то и то!",
+   "th": "แคสติ้งและแพคเกจ!",
+   "vi": "Cà phê và Pecola!",
+   "zh-Hans": "和!",
+   "zh-Hant": "和!"
+  },
+  "찌추님으로 만든 플레이리스트 1탄이에여! 다음엔 어떤 노래가 어울릴까여?": {
+   "en": "What song will you play next time?",
+   "es": "¿Cuáles son las canciones de la próxima canción? ¿cuáles son sus canciones?",
+   "id": "Langkah 1 – Lagu apa yang akan Anda nyanyikan selanjutnya?",
+   "ja": "ピンバック一覧!次回はどんな曲になるの?",
+   "pt-BR": "O que você vai fazer com a canção? 1o dia, qual é a sua música?",
+   "ru": "Название: Какая песня будет в следующем году?",
+   "th": "เล่นลูกบอล 1 ของคุณ! ถัดไปคุณจะเล่นเพลงใด?",
+   "vi": "Lời bài hát: What Songs You're Getting Next?",
+   "zh-Hans": "第1集 歌手:下次你会唱什么歌?",
+   "zh-Hant": "第1集 歌手:下次你會唱什麼歌?"
+  },
+  "찌추님으로 플레이리스트(1)": {
+   "en": "Playing for the player (1)",
+   "es": "Juego de Juego de juegos ( 1 )",
+   "id": "Bermain dengan Pemain (1)",
+   "ja": "チャンピオン・プレイリスト(1)",
+   "pt-BR": "Jogo do Senhor (1)",
+   "ru": "Игроки с геймплеями (1)",
+   "th": "เล่นเกมของคุณ (1)",
+   "vi": "Trò chơi trực tuyến 1 ( 1 )",
+   "zh-Hans": "饰演 饰演 1 饰演",
+   "zh-Hant": "飾演 飾演 1 飾演"
+  },
+  "채색에 속지 마세여! 색부터 보게 되는지 한번 봐봐여 ㅎㅎ": {
+   "en": "Look at the colour, see if you can see it.",
+   "es": "¡Mira el color! verás el color!",
+   "id": "Lihatlah apa yang kamu lihat! lihatlah apa yang Anda lihat.",
+   "ja": "色を振り返る!色を見る!色を振るう!",
+   "pt-BR": "Olhe para a cor!Você pode ver a cor!",
+   "ru": "Посмотрите, как выглядит цвет! - Посмотрите на цвет.",
+   "th": "ระยํา! ดูว่าคุณจะเห็นสี",
+   "vi": "Nhìn lại màu sắc của bạn, hãy nhìn xem màu sắc của chúng ta có được không.",
+   "zh-Hans": "看不见!看不见,看不见的颜色。",
+   "zh-Hant": "看不見!看不見,看不見的顏色。"
+  },
+  "채색에속지말자!": {
+   "en": "Don’t be colored!",
+   "es": "¡No se acerque a la color!",
+   "id": "Jangan sampai bercahaya!",
+   "ja": "染めないで!",
+   "pt-BR": "Não fique colorido!",
+   "ru": "Не спешите на цветение!",
+   "th": "ไม่ให้สี",
+   "vi": "Đừng vội vã!",
+   "zh-Hans": "不要加油!",
+   "zh-Hant": "不要加油!"
+  },
+  "처음에 날개 없는 건 눈 감아주세요ㅠㅠ 루아님 아이디어로 바움쿠헨 앤드롤을 만들어봤어여!": {
+   "en": "You don’t have any wings at the beginning, I’ve made the idea of Buumkuchen Andrew!",
+   "es": "¡No te olvides de la idea de que no hay alas! – ¡Pero lo he hecho con la idea de Baumkuchen Androll!",
+   "id": "Awalnya tidak ada sayap, tapi saya menutup mata dengan gagasan Luya, saya membuat Baumkuchen Androl!",
+   "ja": "最初は翼がなく、目を閉じる ルアのアイデアでバウムクーヘン・アンドロールを作った!",
+   "pt-BR": "A primeira vez que você não tem asas, feche os olhos com a idéia de Luia, você criou um Buumkuchen Androl!",
+   "ru": "Вначале не было крыльев, закройте глаза, и я подумала, что это была идея Баумукхуэна Андрола!",
+   "th": "ในตอนแรกไม่มี翅膀ปิดดวงตา ลูอี้คิดว่าฉันได้สร้างแอนโดรลิค!",
+   "vi": "Lúc đầu không có cánh, hãy nhắm mắt lại với ý tưởng của Luia, tôi đã tạo ra một ý tưởng của Baumkuchen Androl!",
+   "zh-Hans": "第一天没有翅膀,闭上眼睛,路亚的想法,我创造了布鲁姆库恩安德鲁!",
+   "zh-Hant": "第一天沒有翅膀,閉上眼睛,路亞的想法,我創造了布魯姆庫恩安德魯!"
+  },
+  "처음에 날개없는거 눈 감아주세요ㅠㅠ(아이디어: 루아님)": {
+   "en": "You should close your eyes without the wings at first.",
+   "es": "En primer lugar, no hay alas.",
+   "id": "Pada awalnya tidak ada sayap.",
+   "ja": "最初は翼がないことを目で閉じる(アイデア)",
+   "pt-BR": "Em primeiro lugar, você não tem asas.",
+   "ru": "Вначале у него не было крыльев.",
+   "th": "ปิดตาที่ไม่มี翅膀ในตอนแรก",
+   "vi": "Lúc đầu không có cánh mắt.",
+   "zh-Hans": "首先,不要闭上眼睛,没有翅膀。",
+   "zh-Hant": "首先,不要閉上眼睛,沒有翅膀。"
+  },
+  "첫 영상 리메이크!": {
+   "en": "The first video remake!",
+   "es": "¡El primer video de Remake!",
+   "id": "Video pertama dari Remote!",
+   "ja": "最初のビデオリメイク!",
+   "pt-BR": "Primeiro vídeo de Remake!",
+   "ru": "Первый видеоролик с ремиксом!",
+   "th": "วิดีโอแรก Remake!",
+   "vi": "Video đầu tiên của Remake!",
+   "zh-Hans": "第一张视频里米克!",
+   "zh-Hant": "第一張視頻裏米克!"
+  },
+  "첫 영상을 다시 만들어봤어여! 예전 버전이랑 비교하면 어디가 제일 달라 보이나여? 👀": {
+   "en": "What’s the best compared to the previous version?",
+   "es": "¿Cuál es la mejor versión de la versión anterior? ¿cuál es la más diferente?",
+   "id": "Apa yang lebih baik jika dibandingkan dengan versi sebelumnya?",
+   "ja": "最初のビデオを再生しました! 以前のバージョンと比較すると、どこが一番違うの? ↓",
+   "pt-BR": "O que é melhor comparado com a versão anterior?",
+   "ru": "Как выглядит первая версия, по сравнению с предыдущей?",
+   "th": "วีดีโอครั้งแรกที่สร้างขึ้นอีกครั้ง! เมื่อเทียบกับรุ่นก่อนหน้านี้ที่ดูเหมือนแตกต่างกันมากที่สุดคืออะไร?",
+   "vi": "Bạn có thể xem lại video đầu tiên của mình không?Như thế nào khác so với phiên bản cũ?",
+   "zh-Hans": "上一篇:与旧版本相比,你看起来有什么不一样?",
+   "zh-Hant": "上一篇:與舊版本相比,你看起來有什麼不一樣?"
+  },
+  "첫 영상이에여! 도로시 팬영상으로 ‘어느 쪽으로 할 거야?’를 만들어봤어요.": {
+   "en": "In the first video, I’ve made a Dorochi fan video, “Where’s you going to go?”",
+   "es": "En el primer vídeo de Dorothy, he creado un video de fans: “¿En qué lado vas a ir?”",
+   "id": "“Pertama, saya sudah menonton film ‘Doroshi Fan’ di mana saya akan pergi?",
+   "ja": "ドロシー・ファンビデオで「どこに向かうの?」を作りました。",
+   "pt-BR": "O primeiro vídeo de Dorothy foi “Em que direção você vai?”",
+   "ru": "Впервые я увидел видео «Доросси», в котором я собираюсь идти.",
+   "th": "วิดีโอแรกของ Dorothy Fan วิดีโอ “คุณจะไปทางใด?”",
+   "vi": "Lần đầu tiên, tôi đã xem video của Dorothy Fan: “Tôi sẽ đi theo hướng nào?”",
+   "zh-Hans": "第一张视频!我用多洛西的粉丝视频创作了“你要去哪个方向?”",
+   "zh-Hant": "第一張視頻!我用多洛西的粉絲視頻創作了“你要去哪個方向?”"
+  },
+  "첫영상입니다!": {
+   "en": "The first video!",
+   "es": "¡El primer video!",
+   "id": "Video yang pertama!",
+   "ja": "最初のビデオ!",
+   "pt-BR": "O primeiro vídeo!",
+   "ru": "Это первый видео!",
+   "th": "วิดีโอแรก",
+   "vi": "Video đầu tiên!",
+   "zh-Hans": "第一张视频!",
+   "zh-Hant": "第一張視頻!"
+  },
+  "첫인상때 제일 안좋았던 멤버는?": {
+   "en": "The worst person at first impression?",
+   "es": "¿Quién es el mejor de la primera impresión?",
+   "id": "Siapakah yang paling buruk pada kesan pertama?",
+   "ja": "最初の印象で最悪のメンバーは?",
+   "pt-BR": "Qual foi a melhor pessoa na primeira impressão?",
+   "ru": "Кто был самым плохим участником в первом впечатлении?",
+   "th": "คนที่ไม่ดีที่สุดในการประทับใจครั้งแรก?",
+   "vi": "Ai là người xấu nhất trong ấn tượng đầu tiên?",
+   "zh-Hans": "第一印象最糟糕的成员?",
+   "zh-Hant": "第一印象最糟糕的成員?"
+  },
+  "체시님 4화 팬영상 만들었어여! 「노려라 백점만점을」 좋아하는 분들, 제가 그린 팀나빠 팬영상도 같이 봐요.": {
+   "en": "I have made the 4th episode fan video! “Show the 100 points” people who love, I have seen the Green Team fan video as well.",
+   "es": "Quienes quieren ver el video de los fans de Cheshire! - ¡A los que les gusta el video de la banda de los fans! - ¡Muchos amigos!",
+   "id": "“Saya suka, saya suka, saya juga suka, saya menyukai, saya suka dan saya suka.",
+   "ja": "チェシー4エピソードファンビデオを作りました! 「演奏して百点のみ点」が好きな人たち、私がグリーンしたチームやファンビデオンも一緒に見てます。",
+   "pt-BR": "A gente que gosta de um filme de 4 episódios de Cheshire, você também gosta de um vídeo de 4 episôdios de Chashire, você gosta de um videoclipe de Cheshires, você gosta do filme de Cheships, você gosta da música.",
+   "ru": "Я хочу видеть, что я люблю, и я люблю, что я любил, и я любил.",
+   "th": "Cheshire 4 episode fan video! “เล่นเหรียญเดียว” ผู้ที่รัก, ฉันจะเห็นทีมงานและแฟนวิดีโอด้วยกัน",
+   "vi": "Chào các bạn, bạn có thể tham khảo thêm bài viết này nhé! 4 người yêu thích bài viết này, bạn cũng có thể xem bài viết này.",
+   "zh-Hans": "查西的第4集粉丝视频! 喜欢“玩吧百点点点”的人们,我和绿色的粉丝视频也一起看。",
+   "zh-Hant": "查西的第4集粉絲視頻! 喜歡“玩吧百點點點”的人們,我和綠色的粉絲視頻也一起看。"
+  },
+  "체시님 4화 팬영상!": {
+   "en": "The Fourth Chess Movie!",
+   "es": "¡Fantasia de la 4a División!",
+   "id": "Teka-teki dari 4 episode!",
+   "ja": "チェシー4番ファンビデオ",
+   "pt-BR": "O 4o filme de Chase!",
+   "ru": "Четвертый фильм Чехии!",
+   "th": "ชีซี 4 ภาพยนตร์!",
+   "vi": "Chào Chào 4 Phim Phim!",
+   "zh-Hans": "查西四集 粉丝视频!",
+   "zh-Hant": "查西四集 粉絲視頻!"
+  },
+  "체시님 야마다 퍼펙트 팬영상! 힘들었따.. (참고: 고앵2)": {
+   "en": "Cheshire Yamada Perfect Fan Video! it was hard.",
+   "es": "¡Maldita! es una película muy divertida!",
+   "id": "Teka-teki yang sangat bagus!Selengkapnya →",
+   "ja": "チェシー・ヤマダ 完璧なファンビデオ! 難しかった!",
+   "pt-BR": "Acho que é um bom filme! - Acontece muito!",
+   "ru": "«Часи Ямада» — это простой фильм!",
+   "th": "เซ็กซี่ Yamada วีดีโอที่สมบูรณ์แบบ! ยากมาก! (สังเกต: โกง2)",
+   "vi": "Chị Yama là một fan video hoàn hảo! rất khó!",
+   "zh-Hans": "查西·雅马达 完美粉丝视频! 难了! 注意: 戈安2",
+   "zh-Hant": "查西·雅馬達 完美粉絲視頻! 難了! 注意: 戈安2"
+  },
+  "체시님 팬영상입니다! 시청해 주셔서 감사합니다 ❤️ 🎵 음원/출처: 체시 님 (": {
+   "en": "Thank you for watching the video! ❤️ <unk> Sound/Source: Cheshire (",
+   "es": "¡Gracias por ver! ❤️ <unk> Fuente: Cheshire (",
+   "id": "Terima kasih untuk menonton video ini! ❤️ <unk> Sumber: Cheshire (",
+   "ja": "チャシー・ファンビデオ! 見てくれてありがとう ❤️ 音源:チャシー(",
+   "pt-BR": "Obrigado por assistir! ❤️ <unk> Fonte/Fonte: Cheshi (",
+   "ru": "Поздравляю Вас за то, что Вы посмотрели видео! ❤️ <unk> Звук / Источник: Чехи (",
+   "th": "ชีซีเป็นแฟนวีดีโอ! ขอบคุณสําหรับดู ❤️ <unk> 音源: ชีซี (",
+   "vi": "Cảm ơn bạn đã xem video này nhé! ❤️❤️❤️ ❤️ ❤️",
+   "zh-Hans": "谢谢你看! 谢谢! 谢你看, 谢谢, 谢你, 谢天谢地! 谢天天谢地, 谢地!",
+   "zh-Hant": "謝謝你看! 謝謝! 謝你看, 謝謝, 謝你, 謝天謝地! 謝天天謝地, 謝地!"
+  },
+  "체시님)": {
+   "en": "The Chess",
+   "es": "El chico)",
+   "id": "dan Chase",
+   "ja": "チェス)",
+   "pt-BR": "O Chase",
+   "ru": "Чехии )",
+   "th": "ชา",
+   "vi": "Chai)",
+   "zh-Hans": "切西)",
+   "zh-Hant": "切西)"
+  },
+  "체육이의 머리 다듬기^^": {
+   "en": "Athlete’s head.",
+   "es": "El cabello de los deportistas.",
+   "id": "Menggosok rambut olahraga",
+   "ja": "スポーツの頭を振り回す。",
+   "pt-BR": "A cabeça do esporte.",
+   "ru": "Закручивают спортивные волосы.",
+   "th": "หัวของนักกีฬา",
+   "vi": "Trọng tài của thể thao",
+   "zh-Hans": "体育运动的头发",
+   "zh-Hant": "體育運動的頭髮"
   },
   "초록 머리카락의 비밀": {
    "en": "The Secret of Green Hair",
@@ -1403,6 +2410,90 @@
    "vi": "Slime tóc xanh",
    "zh-Hans": "变成绿色头发的滑雪",
    "zh-Hant": "變成綠色頭髮的滑雪"
+  },
+  "최애 유튜버들 한 그림에 합치기! 누가 보이나여?": {
+   "en": "The most popular video on YouTube!Who is it?",
+   "es": "¡Mejores fotos de YouTube! ¿quién lo ve?",
+   "id": "Tonton video di YouTube, siapa yang bisa melihatnya?",
+   "ja": "ユーチューブの写真を1枚集め!誰が見えるの?",
+   "pt-BR": "O que você pode ver no YouTube? - O que você vê?",
+   "ru": "Лучшие видеоролики на YouTube: кто их видит?",
+   "th": "รวมภาพของ YouTube ที่ดีที่สุด! ใครจะเห็น?",
+   "vi": "Xem thêm: Những bức ảnh đẹp nhất trên Youtube, ai xem?",
+   "zh-Hans": "上一篇:YouTube最受欢迎的图片!谁看?",
+   "zh-Hant": "上一篇:YouTube最受歡迎的圖片!誰看?"
+  },
+  "치이카와 세이렌그려봄!": {
+   "en": "Chika and Siren!",
+   "es": "¡Chiya y Sereno!",
+   "id": "Cia dan Serenia!",
+   "ja": "シェイカとセイレン!",
+   "pt-BR": "O Zidane e a Sérvia!",
+   "ru": "Чика и Серена!",
+   "th": "จิคาและเซินเทอร์เน็ต!",
+   "vi": "Chika và Siren!",
+   "zh-Hans": "西雅图和西雅图!",
+   "zh-Hant": "西雅圖和西雅圖!"
+  },
+  "치이카와 세이렌을 그려봤어여! ‘수녀님께 참회를’이랑 같이 봐주세여.": {
+   "en": "Take a look at Chika and Siren! “Take a look at the Virgin.”",
+   "es": "¡Vamos a ver a Chika y a Sereno! ¡Vamos con la Virgen!",
+   "id": "“Kau melihat Zika dan Seren, lihatlah dengan ‘Pergilah ke Madonna’.”",
+   "ja": "チイカとセレンを描いた!『おばあちゃんに会う』と一緒に見てください。",
+   "pt-BR": "Olhe para a Virgem e para a Virgínia! – Olhe para o Senhor!",
+   "ru": "«Сейрен и Чайка» и «Сейрена» — «Посмотрите с Богородицей».",
+   "th": "จิ๋มและเซอเรน! ดูให้เห็นกับเจ้าสาว",
+   "vi": "Chúy và Siren, hãy cùng xem “Nhà Nữ” với cô ấy.",
+   "zh-Hans": "奇卡和塞伦画了!请与“修女见面”一起看。",
+   "zh-Hant": "奇卡和塞倫畫了!請與“修女見面”一起看。"
+  },
+  "친구가 되고 싶었을 뿐인데!(3)": {
+   "en": "I just wanted to be a friend!",
+   "es": "Quiero ser amigo! 3",
+   "id": "Aku hanya ingin menjadi teman! <3",
+   "ja": "友達になりたかっただけです!(3)",
+   "pt-BR": "Eu só queria ser um amigo!",
+   "ru": "Я просто хотел быть другом!",
+   "th": "ฉันต้องการที่จะเป็นเพื่อน! 3",
+   "vi": "Tôi chỉ muốn trở thành một người bạn! <3",
+   "zh-Hans": "我只是想成为一个朋友!(3)",
+   "zh-Hant": "我只是想成爲一個朋友!(3)"
+  },
+  "친구가 되고싶었을뿐인데!": {
+   "en": "I just wanted to be a friend!",
+   "es": "Sólo quería ser amigo!",
+   "id": "Aku hanya ingin menjadi teman!",
+   "ja": "友達になりたかっただけ!",
+   "pt-BR": "Eu só queria ser amigo!",
+   "ru": "Я просто хотел быть другом!",
+   "th": "ฉันต้องการที่จะเป็นเพื่อน",
+   "vi": "Tôi chỉ muốn trở thành bạn!",
+   "zh-Hans": "我只是想成为朋友!",
+   "zh-Hant": "我只是想成爲朋友!"
+  },
+  "친구가 되고싶었을뿐인데!(1)": {
+   "en": "I just wanted to be a friend!",
+   "es": "¡Quiero ser amigo! 1",
+   "id": "Saya ingin menjadi teman! 1",
+   "ja": "友達になりたい!(1)",
+   "pt-BR": "Eu só queria ser um amigo!",
+   "ru": "Я хочу быть другом! 1",
+   "th": "ฉันต้องการที่จะเป็นเพื่อน! (1)",
+   "vi": "Tôi chỉ muốn trở thành một người bạn! (1)",
+   "zh-Hans": "我只是想成为一个朋友!(一)",
+   "zh-Hant": "我只是想成爲一個朋友!(一)"
+  },
+  "친구가 되고싶었을뿐인데!(2)": {
+   "en": "I just wanted to be a friend!",
+   "es": "Quiero ser amigo! 2",
+   "id": "Aku hanya ingin menjadi teman! ( 2 )",
+   "ja": "友達になりたかった!(2)",
+   "pt-BR": "Eu só queria ser um amigo!",
+   "ru": "Я хочу быть другом! 2",
+   "th": "ฉันต้องการที่จะเป็นเพื่อน! (2)",
+   "vi": "Tôi chỉ muốn trở thành một người bạn! (2)",
+   "zh-Hans": "我只是想成为一个朋友!(二)",
+   "zh-Hant": "我只是想成爲一個朋友!(二)"
   },
   "컬러 슬라임": {
    "en": "Colour Slide",
@@ -1439,6 +2530,30 @@
    "vi": "Màu sắc Slame thay đổi màu sắc và chất liệu theo tâm trí của Giu-đa, có thể trở thành tóc xanh, có thể biến thành vỏ và chân, đám mây và mảnh vỡ.",
    "zh-Hans": "颜色滑板因犹大心灵而变色、纺织、变成绿色头发、变成盾牌、脚、云彩和<unk>。",
    "zh-Hant": "顏色滑板因猶大心靈而變色、紡織、變成綠色頭髮、變成盾牌、腳、雲彩和<unk>。"
+  },
+  "코루를 핸드폰에 가뒀다! (마겜이 넘 반응 좋아서..)": {
+   "en": "I put it on my phone! (more...)",
+   "es": "¡Tienes la coru en tu teléfono!",
+   "id": "Aku meletakkan dia di ponselku! (saya suka melakukannya)",
+   "ja": "携帯電話にコロを置いた!!",
+   "pt-BR": "Acho que eu tenho o Coru no celular!",
+   "ru": "Я заставил его на телефон! — подумала она.",
+   "th": "รูตารีในโทรศัพท์ของคุณ!",
+   "vi": "Cậu ta đã đặt chiếc điện thoại của mình vào đây! (câu hỏi)",
+   "zh-Hans": "把卡尔放在手机上!",
+   "zh-Hant": "把卡爾放在手機上!"
+  },
+  "쿠키런 킹덤 퓨바랑 쉐밀이 체스를 두면? 다메다메랑 같이 봐주세여!": {
+   "en": "How do you get to play Chess and Shamley? - How do you play Chess?",
+   "es": "¿Quieres que los chicos y chicas se ajusten a los chicos? – ¡Mira a los chicas y chicas!",
+   "id": "Jika Anda ingin bermain catur dengan Kings of Foucault dan Shemily, lihatlah dengan Dammedamer!",
+   "ja": "クッキーラン・キングダム・フーバとシェミルがチェスを残すなら? ダメダマーと一緒に見てください!",
+   "pt-BR": "Se você quer jogar xadrez com Kings and Shamley? – Como você pode fazer xadrez com Dammedamer?",
+   "ru": "Кукиран Кингдам Фубара и Шэмиль играют в шахматы? - Посмотрите вместе с Дамедамером!",
+   "th": "คุกกี้ Kingdom Fuvara และ Shemily จะเล่นช็อคช็อคหรือไม่? ดูเดมเมอร์ด้วยกัน",
+   "vi": "Chơi trò chơi Cocktail Kingdom Fuvara và Shemily? hãy cùng xem với Dammedamer!",
+   "zh-Hans": "库基伦王子富瓦和谢米利打棋吗? 与达米达梅兰一起看吧!",
+   "zh-Hant": "庫基倫王子富瓦和謝米利打棋嗎? 與達米達梅蘭一起看吧!"
   },
   "토끼 후드": {
    "en": "The Rabbit Hood",
@@ -1500,6 +2615,162 @@
    "zh-Hans": "与托尼一起走向马兰世界的犹达在坚固中会见莫诺,莫诺会消除悲伤和快乐,但犹达会保持心灵的颜色。",
    "zh-Hant": "與託尼一起走向馬蘭世界的猶達在堅固中會見莫諾,莫諾會消除悲傷和快樂,但猶達會保持心靈的顏色。"
   },
+  "트릭 오어 트릿!": {
+   "en": "Tracks to Tracks!",
+   "es": "¡Tric y Tree!",
+   "id": "Teka-teki yang datang ke Tree!",
+   "ja": "トリック・トリック!",
+   "pt-BR": "Trick e trick!",
+   "ru": "Трик и трейт!",
+   "th": "ทริกไป ทริก!",
+   "vi": "Trick đến trick!",
+   "zh-Hans": "特里克·特里克!",
+   "zh-Hant": "特里克·特里克!"
+  },
+  "팀나빠 종합병원, 이번엔 제 그림으로 만나 봐여! 멜로우TV 나빠 종합병원 팬영상이에여!": {
+   "en": "The team, this time, see me with my picture!MeloutTV Bad, the whole hospital fan video!",
+   "es": "¡Ven a ver a mi hermano, esta vez en la película de la película de Melodio!",
+   "id": "Baca juga: Bapak, kali ini, lihatlah gambar saya!MelowTV Bad, Bapak, Bapak dan Bapak!",
+   "ja": "こんにちは!今度はメルマガの写真を観て!メルママガの映画を観て!!",
+   "pt-BR": "Olá, por exemplo, a minha foto! - O vídeo da TV da Melbourne!",
+   "ru": "Посмотрите на этот раз, на мой взгляд, на мою картину! - Скриншоты из мелодии.",
+   "th": "สวัสดี! ดูภาพถ่ายของฉันในวันนี้! วิดีโอการดูภาพถ่ายของมลูทีวีที่ยอดเยี่ยม!",
+   "vi": "Chị ơi, lần này em sẽ gặp chị, xem phim của chị, xem ảnh của chị, nghe phim của chị!",
+   "zh-Hans": "大家好! 看完这张照片! 看完了这张照片, 看完了 看完了! 看到了! 看过! 看过! 看了! 看不到! 看不见! 看得不见!",
+   "zh-Hant": "大家好! 看完這張照片! 看完了這張照片, 看完了 看完了! 看到了! 看過! 看過! 看了! 看不到! 看不見! 看得不見!"
+  },
+  "팬아트 대회에 참가했어여! 제가 그린 그림 어때여?": {
+   "en": "What about the painting? - What about the green painting?",
+   "es": "¿Qué es el concurso de la pintura? ¿qué es el concurso?",
+   "id": "Apa yang terjadi pada pertandingan ini? apa yang terjadi pada saya?",
+   "ja": "グリーンコンテストに参加しました! グリーンの絵はどうですか?",
+   "pt-BR": "O que é a pintura que eu desenho? - O que é o desenho que eu desenhei?",
+   "ru": "Как вы выглядели на карьере? - Я видел, как вы выглядели.",
+   "th": "คุณเข้าร่วมการแข่งขันปานตาต? ฉันวาดสีเขียวอย่างไร?",
+   "vi": "Đã tham gia vào các giải đấu này, tôi đã chụp hình như thế nào?",
+   "zh-Hans": "你参加了球场比赛吗?我画的画面怎么样?",
+   "zh-Hant": "你參加了球場比賽嗎?我畫的畫面怎麼樣?"
+  },
+  "팬앝대회 참가!": {
+   "en": "Participate in the fan competition!",
+   "es": "Participa en el torneo de fans!",
+   "id": "Berpartisipasi dalam Pertandingan Fan!",
+   "ja": "ファンコンテストに参加!",
+   "pt-BR": "Participe do torneio de fan!",
+   "ru": "Присоединяйтесь к фан-конкурсу!",
+   "th": "สนุกกับงานปานกลาง!",
+   "vi": "Tham gia các cuộc đua fan!",
+   "zh-Hans": "加入球迷比赛!",
+   "zh-Hant": "加入球迷比賽!"
+  },
+  "팬영상": {
+   "en": "Fan video",
+   "es": "FANVIDOS",
+   "id": "Fan video",
+   "ja": "ファン動画",
+   "pt-BR": "Fãs Vídeos",
+   "ru": "Фантография",
+   "th": "วีดีโอ",
+   "vi": "Fan video",
+   "zh-Hans": "粉丝视频",
+   "zh-Hant": "粉絲視頻"
+  },
+  "페콜!": {
+   "en": "and Pecola!",
+   "es": "¡PECOL !",
+   "id": "Pecah !",
+   "ja": "ペコル!",
+   "pt-BR": "O PECOL!",
+   "ru": "Пейколь →",
+   "th": "แพคเกจ",
+   "vi": "Pecola ơi!",
+   "zh-Hans": "佩科尔!",
+   "zh-Hant": "佩科爾!"
+  },
+  "퓨바와쉐밀이 체스!": {
+   "en": "Foucault and Chess!",
+   "es": "¡Fuwa Shemili es el ajedrez!",
+   "id": "PUBAH dan SHEMIL adalah catur!",
+   "ja": "フーバワシェミル チェス!",
+   "pt-BR": "Foucault é xadrez!",
+   "ru": "Фубавашемиль в шахматном матче!",
+   "th": "ฟูบาและเซมิลช็อค!",
+   "vi": "Chơi cờ vua!",
+   "zh-Hans": "普瓦瓦谢米尔棋!",
+   "zh-Hant": "普瓦瓦謝米爾棋!"
+  },
+  "하츠네 미쿠로 플레이리스트 만들어봤어여! ‘어서 오지 마세요’랑 ‘미무카와 나이스 트라이’ 🩵": {
+   "en": "Hatsne Mikuoro Playlist! ‘Don’t Come Out’ and ‘Mimuka and Nash Tree’",
+   "es": "¡No te lo has hecho! - ¡No te has hecho! – ¡No te te has hecho!. - ¡No me has hecho! — ¡No te he hecho! - ¿No te has dado! - ¡no te has hecho?",
+   "id": "“Jangan datang ke sini” dan “Mimuka dan Nase Tree”",
+   "ja": "ハツネ・ミクロ・プレイリストを作った!『ここに来ない』と『ミムカとナイス・トライ』",
+   "pt-BR": "“Não venha, não venha”, “Mimuka e Nash Tree”",
+   "ru": "«Не приезжайте» и «Мимука и Нас-трей»",
+   "th": "Hatsune Mykuro Playlist ได้ทํา! 'อย่าไป' และ 'Mimuka และ Nase Tree'",
+   "vi": "“Đừng đến đây” và “Mimuka và Nash Tree”",
+   "zh-Hans": "哈茨内·米库罗的播放列表! 和“米穆卡和纳斯特里”",
+   "zh-Hant": "哈茨內·米庫羅的播放列表! 和“米穆卡和納斯特里”"
+  },
+  "할 거 다 했으니 이제 그림 그릴 시간이에여. 그림이나 그릴게여 ㅎㅎ": {
+   "en": "It’s time to paint, it’s time for you to paint.",
+   "es": "Ahora es el momento de hacer todo lo que hay que hacer, de dibujar y de dibujar.",
+   "id": "Sekarang sudah waktunya untuk melukis dan melukis.",
+   "ja": "すでに絵を描く時が来たので、絵や絵を描いてみよう。",
+   "pt-BR": "Agora é hora de desenhar, agora é hora de pintar, agora é tempo de pintar.",
+   "ru": "Теперь пора все делать, теперь пора нарисовать и рисовать.",
+   "th": "ฉันทําทุกอย่างตอนนี้เป็นเวลาที่จะวาดหรือวาด",
+   "vi": "Đã đến lúc tôi có thể vẽ và vẽ.",
+   "zh-Hans": "现在是时候画画了,我要画画了。",
+   "zh-Hant": "現在是時候畫畫了,我要畫畫了。"
+  },
+  "할거야?": {
+   "en": "Will you do?",
+   "es": "¿Y lo hará?",
+   "id": "akan buat?",
+   "ja": "やる?",
+   "pt-BR": "Vai fazer?",
+   "ru": "Будет ли?",
+   "th": "จะทําหรือไม่",
+   "vi": "sẽ làm sao?",
+   "zh-Hans": "要做吗?",
+   "zh-Hant": "要做嗎?"
+  },
+  "할로윈 쇼츠예여. 이 시간에도 보는 분 있나여? 🎃": {
+   "en": "Halloween Shots, do you see anyone at this time?",
+   "es": "¿Alguien lo ve en este momento?",
+   "id": "Halo Shots, ada yang melihatnya saat ini?",
+   "ja": "ハロウィン・ショッツ!この時点で誰か見てますか?",
+   "pt-BR": "Oliveira, você tem quem vê essa hora?",
+   "ru": "Г-н Хэллоуин Шоц. - Кто-то видит вас в это время?",
+   "th": "แฮลโลวีนช็อตซา - คุณเคยเห็นใครในเวลานี้?",
+   "vi": "Chào Halo, có ai nhìn thấy nó trong thời gian này không?",
+   "zh-Hans": "哈洛文·肖茨,你有谁在这个时候看?",
+   "zh-Hant": "哈洛文·肖茨,你有誰在這個時候看?"
+  },
+  "햄보카도님 팬아트 그렸어여!! 좋아하는 마음 듬뿍 담아봤어요 ❤️": {
+   "en": "I have a fancy! I have a favorite fancy!",
+   "es": "¡Hambocado! me gustó mucho!",
+   "id": "Kabarnya, saya suka bercinta!Selengkapnya →",
+   "ja": "ハンボカドの絵を描いた!お気に入りの心を引っ張った!",
+   "pt-BR": "Acho que você está gostando de um pedaço de pedaço! ❤️❤️",
+   "ru": "А вот, как вы думаете, я любил гамбургер! - Я очень люблю его.",
+   "th": "แฮมบโกดดดด! แฮมปโกดด! ใส่ใจกับความรัก ❤️",
+   "vi": "- Chị ơi, em yêu anh, em yêu em, em yêu chị, em yêu thích anh!",
+   "zh-Hans": "哈姆博卡多!我喜欢的画画!",
+   "zh-Hant": "哈姆博卡多!我喜歡的畫畫!"
+  },
+  "햄보카도님 팬아트입니다! 사랑합니다!": {
+   "en": "I love the hamburger!",
+   "es": "¡Hambocado es un fanático! ¡Me encanta!",
+   "id": "Saya adalah seorang fanat! saya sayang!",
+   "ja": "ハンボカドのファンアート!愛してる!",
+   "pt-BR": "O Padrão é um fã! amei!",
+   "ru": "Я люблю гамбокадо!",
+   "th": "แฮมบโก้เป็นแฟนตา! ฉันรัก!",
+   "vi": "Cậu là một fan hâm mộ!Tôi yêu anh!",
+   "zh-Hans": "汉博卡多!我爱你!",
+   "zh-Hant": "漢博卡多!我愛你!"
+  },
   "현실의 유다": {
    "en": "The Reality.",
    "es": "La realidad de Judá",
@@ -1512,41 +2783,472 @@
    "zh-Hans": "现实的犹大",
    "zh-Hant": "現實的猶大"
   },
-  "혜요 ❤️ 권루트": {
-   "en": "❤️",
-   "es": "¡¡¡¡¡ ¡¡¡ ¡ ¡¡¡! ¡¡¡ ¡¡¡  ¡¡¡",
+  "혜요❤️루트": {
+   "en": "I am ❤️Ruth",
+   "es": "¡¡¡¡¡ ¡¡¡ ¡ ¡¡¡ ¡¡¡",
    "id": "☆ ☆  ☆  ☆ ♪ ☆ ♡ ☆",
-   "ja": "こんにちは ❤️",
+   "ja": "こんにちは❤️ルート",
    "pt-BR": "☆ ☆",
-   "ru": "☆ ☆  ☆  ☆",
-   "th": "สวย ❤️ โซลูต",
-   "vi": "☆ ☆   ☆  ☆",
-   "zh-Hans": "<unk> <unk>  <unk>",
-   "zh-Hant": "<unk> <unk>  <unk>"
+   "ru": "☆ ☆",
+   "th": "โฮม ❤️ ลูต",
+   "vi": "☆ ☆",
+   "zh-Hans": "好 好 路特",
+   "zh-Hant": "好 好 路特"
   },
-  "홍챠’s confession!": {
-   "en": "The Confession of Hunt!",
-   "es": "¡La confesión de Hancock!",
-   "id": "Pengakuan dari Hindu!",
-   "ja": "ハンガリーの告白!",
-   "pt-BR": "A confissão de Hancock!",
-   "ru": "Исповедь Хонконг!",
-   "th": "โฮนไทส์’s confession!",
-   "vi": "Hương Hương Tuyên Tuyên!",
-   "zh-Hans": "江江的告白!",
-   "zh-Hant": "江江的告白!"
+  "혜요랑 권루트 조합이에여 ❤️ 둘이 같이 있는 모습 어때여?": {
+   "en": "How do you feel like the two are together?",
+   "es": "¿Qué es lo que está pasando entre los dos y los dos?",
+   "id": "Apa yang terjadi pada pasangan dan pasangan yang sama?",
+   "ja": "ハンサムとハンサミの両方ともどうなっているのか?",
+   "pt-BR": "Como é que o Senhor e o Senhor estão juntos?",
+   "ru": "Как вы относитесь к Джули и Джули, как вы относитеся к Джулии?",
+   "th": "สองคนและสามคนมีส่วนร่วมอย่างไร?",
+   "vi": "Cả hai cùng nhau, cùng nhau, hai cùng nhau thì sao?",
+   "zh-Hans": "胡安和苏鲁特,你们两人在一起怎么样?",
+   "zh-Hant": "胡安和蘇魯特,你們兩人在一起怎麼樣?"
   },
-  "🌸 @체시-chesi (Blood warning)": {
-   "en": "@chesi-chesi (blood warning)",
-   "es": "@Cheshi-chesi (Avertimiento de sangre)",
-   "id": "Peringatan Darah (Blood Warning)",
-   "ja": "チェシー・チェシー(Blood Warning)",
-   "pt-BR": "Chesi Chesi – Blood Warning (Alerta de Sangue)",
-   "ru": "Кровавое предупреждение (Blood Warning)",
-   "th": "↓ @เชชิเชี (การเตือนเลือด)",
-   "vi": "@Cheshi-chesi (Đánh báo máu)",
-   "zh-Hans": "切西·切西(Blood Warning)",
-   "zh-Hant": "切西·切西(Blood Warning)"
+  "홍챠 고백하는 날! 슈아랑 당찬도 같이 봐주세여. 꽥!": {
+   "en": "Go to the Day of the Sun! - I'm going to see you and you!",
+   "es": "¡Mira el día! ¡Mira la noche! ¡Mire el día!",
+   "id": "Hari ini adalah hari yang dijanjikan oleh Shiva dan Shiva.",
+   "ja": "ハンシャーの告白の日! シャーとパッチャーも一緒に見てください! !",
+   "pt-BR": "O dia de hoje é o dia de hoje! - O dia de dia é o dia do dia. - O dia do dia é o Dia do dia! - O Dia do dia é um dia.",
+   "ru": "Посмотрите, как это выглядит! — и посмотрите, и посмотрит, и поймите.",
+   "th": "วันฮันชะติน! ดูซ่าและซ่า!",
+   "vi": "Hôm nay là ngày lễ của Thượng Đế, hãy cùng Thượng Đỉnh và Thượng Đài cùng xem nhé!",
+   "zh-Hans": "!和一起看!!",
+   "zh-Hant": "!和一起看!!"
+  },
+  "홍챠고백!": {
+   "en": "The Hunt!",
+   "es": "¡Honor de la tierra!",
+   "id": "Tembak Tembak!",
+   "ja": "ホンチャーバック!",
+   "pt-BR": "O Caminho!",
+   "ru": "Гонконг в Гонкоге!",
+   "th": "แฮนไทน์",
+   "vi": "Hạ Hạ Hương!",
+   "zh-Hans": "!",
+   "zh-Hant": "!"
+  },
+  "히어로 동물즈는 핑크가 어울려여! 💗 핑크 조합 어때요?": {
+   "en": "The Hero Animals are Pink! ↓ What about the Pink Combination?",
+   "es": "¿Qué es el color rosa? ¿qué es el color rojo?",
+   "id": "Apa yang terjadi pada hewan yang berwarna merah jambu?",
+   "ja": "ヒーロー動物はピンクに合う! ↓ピンクの組み合わせは?",
+   "pt-BR": "O que é um animal de estimação? - O que é uma combinação de rosas?",
+   "ru": "Как выглядит розовый сочетание? - Розовые сочетания",
+   "th": "สัตว์ฮีโร่พอดีกับสีชมพู! <unk> สีชมพูผสมอย่างไร?",
+   "vi": "Động vật anh hùng là màu hồng phù hợp! <unk> Màu hồng kết hợp như thế nào?",
+   "zh-Hans": "英雄动物是粉红色的!这粉红色合并怎么样?",
+   "zh-Hant": "英雄動物是粉紅色的!這粉紅色合併怎麼樣?"
+  },
+  "🌸": {},
+  "🩸 표현 주의해주세여! 요즘 매일 영상을 못 올리는 이유는 채널 게시글에 써뒀어여.": {
+   "en": "This is the reason why I don’t upload videos every day because I’ve posted them on the channel.",
+   "es": "¡Por qué no puedes subir vídeos todos los días, por lo que escribo en el canal de Gashagle!",
+   "id": "Saya tidak bisa mengunggah video setiap hari karena saya menulisnya di channel gashigl.",
+   "ja": "今日、毎日動画をアップロードできない理由は、チャンネルゲイグルに投稿した理由です。",
+   "pt-BR": "Por que não consegui publicar vídeos todos os dias, escrevo no canal de gás.",
+   "ru": "Неужели не каждый день, потому что я не смотрю видео на канале.",
+   "th": "ปัญหาที่ฉันไม่สามารถอัพโหลดวิดีโอทุกวันเพราะฉันเขียนวิดีโอในช่องทาง",
+   "vi": "Đã bao giờ không thể đăng tải video mỗi ngày vì đã đăng tải trên kênh Gashagle.",
+   "zh-Hans": "这是因为我每天都不能上传视频,因为我把它写在广播频道上。",
+   "zh-Hant": "這是因爲我每天都不能上傳視頻,因爲我把它寫在廣播頻道上。"
+  },
+  "🩸 표현 주의해주세여! 이번 쇼츠는": {
+   "en": "This is the show! this show.",
+   "es": "¡¡¡¡¡ ¡¡¡ ¡ ¡¡ ¡¡ ¡ ¡ ¡¡¡! ¡¡¡¿¡¡¡¿¿¡¡ ¡¿¡¡¿ ¡¡¡ ¿¡¡¡!",
+   "id": "Tunggu saja!SelengkapnyaSelengkap",
+   "ja": "こんにちは!このショットは",
+   "pt-BR": "Acho que isso é bom! - Acho que esse show",
+   "ru": "Пожалуйста, обращайтесь к нам! - это шоу.",
+   "th": "คําอธิบายนี้! แสดงนี้",
+   "vi": "Cảm ơn các bạn nhé! - Thuyết minh này",
+   "zh-Hans": "此分类上一篇: 这个肖像",
+   "zh-Hant": "此分類上一篇: 這個肖像"
+  },
+  "🩸주의 (1일1영 못하는 이유는 게시글에)": {
+   "en": "1st day (for the reason I don't do it)",
+   "es": "1o Día de la Vida (por lo que no se puede hacer en Gijón)",
+   "id": "1 (satu) alasan yang tidak dapat dipisahkan dari",
+   "ja": "1日1日1日(ギャスゲルで行かない理由)",
+   "pt-BR": "1o dia (por que não se pode fazer)",
+   "ru": "1 день (по одной причине не выходит в геймплею)",
+   "th": "ปัญหาที่ 1 (ไม่สามารถใช้ได้ในวัน 1 ในเกจ)",
+   "vi": "1 ngày 1 lý do tại sao không thể làm được điều đó (được xem xét tại đây)",
+   "zh-Hans": "月(一日1日不出为吉格尔)",
+   "zh-Hant": "月(一日1日不出爲吉格爾)"
   }
+ },
+ "titles": {
+  "0Uz_iW8lfe4": [
+   "Born with two left hands! (Offbeat, with my own voice added)",
+   "난 똥손으로 태어나!!(박자안맞음주의)(+내목소리추가)#얼모#알고리즘떠라#추천추천추천추천추천추천추천추천추천추천"
+  ],
+  "1WZEsquCw0o": [
+   "My 유피아게임 video is here!",
+   "유피아게임 나왔습니다!!#유피아게임#마피아게임#유기사#구독과좋아요#관리자님이거추천어때요#디지털서커스"
+  ],
+  "1uBoRcRmYKc": [
+   "Next week is packed. I want to finish this and get back to drawing!",
+   "다음주 너무 스케줄이 빡빡해여. 이거 만들고 빨리 그려야지"
+  ],
+  "4_p8l_LtTzI": [
+   "Nappa General Hospital | Mellow TV Fan Video",
+   "나빠 종합병원(@멜로우TV )"
+  ],
+  "4lHAo10Q8nU": [
+   "Is anyone watching this late? Trick or treat! 🎃",
+   "이시간에 볼려나?암튼 토릭올 트릭!!!!#할로윈"
+  ],
+  "6SA8wxJC6jI": [
+   "Back with another @10Btenb edit",
+   "@10Btenb 님 한번더 우려먹기#10b#구독부탁합니다"
+  ],
+  "6t85TwXWy_c": [
+   "I think Luke’s part turned out well! | Mafia Game",
+   "루크부분잘나온듯?#마피아게임#유기사#세라#루크"
+  ],
+  "7wzyDz6VxcI": [
+   "Today I’m going to be a squished slime!",
+   "나는 오늘 찌그러진 슬라임이 될끄야!!!(음원:행복한피자빵)#알고리즘떠라#관리자님이거추천어때요#추천추천"
+  ],
+  "7zTcNAr37HY": [
+   "The full Guma video is on its way! 🌈",
+   "구마 풀버전올리고 있으니 많관부!🌈#구마#꿈의악마"
+  ],
+  "8Llh8w-r6ec": [
+   "My hand hurts after making this 😢 I loved the 집사TV musical!",
+   "집사TV 뮤지컬 강추!! 이거 하느라 손이 아픕니다😢 #료미 #천사와악마 (음원: 유해나)"
+  ],
+  "AMl8jiNmFmg": [
+   "Remaking my very first video! @DorothyGames",
+   "도로시 팬영상 | 유다TV 첫 영상 리메이크! @DorothyGames"
+  ],
+  "BabGuFQOfv0": [
+   "혜요 ❤️ 권루트",
+   "혜요❤️루트#혜요#권루트#리즘아도와줘"
+  ],
+  "BrI1uQWYkfg": [
+   "I just wanted to be friends! (3) | 44교시 생존수업",
+   "친구가 되고 싶었을 뿐인데!(3)#44교시생존수업"
+  ],
+  "BtxhlwwlxN8": [
+   "Giving 체육이 a haircut | 44교시 생존수업",
+   "체육이의 머리 다듬기^^#44교시생존수업"
+  ],
+  "C9UrlSyCLqk": [
+   "Good luck to everyone taking exams! ❤️❤️",
+   "수험생들 화이팅하세요!❤️❤️"
+  ],
+  "CAwdnKwYV5w": [
+   "Dame Dame × 처형박수 = ?",
+   "다메다메✖️처형박수=? 구독부탁합니다#다메다메#처형박수"
+  ],
+  "DUGXA8fiV7A": [
+   "GoGo Friends: Which member gave you the worst first impression?",
+   "첫인상때 제일 안좋았던 멤버는?#고고프렌즈#모찌엘#백현# #구독부탁합니다"
+  ],
+  "EOL5vR2j160": [
+   "🌸 @체시-chesi (Blood warning)",
+   "(🩸주의)@체시-chesi 🌸"
+  ],
+  "EWDJDZm-pMI": [
+   "A little something about Chesi…",
+   "우리 체시님에 대해서는요… | 체시 팬영상 #체시사랑합니다"
+  ],
+  "ElleQwexJDA": [
+   "Please ignore the floating candle 😭 @이다_팬앝대회",
+   "이다님 팬아트 대회 | 촛불 공중부양은 눈 감아주세요ㅠㅠ @이다_팬앝대회"
+  ],
+  "G1D3CbcxxFs": [
+   "A playlist featuring Chichu (1) @Chichu_n2b",
+   "찌추님으로 플레이리스트(1) @Chichu_n2b"
+  ],
+  "GKSVGCLrbH8": [
+   "A surprise paint bucket challenge! | Alight Motion",
+   "갑자기 페인트통 챌린지!! 🎨 #얼모 #페인트통챌린지"
+  ],
+  "GTmDUacUFnw": [
+   "I just wanted to be friends! (1) | 44교시 생존수업",
+   "친구가 되고싶었을뿐인데!(1)#44교시생존수업"
+  ],
+  "GgZfakDy_FA": [
+   "I just felt like drawing 44교시 생존수업",
+   "사생수그냥 그리고 싶었음#사생수#44교시생존수업#과학괴물#리즘아띄워줘#관리자님이거추천어때요"
+  ],
+  "GjZObatr85Y": [
+   "If no one joins my collab (페콜), I’ll be so embarrassed 😭 Please tag me!",
+   "아무도 페콜 안 해주면… 정말 부끄러울 거야ㅠㅠ (멘션 꼭!)"
+  ],
+  "HPdT2tV7eLo": [
+   "A fan video for @체시-chesi… This was hard!",
+   "@체시-chesi 님 팬영상… 힘들어… #체시 #팀나빠"
+  ],
+  "IcCYwkdsHwk": [
+   "I drew the Siren from Chiikawa!",
+   "치이카와 세이렌그려봄!#저퀄#치이카와#세이렌#수녀님께참회를"
+  ],
+  "J2AU0wG6FUI": [
+   "How’s my hand-drawn Gosegu fan art?",
+   "이번에 손그림 그렸는데 어때염?#고세구#고양이가세상을구한다#이파리#이세계아이돌"
+  ],
+  "J9XkzpuaNl4": [
+   "Yamada Perfect fan video! This took some work",
+   "체시님 야마다 퍼펙트 팬영상! 힘들었따.. (참고: 고앵2)"
+  ],
+  "JFppAkNUjcc": [
+   "I just wanted to be friends! (2) | 44교시 생존수업",
+   "친구가 되고싶었을뿐인데!(2)#44교시생존수업"
+  ],
+  "JIxdLkgUi4o": [
+   "Taking a little shortcut with this one…",
+   "저 날먹좀..#날먹#똥손#관리자님추천뜨게해주세요#리즘아띄워줘#구독과좋아요"
+  ],
+  "JJ7jDIJpozQ": [
+   "One school nurse, as requested! The PE teacher is a bonus ❤️ | 44교시 생존수업",
+   "주문하신 보건쌤 나왔습니다!! 아! 체육쌤은 서비스!!❤️❤️#44교시생존수업#관리자님추천뜨게해주세요#리즘아띄워줘#얼모# #그림 #구독부탁합니다"
+  ],
+  "JOQufIZpXes": [
+   "10B plays UNO (I gave up on the captions!)",
+   "10b님 오심!) 10b님의 우노^^(자막포기)"
+  ],
+  "L4IysBDRqA8": [
+   "Fan art for 햄보카도! ❤️",
+   "햄보카도님 팬아트입니다! 사랑합니다! #햄보카도 #팬아트"
+  ],
+  "LOUCEqP_og4": [
+   "[Reupload] (Credit: 1_mokki) Reality check… this is kinda cringe, right?",
+   "[재업](출처:1_mokki) 현타 온다…..넘 밤티인데?"
+  ],
+  "Lf58BRBm88w": [
+   "Don’t let the coloring fool you!",
+   "채색에속지말자!#날먹#구독부탁합니다"
+  ],
+  "MCUfwZQD77A": [
+   "Thanks for 200 subscribers! The full version is coming!",
+   "200명감사해요!! 풀버전 장착하겠습니다 많관부!"
+  ],
+  "MaGAVK2_VUw": [
+   "Merry Christmas~~ A short tweening animation made with drawings",
+   "메리크리스마스~~ 그림으로 만든 짧은 트위닝 애니메이션"
+  ],
+  "N0ve2rsrev4": [
+   "Rabbit Hole cards | @Chichu_n2b",
+   "찌추님 레빗홀 카드! @Chichu_n2b #레빗홀"
+  ],
+  "N8mWmdc7CEQ": [
+   "My yandere character",
+   "얀데레 캐릭터#얀데레#구독부탁합니다"
+  ],
+  "P8-i1hyQNv0": [
+   "I changed my art style a bit! How is it? (Full version if you like it!)",
+   "저 이번에 그림체 좀 바꿨어요.어때요?(반응좋으면 풀버전 ㄱㄱ)#빨간내복야코"
+  ],
+  "PyyxNsPQB8M": [
+   "Psychopath Game, Ep. 1: Her Note (Reupload)",
+   "싸이코패스게임 1화 | 그녀의 쪽지 (재업)"
+  ],
+  "PzGQsCctO4k": [
+   "I just wanted to be friends! | 44교시 생존수업",
+   "친구가 되고싶었을뿐인데!#44교시생존수업"
+  ],
+  "Q3Uy9gghCWA": [
+   "A collab with 요유즈!",
+   "요유즈와 페콜!!#체셔#팀나빠#멜로우"
+  ],
+  "R0zM4uuhZHU": [
+   "My OC and an imaginary pet take on the “I Don’t Wish You Unhappiness” challenge",
+   "내자캐와 애완동물(실제아님)과 함께하는“난 너의 불행을 바라지 않아”챌린지!!#관리자님잘생겼어요#구독해주세요 #anime #얼모"
+  ],
+  "RS2Z7BERMQQ": [
+   "A Hatsune Miku playlist! 🩵",
+   "미쿠로 플레이리스트!!🩵🩵#하츠네미쿠 #어서오지마세요#미무카와나이스트라이"
+  ],
+  "RV47XzdWQqs": [
+   "That drop hurt 😭 | @멜로우TV",
+   "떡락해서 슬프다요ㅠㅠㅠㅠㅠ(@멜로우TV )"
+  ],
+  "Ry3YtiW4nDg": [
+   "I just wanted to be friends! (4) | 44교시 생존수업",
+   "44교시 생존수업 | 친구가 되고 싶었을 뿐인데! (4)"
+  ],
+  "SJdOi-CfJjU": [
+   "Chesi’s Strange Convenience Store | @체시-chesi",
+   "@체시-chesi 님 기묘한편의점!#팀나빠#전생사과(글씨: 체시님)"
+  ],
+  "SdLoVKqaAgQ": [
+   "I think Bacon turned out pretty well! 🥓",
+   "베이컨 잘나온듯?🥓#마피아게임#라챤#베이컨#구독부탁합니다"
+  ],
+  "TJHyrB0RXHg": [
+   "My fan art of 월수’s 목수! That mask was tricky",
+   "월수님의 목수님으로 팬아트!!(목수님 가면 못해먹겠어요)#목수#월수#관리자님추천뜨게해주세요#리즘아띄워줘"
+  ],
+  "UMvtNonaXSs": [
+   "Belki’s invisible hula hoop! The ball might look a little funny 😆 @벨키",
+   "안보이지만 벨키님이 훌라우프를 타면서 하고 있습니다(공이 좀 이상할수 있어요) @벨키"
+  ],
+  "VU6oBj9_wC4": [
+   "I kept the original background | Pinterest",
+   "배경은 그대로 붙였어요!#핀터레스트"
+  ],
+  "WeRNLabSJ2o": [
+   "Back with Mafia Game | Last Dance",
+   "마겜 올려봄#마피아게임#유기사#lastdance"
+  ],
+  "Wf75dR7H4zc": [
+   "Subak’s remix!",
+   "Subak님의 리믹스!!#리믹스#관리자님추천뜨게해주세요#알고리즘예뻐요"
+  ],
+  "ZHQt6mQqNLw": [
+   "Episode 1 of Psychopath Game is almost ready!",
+   "싸이코패스게임 1화 예고 | 곧 완성돼요!ㅠㅠ"
+  ],
+  "_sYPUSHVfcU": [
+   "홍챠’s confession!",
+   "홍챠고백!#꽥#홍챠#슈아#당찬#구독해주세여"
+  ],
+  "aLSU0tT_DOg": [
+   "My Guma fan video took about a week! | @꿈의악마",
+   "@꿈의악마 구마팬영상!!..(약 7일동안 ) #구마#떡상기원#꿈의악마#구독부탁합니다#관리자님잘생겼어요"
+  ],
+  "aL_yBYeK8qI": [
+   "Yes, they’re both my original characters!",
+   "둘다 자캐가 맞긴해(넘 날먹인가?…)#날먹#자캐#구독부탁합니다"
+  ],
+  "adXcv3hcKgA": [
+   "My first upload! A Dorothy fan video",
+   "첫영상입니다! #도로시 팬영상#어느쪽으로 할거야?"
+  ],
+  "dVaBpIvW9Sg": [
+   "My first Gacha edit! What do you think?",
+   "가챠 처음한건데 어때요?(찌추 참고)"
+  ],
+  "drPpuxlyxuQ": [
+   "So much lag… Leave your Q&A questions in the comments!",
+   "유다TV Q&A | 어우 렉 걸려… 질문은 댓글에 적어주세요"
+  ],
+  "efQBQIdaoeM": [
+   "Mafia Game is back! | Run Rabbit",
+   "유기사 마피아게임 | 세라로 Run Rabbit! 마겜 또 왔어여!! #유피아게임"
+  ],
+  "fn6KXoFuLoI": [
+   "A sneak peek at 전시중독 | @준브레드",
+   "@준브레드 전시중독 맛보기#준브레드#전시중독#구독부탁합니다"
+  ],
+  "goDM7OTTVTM": [
+   "Combining my favorite YouTubers in one drawing!",
+   "최애 유튜버들 한 그림에 합치기! 누가 보이나여?"
+  ],
+  "hMCE6cacpJ8": [
+   "All done! Time to get back to drawing",
+   "다 했으니 그림이나 쳐1그릴게여"
+  ],
+  "kWNDD2_tzCI": [
+   "Chesi fan video for Episode 4! | 팀나빠",
+   "체시님 4화 팬영상! #팀나빠 #체시 #노려라 백점만점을"
+  ],
+  "luHPTgDdowE": [
+   "A collab with @루나레_lunared",
+   "@루나레_lunared 페콜!#구독부탁합니다"
+  ],
+  "mZvFHiCI0Lw": [
+   "쪽팔려게임! | Naver Webtoon",
+   "쪽팔려게임! #avvy#쪽팔려게임#네이버웹툰#리즘이이뻐요#관리자님잘생겼어요#구독부탁합니다"
+  ],
+  "mwaRv_YWQ6g": [
+   "Please ignore the missing wings at the start ㅠㅠ | Baumkuchen End Roll",
+   "처음에 날개없는거 눈 감아주세요ㅠㅠ(아이디어: 루아님)#바움쿠헨앤드롤"
+  ],
+  "n6eNGK-Ufic": [
+   "Fan art for 103!",
+   "103님 팬아트!! #저는INFP입니다 #103"
+  ],
+  "nxP1ydyi9oU": [
+   "I really want to draw Belki lately@Belki (Note: This is one of Belki's favorite outfits)",
+   "요즘따라 벨키님이 그리고 싶네@벨키 (참고: 벨키님이 좋아하는 코디중 하나이다￼)"
+  ],
+  "ofo0UP1XOqI": [
+   "Bappul’s Origin Story | Team Nappa Fan Video",
+   "그냥만든 밥풀님 탄생설(팀나빠2권 샀어요. 야르하다.)"
+  ],
+  "pOL_sFwIaBQ": [
+   "Collab (페콜) with Chichu! @Chichu_n2b",
+   "찌추님과 페콜!(@Chichu_n2b )"
+  ],
+  "q8xOPk6eJOM": [
+   "Sorry I couldn’t upload every day! | 44교시 생존수업",
+   "1일1영 못해서 미안해여! 오뎅들ㅠㅠ#44교시생존수업#"
+  ],
+  "raDeru9eCyQ": [
+   "Turning 보건 and 체육이 into “real” people! | 44교시 생존수업",
+   "보건❤️체육이 ‘진짜’ 사람만들기! #사생수#44교시생존수업#리즘아도와줘#관리자님추천뜨게해주세요"
+  ],
+  "rs-LcUeCmlk": [
+   "Blood warning 🩸 | I explained the upload schedule in my community post",
+   "🩸주의 (1일1영 못하는 이유는 게시글에)"
+  ],
+  "sZP442gx3dg": [
+   "Joining 꿈의악마’s Last Idol challenge!",
+   "꿈의 악마 마지막 아이돌 챌린지 참가합니다!!#꿈의악마#마지막아이돌"
+  ],
+  "sZ_-5K5-TP8": [
+   "Pure Vanilla Cookie and Shadow Milk Cookie play chess! | CookieRun: Kingdom",
+   "퓨바와쉐밀이 체스!#퓨바#쉐밀#쿠키런킹덤#다메다메"
+  ],
+  "sibwz7hnsus": [
+   "Drawing my OC again after a while!",
+   "오랜만에 제 자캐 그려봤어여! | 자캐 그리기"
+  ],
+  "uJ6GHj3zCac": [
+   "I used the 10B interview video as a reference!",
+   "10b면접볼때 그 영상을 참고했습니다!!#10B#가희실격#관리자님잘생겼어요#추천추천추천추천추천추천추천추천추천추천추천추천추천추천추천추천추천추천추천추천"
+  ],
+  "uKU2-1RrT30": [
+   "Joining the fan art contest! @팬앝대회연_치이요",
+   "팬앝대회 참가!@팬앝대회연_치이요 #구독부탁합니다"
+  ],
+  "uTURwvc_arA": [
+   "Psychopath Game: Purple | “What if you spill the ink?!” 🩸",
+   "(🩸주의!) 싸이코패스게임 퍼플. ??: 먹물흘리면 어떡해!!"
+  ],
+  "vYo18DwP-tU": [
+   "Drawing my OC in the Falling Meme! (A little offbeat)",
+   "내 자캐로 떨어지는 밈 그리기!(박자 안 맞음 주의) (참고, 음원: 체시) #떨어지는 밈#유행지남"
+  ],
+  "w8ioDHjQI68": [
+   "A collab with @샤라_TV 🩸",
+   "(🩸주의)@샤라_TV 과 페콜"
+  ],
+  "wA81NIBhf6M": [
+   "Verity | This might be a little scary 😅",
+   "베리티인데 좀 무서울수 있어요😅 #베리티"
+  ],
+  "wtYGAKkNwZc": [
+   "Should I draw more by hand?",
+   "손그림 그려봤어여! 더 그릴까요?"
+  ],
+  "xowtH43DQGs": [
+   "I just wanted to be friends! | 44교시 생존수업",
+   "친구가 되고싶었을뿐인데!#44교시생존수업"
+  ],
+  "xsATfjv8TnU": [
+   "Mel: Help me out with this!!!!!! @멜로우TV",
+   "멜님: 이거 좀 도와조!!!!!!(@멜로우TV )"
+  ],
+  "yoFE2NVsdk8": [
+   "Pink suits us! 💗 | 히어로 동물즈",
+   "우리는 핑크가 어울려!💗(히어로 동물즈) #구독부탁합니다"
+  ],
+  "zFttQShqLWU": [
+   "새해복많이받으세요❤️❤️(간단한 트위닝)",
+   "새해복많이받으세요❤️❤️(간단한 트위닝)"
+  ],
+  "zhE6VLKWH8s": [
+   "I trapped 코루 in my phone! | Mafia Game",
+   "코루를 핸드폰에 가뒀다! (마겜이 넘 반응 좋아서..) #마피아게임#유기사#코루#관리자님추천뜨게해주세요#리즘아도와줘#관리자님이거추천어때요"
+  ]
  }
 }
