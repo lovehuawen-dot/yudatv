@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko">
+<html data-studio="yuda" lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -17,7 +17,7 @@
 <meta property="og:title" content="유다TV 공식 홈페이지 | 자캐, 그림, 밈 애니메이션, 팬영상">
 <meta property="og:description" content="유다TV(YUDA TV)는 직접 그린 캐릭터로 밈 애니메이션, 팬영상, 챌린지 쇼츠를 만드는 유튜브 채널입니다. 유다TV의 캐릭터 도감과 최신 영상을 만나 보세요.">
 <meta property="og:url" content="https://yudatv.com/">
-<meta property="og:image" content="https://yudatv.com/assets/logo-yudatv.png">
+<meta property="og:image" content="https://yudatv.com/studio/cover.webp">
 <meta property="og:image:width" content="512">
 <meta property="og:image:height" content="512">
 <meta property="og:image:alt" content="유다TV 무지개 로고">
@@ -95,7 +95,7 @@
 }
 </script>
 <meta name="msvalidate.01" content="8907C8E865DAB5BD92C271B8C6682094" />
-<!-- languages --><link rel="alternate" hreflang="ko" href="https://yudatv.com/"><link rel="alternate" hreflang="en" href="https://yudatv.com/en/"><link rel="alternate" hreflang="ja" href="https://yudatv.com/ja/"><link rel="alternate" hreflang="zh-Hans" href="https://yudatv.com/zh-hans/"><link rel="alternate" hreflang="zh-Hant" href="https://yudatv.com/zh-hant/"><link rel="alternate" hreflang="es" href="https://yudatv.com/es/"><link rel="alternate" hreflang="pt-BR" href="https://yudatv.com/pt-br/"><link rel="alternate" hreflang="vi" href="https://yudatv.com/vi/"><link rel="alternate" hreflang="id" href="https://yudatv.com/id/"><link rel="alternate" hreflang="th" href="https://yudatv.com/th/"><link rel="alternate" hreflang="ru" href="https://yudatv.com/ru/"><link rel="alternate" hreflang="x-default" href="https://yudatv.com/"><!-- end languages --></head>
+<!-- languages --><link rel="alternate" hreflang="ko" href="https://yudatv.com/"><link rel="alternate" hreflang="en" href="https://yudatv.com/en/"><link rel="alternate" hreflang="ja" href="https://yudatv.com/ja/"><link rel="alternate" hreflang="zh-Hans" href="https://yudatv.com/zh-hans/"><link rel="alternate" hreflang="zh-Hant" href="https://yudatv.com/zh-hant/"><link rel="alternate" hreflang="es" href="https://yudatv.com/es/"><link rel="alternate" hreflang="pt-BR" href="https://yudatv.com/pt-br/"><link rel="alternate" hreflang="vi" href="https://yudatv.com/vi/"><link rel="alternate" hreflang="id" href="https://yudatv.com/id/"><link rel="alternate" hreflang="th" href="https://yudatv.com/th/"><link rel="alternate" hreflang="ru" href="https://yudatv.com/ru/"><link rel="alternate" hreflang="x-default" href="https://yudatv.com/"><!-- end languages --><link rel="stylesheet" href="/studio/site.css"><script defer src="/studio/client.js"></script></head>
 <body id="top">
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 
@@ -110,7 +110,7 @@
       <img src="assets/logo-yudatv.png" alt="" width="512" height="512">
       <span>유다TV</span>
     </a>
-    <nav class="nav-links" aria-label="주요 메뉴">
+    <nav class="nav-links" aria-label="주요 메뉴"><a href="#latest-videos">영상</a>
       <a href="#about">소개</a>
       <a href="#friends">친구들</a>
       <a href="#content">콘텐츠</a>
@@ -135,7 +135,7 @@
 
     <div class="hero-copy">
       <p class="eyebrow">유다TV 공식 홈페이지<span class="eb-shine" aria-hidden="true"></span></p>
-      <h1 id="heroTitle">유다TV<br><span class="hl">내 그림이 움직여!</span></h1>
+      
       <p class="hero-sub">직접 그린 자캐로 밈 애니메이션, 팬영상, 챌린지 쇼츠를 만들어요! <a style="color:inherit;text-decoration:underline" href="/videos.html">영상 모아보기</a></p>
       <div class="hero-cta">
         <a class="btn btn-primary" href="#about">말랑세계 구경하기</a>
@@ -147,7 +147,7 @@
       </div>
     </div>
 
-    <div class="hero-stage">
+    <div class="cover"><div class="spread"><div class="intro"><small>YUDA TV</small><h1 id="heroTitle">내 그림이<br><span>움직여!</span></h1><p>슬라임으로 변신하는 유다와 토니의<br>말랑세계에 놀러 와요.</p><div class="actions"><button class="spin-open" type="button" data-names="유다|토니" data-index="0">360°</button><a href="#latest-videos">영상 보기</a><a href="#friends">친구 도감</a></div><button type="button" aria-expanded="false" aria-controls="greet" id="greetBtn">친구들과 인사하기 ↓</button></div><img class="artwork" src="/studio/cover.webp" alt="토니를 안고 있는 유다와 컬러 슬라임" fetchpriority="high"></div></div><div class="hero-stage" hidden id="greet">
       <div class="stage-shell">
         <div class="stage" id="stage" data-theme="yuda">
           <span class="stage-glow" aria-hidden="true"></span>
@@ -199,7 +199,10 @@
     <div class="wave wave-hero" aria-hidden="true">
       <svg viewBox="0 0 1440 120" preserveAspectRatio="none" focusable="false"><path class="wave-back" d="M0,64 C120,18 240,14 360,56 C480,98 600,102 720,58 C840,14 960,10 1080,54 C1200,98 1320,100 1440,56 L1440,120 L0,120 Z"/><path class="wave-front" d="M0,84 C130,44 250,40 370,74 C490,108 610,112 730,74 C850,36 970,34 1090,70 C1210,106 1330,108 1440,72 L1440,120 L0,120 Z"/></svg>
     </div>
-  </section>
+  </section><!-- public-video-start --><section id="latest-videos" style="padding:46px 6%;text-align:center;background:#fff9ea;color:#302648">
+<style>#latest-videos .clips{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin:25px auto;max-width:990px}#latest-videos .clips a{flex:1 1 230px;max-width:360px;font-weight:bold;text-align:left;color:inherit;overflow-wrap:anywhere}#latest-videos .clips img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:18px}#latest-videos small{display:block;margin:8px 0}</style>
+<h2 style="font-size:clamp(26px,4vw,40px)">유다TV 최신 영상</h2><p>유다TV(YUDA TV)는 직접 그린 자캐로 밈 애니메이션과 팬영상, 챌린지 쇼츠를 만드는 그림 채널입니다.</p><p>공식 유튜브 채널은 <a style="color:#4b357b;text-decoration:underline" href="https://www.youtube.com/@yudatv_official">@yudatv_official</a>입니다.</p>
+<div class="clips"><a href="/watch/zFttQShqLWU/"><img loading="lazy" src="https://i.ytimg.com/vi/zFttQShqLWU/hqdefault.jpg" alt=""><small>2027-01-01　</small><span>새해복많이받으세요❤️❤️(간단한 트위닝)</span></a><a href="/watch/nxP1ydyi9oU/"><img loading="lazy" src="https://i.ytimg.com/vi/nxP1ydyi9oU/hqdefault.jpg" alt=""><small>2026-12-30　0:17</small><span>I really want to draw Belki lately@Belki (Note: This is one of Belki&#x27;s favorite outfits)</span></a><a href="/watch/mwaRv_YWQ6g/"><img loading="lazy" src="https://i.ytimg.com/vi/mwaRv_YWQ6g/hqdefault.jpg" alt=""><small>2026-12-29　0:15</small><span>Please ignore the missing wings at the start ㅠㅠ | Baumkuchen End Roll</span></a></div><a class="btn btn-yt" href="/videos.html">영상 92개 모두 보기 →</a></section><!-- public-video-end -->
 
 <!-- ============ 움직이는 무지개 광택 마키 띠 ============ -->
 <div class="marquee" aria-hidden="true">
@@ -291,10 +294,7 @@
   </section>
 
   <!-- ============ 02 유다와 친구들 ============ -->
-  <!-- public-video-start --><section id="latest-videos" style="padding:46px 6%;text-align:center;background:#fff9ea;color:#302648">
-<style>#latest-videos .clips{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin:25px auto;max-width:990px}#latest-videos .clips a{flex:1 1 230px;max-width:360px;font-weight:bold;text-align:left;color:inherit;overflow-wrap:anywhere}#latest-videos .clips img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:18px}#latest-videos small{display:block;margin:8px 0}</style>
-<h2 style="font-size:clamp(26px,4vw,40px)">유다TV 최신 영상</h2><p>유다TV(YUDA TV)는 직접 그린 자캐로 밈 애니메이션과 팬영상, 챌린지 쇼츠를 만드는 그림 채널입니다.</p><p>공식 유튜브 채널은 <a style="color:#4b357b;text-decoration:underline" href="https://www.youtube.com/@yudatv_official">@yudatv_official</a>입니다.</p>
-<div class="clips"><a href="/watch/zFttQShqLWU/"><img loading="lazy" src="https://i.ytimg.com/vi/zFttQShqLWU/hqdefault.jpg" alt=""><small>2027-01-01　</small><span>새해복많이받으세요❤️❤️(간단한 트위닝)</span></a><a href="/watch/nxP1ydyi9oU/"><img loading="lazy" src="https://i.ytimg.com/vi/nxP1ydyi9oU/hqdefault.jpg" alt=""><small>2026-12-30　0:17</small><span>I really want to draw Belki lately@Belki (Note: This is one of Belki&#x27;s favorite outfits)</span></a><a href="/watch/mwaRv_YWQ6g/"><img loading="lazy" src="https://i.ytimg.com/vi/mwaRv_YWQ6g/hqdefault.jpg" alt=""><small>2026-12-29　0:15</small><span>Please ignore the missing wings at the start ㅠㅠ | Baumkuchen End Roll</span></a></div><a class="btn btn-yt" href="/videos.html">영상 92개 모두 보기 →</a></section><!-- public-video-end -->
+  
   <section class="section" id="friends" aria-labelledby="friendsTitle" style="--da:#FBDDE9;--db:#DCEBFF">
     <div class="wrap">
       <header class="sec-head reveal">
@@ -629,7 +629,7 @@
   </section>
 </main>
 
-<!-- language-menu --><nav aria-label="언어 선택" style="padding:25px 5%;text-align:center;line-height:2.4;background:#fff;color:#383258;font-size:16px"><a href="https://yudatv.com/" hreflang="ko" lang="ko">한국어</a> · <a href="https://yudatv.com/en/" hreflang="en" lang="en">English</a> · <a href="https://yudatv.com/ja/" hreflang="ja" lang="ja">日本語</a> · <a href="https://yudatv.com/zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="https://yudatv.com/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a> · <a href="https://yudatv.com/es/" hreflang="es" lang="es">Español</a> · <a href="https://yudatv.com/pt-br/" hreflang="pt-BR" lang="pt-BR">Português</a> · <a href="https://yudatv.com/vi/" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="https://yudatv.com/id/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="https://yudatv.com/th/" hreflang="th" lang="th">ไทย</a> · <a href="https://yudatv.com/ru/" hreflang="ru" lang="ru">Русский</a></nav><!-- end language-menu --><footer class="foot">
+<!-- language-menu --><nav aria-label="언어 선택" style="padding:25px 5%;text-align:center;line-height:2.4;background:#fff;color:#383258;font-size:16px"><a href="https://yudatv.com/" hreflang="ko" lang="ko" aria-current="page">한국어</a> · <a href="https://yudatv.com/en/" hreflang="en" lang="en">English</a> · <a href="https://yudatv.com/ja/" hreflang="ja" lang="ja">日本語</a> · <a href="https://yudatv.com/zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="https://yudatv.com/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a> · <a href="https://yudatv.com/es/" hreflang="es" lang="es">Español</a> · <a href="https://yudatv.com/pt-br/" hreflang="pt-BR" lang="pt-BR">Português</a> · <a href="https://yudatv.com/vi/" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="https://yudatv.com/id/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="https://yudatv.com/th/" hreflang="th" lang="th">ไทย</a> · <a href="https://yudatv.com/ru/" hreflang="ru" lang="ru">Русский</a></nav><!-- end language-menu --><footer class="foot">
   <div class="foot-in">
     <img src="assets/logo-yudatv.png" alt="" width="512" height="512">
     <p class="foot-brand">© 2026 유다TV</p>
@@ -727,5 +727,10 @@
 </button>
 
 <script src="app.js"></script>
-</body>
+<script>
+document.querySelector('#greetBtn').onclick=function(){
+const panel=document.querySelector('#greet');panel.hidden=!panel.hidden;
+this.setAttribute('aria-expanded',String(!panel.hidden));this.textContent=panel.hidden?'친구들과 인사하기 ↓':'접기 ↑';
+if(!panel.hidden)panel.scrollIntoView({block:'center'})}
+</script></body>
 </html>
