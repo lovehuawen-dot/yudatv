@@ -312,18 +312,40 @@ jobs:
           
           PY
       - name: Publish sitemap and translations
+        id: publish_pages
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          cat > "$RUNNER_TEMP/push-current.sh" <<'SH'
+          push_current() {
+            local base="$1" remote
+            for attempt in 1 2 3; do
+              remote=$(git ls-remote --exit-code origin refs/heads/main | cut -f1) || return 1
+              if [[ "$remote" == "$(git rev-parse HEAD)" ]]; then return 0; fi
+              if [[ "$remote" != "$base" ]]; then
+                echo "::notice::Newer main $remote supersedes this snapshot. Leaving publication to the latest run."
+                echo "Superseded by $remote. Skipped stale write." >> "$GITHUB_STEP_SUMMARY"
+                echo "superseded=true" >> "$GITHUB_OUTPUT"
+                exit 0
+              fi
+              if git push origin HEAD:main; then return 0; fi
+              sleep "$attempt"
+            done
+            return 1
+          }
+          SH
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A -- studio .github/languages.json characters watch videos.html index.html sitemap.xml bc935ba847944db7ad9a7190edb017c6.txt en ja zh-hans zh-hant es pt-br vi id th ru
           if ! git diff --cached --quiet; then
+            base=$(git rev-parse HEAD)
             git commit -m "Update translated landing pages and sitemap"
-            git push origin HEAD:main
+            source "$RUNNER_TEMP/push-current.sh"
+            push_current "$base"
             gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
           fi
       - name: Notify IndexNow after the public site updates
+        if: steps.publish_pages.outputs.superseded != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -410,6 +432,8 @@ jobs:
           cp /tmp/catalog.json .github/search-state.json
           git add .github/search-state.json
           if ! git diff --cached --quiet; then
+            base=$(git rev-parse HEAD)
             git commit -m "Record successful search submission"
-            git push origin HEAD:main
+            source "$RUNNER_TEMP/push-current.sh"
+            push_current "$base"
           fi
