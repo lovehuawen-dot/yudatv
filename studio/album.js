@@ -2,16 +2,18 @@
 const one=(s,el=document)=>el.querySelector(s),all=(s,el=document)=>[...el.querySelectorAll(s)],lang=document.documentElement.lang.toLowerCase();
 const labels={ko:'영상 검색|이전|다음|닫기|그림 크게 보기',en:'Search videos|Previous|Next|Close|Enlarge image',ja:'動画を検索|前へ|次へ|閉じる|絵を拡大','zh-hans':'搜索视频|上一张|下一张|关闭|查看大图','zh-hant':'搜尋影片|上一張|下一張|關閉|查看大圖',es:'Buscar vídeos|Anterior|Siguiente|Cerrar|Ampliar imagen','pt-br':'Buscar vídeos|Anterior|Próximo|Fechar|Ampliar imagem',vi:'Tìm video|Trước|Tiếp theo|Đóng|Phóng to ảnh',id:'Cari video|Sebelumnya|Berikutnya|Tutup|Perbesar gambar',th:'ค้นหาวิดีโอ|ก่อนหน้า|ถัดไป|ปิด|ขยายภาพ',ru:'Поиск видео|Назад|Далее|Закрыть|Увеличить изображение'};
 const [find,prev,next,close,zoom]=(labels[lang]||labels.en).split('|');
+const placeholder='data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
 const dialog=document.createElement('dialog');dialog.id='artLight';dialog.ariaLabel=zoom;
-dialog.innerHTML='<img alt=""><button class="closeArt">×</button><footer><button>‹</button><output aria-live="polite"></output><button>›</button></footer>';
+dialog.innerHTML='<img alt="'+zoom+'" src="'+placeholder+'"><button class="closeArt">×</button><footer><button>‹</button><output aria-live="polite"></output><button>›</button></footer>';
 document.body.append(dialog);
-const [x,left,right]=all('button',dialog);x.ariaLabel=close;left.ariaLabel=prev;right.ariaLabel=next;
+const [x,left,right]=all('button',dialog),lightImg=one('img',dialog);x.ariaLabel=close;left.ariaLabel=prev;right.ariaLabel=next;
 let current=[],at=0,drag;
 function show(list,n){
- current=list;at=(n+list.length)%list.length;const a=list[at],im=one('img',dialog);im.src=a.src;im.alt=a.alt;
+ current=list;at=(n+list.length)%list.length;const a=list[at],im=lightImg;im.src=a.src;im.alt=a.alt;
  one('output',dialog).textContent=(at+1)+' / '+list.length+'　'+a.alt;
  if(!dialog.open)dialog.showModal()
 }
+dialog.addEventListener('close',()=>{lightImg.src=placeholder;lightImg.alt=zoom;one('output',dialog).textContent=''});
 x.onclick=()=>dialog.close();left.onclick=()=>show(current,at-1);right.onclick=()=>show(current,at+1);
 dialog.onkeydown=e=>{if(e.key==='ArrowLeft')left.click();if(e.key==='ArrowRight')right.click()};
 dialog.onclick=e=>{if(e.target===dialog)dialog.close()};

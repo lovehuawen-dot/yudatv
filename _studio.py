@@ -255,16 +255,18 @@ html[data-view=watch] main{margin:12px auto 24px}
 const one=(s,el=document)=>el.querySelector(s),all=(s,el=document)=>[...el.querySelectorAll(s)],lang=document.documentElement.lang.toLowerCase();
 const labels={ko:'영상 검색|이전|다음|닫기|그림 크게 보기',en:'Search videos|Previous|Next|Close|Enlarge image',ja:'動画を検索|前へ|次へ|閉じる|絵を拡大','zh-hans':'搜索视频|上一张|下一张|关闭|查看大图','zh-hant':'搜尋影片|上一張|下一張|關閉|查看大圖',es:'Buscar vídeos|Anterior|Siguiente|Cerrar|Ampliar imagen','pt-br':'Buscar vídeos|Anterior|Próximo|Fechar|Ampliar imagem',vi:'Tìm video|Trước|Tiếp theo|Đóng|Phóng to ảnh',id:'Cari video|Sebelumnya|Berikutnya|Tutup|Perbesar gambar',th:'ค้นหาวิดีโอ|ก่อนหน้า|ถัดไป|ปิด|ขยายภาพ',ru:'Поиск видео|Назад|Далее|Закрыть|Увеличить изображение'};
 const [find,prev,next,close,zoom]=(labels[lang]||labels.en).split('|');
+const placeholder='data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
 const dialog=document.createElement('dialog');dialog.id='artLight';dialog.ariaLabel=zoom;
-dialog.innerHTML='<img alt=""><button class="closeArt">×</button><footer><button>‹</button><output aria-live="polite"></output><button>›</button></footer>';
+dialog.innerHTML='<img alt="'+zoom+'" src="'+placeholder+'"><button class="closeArt">×</button><footer><button>‹</button><output aria-live="polite"></output><button>›</button></footer>';
 document.body.append(dialog);
-const [x,left,right]=all('button',dialog);x.ariaLabel=close;left.ariaLabel=prev;right.ariaLabel=next;
+const [x,left,right]=all('button',dialog),lightImg=one('img',dialog);x.ariaLabel=close;left.ariaLabel=prev;right.ariaLabel=next;
 let current=[],at=0,drag;
 function show(list,n){
- current=list;at=(n+list.length)%list.length;const a=list[at],im=one('img',dialog);im.src=a.src;im.alt=a.alt;
+ current=list;at=(n+list.length)%list.length;const a=list[at],im=lightImg;im.src=a.src;im.alt=a.alt;
  one('output',dialog).textContent=(at+1)+' / '+list.length+'　'+a.alt;
  if(!dialog.open)dialog.showModal()
 }
+dialog.addEventListener('close',()=>{lightImg.src=placeholder;lightImg.alt=zoom;one('output',dialog).textContent=''});
 x.onclick=()=>dialog.close();left.onclick=()=>show(current,at-1);right.onclick=()=>show(current,at+1);
 dialog.onkeydown=e=>{if(e.key==='ArrowLeft')left.click();if(e.key==='ArrowRight')right.click()};
 dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
@@ -396,7 +398,7 @@ def enrich(file):
         m=re.search('<img [^>]*src="/studio/cover.webp"[^>]*>',s)
         if m:
             hero=m[0].replace('class="artwork" ','')
-            tabs=''.join(f'<button type="button" aria-pressed="{str(i==0).lower()}"><img src="/studio/{img}.webp" alt="" width="32" height="32">{title}</button>' for i,(img,title) in enumerate(zip(images,titles)))
+            tabs=''.join(f'<button type="button" aria-pressed="{str(i==0).lower()}"><img src="/studio/{img}.webp" alt="{title}" width="32" height="32" decoding="async">{title}</button>' for i,(img,title) in enumerate(zip(images,titles)))
             s=s.replace(m[0],'<div class="printbook"><button class="sheet" type="button">'+hero+'</button><div class="bookTabs">'+tabs+'</div></div>',1)
         if not home:
             label=re.search(r'<h2 id="cast">([^<]+)',s)
@@ -437,5 +439,67 @@ for file in Path('.').rglob('*.html'):
         if title:
             s=s.replace('<html data-long ', '<html ',1)
             if len(markup.unescape(title[1]))>=48:s=s.replace('<html ','<html data-long ',1)
-    s=s.replace('/studio/album.css"','/studio/album.css?v=11"').replace('/studio/album.js"','/studio/album.js?v=11"')
+    s=s.replace('/studio/album.css"','/studio/album.css?v=12"').replace('/studio/album.js"','/studio/album.js?v=12"').replace('/studio/album.css?v=11"','/studio/album.css?v=12"').replace('/studio/album.js?v=11"','/studio/album.js?v=12"')
     if s!=old:file.write_text(s)
+
+# Post-process generated pages after the public video sync: keep images accessible and Korean titles consistent.
+def _esc(x):
+    return html.escape(x, quote=True)
+try:
+    _langtitles=json.loads(Path('.github/languages.json').read_text()).get('titles',{})
+except Exception:
+    _langtitles={}
+try:
+    _videos=json.loads(Path('.github/public-videos.json').read_text())
+except Exception:
+    _videos={}
+def _display_title(i):
+    v=_langtitles.get(i)
+    raw=_videos.get(i,[None])[0] if _videos.get(i) else None
+    if oni and isinstance(v,list) and len(v)>1 and v[1].strip() and raw is not None and v[0]==raw:
+        return v[1]
+    return raw
+_card=re.compile(r'<a href="/watch/([A-Za-z0-9_-]{11})/"><img loading="lazy" src="https://i\.ytimg\.com/vi/\1/hqdefault\.jpg" alt="">(<small>.*?</small>)<span>(.*?)</span></a>')
+def _fix_card(m):
+    i=m.group(1)
+    t=_display_title(i) if oni else None
+    if t is None:
+        t=html.unescape(re.sub('<[^>]+>','',m.group(3)))
+    e=_esc(t)
+    return f'<a href="/watch/{i}/"><img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/{i}/hqdefault.jpg" alt="{e}">{m.group(2)}<span>{e}</span></a>'
+def _fix_ld_list(m):
+    obj=json.loads(m.group(2))
+    if isinstance(obj,dict) and obj.get('@type')=='ItemList':
+        for it in obj.get('itemListElement',[]):
+            vid=it.get('url','').rstrip('/').split('/')[-1]
+            t=_display_title(vid)
+            if t: it['name']=t
+    return m.group(1)+json.dumps(obj,ensure_ascii=False).replace('<',r'\u003c')+m.group(3)
+def _fix_dec(m):
+    tag=m.group(0)
+    if 'decoding=' in tag or 'fetchpriority="high"' in tag: return tag
+    return tag[:-1].rstrip()+' decoding="async">'
+def _alt_link(m):
+    return m.group(0).replace('alt=""','alt="'+_esc(html.unescape(m.group(3)))+'"',1)
+def _alt_time(m):
+    return m.group(0).replace('alt=""','alt="'+_esc(html.unescape(m.group(4)))+'"',1)
+def _alt_nav(m):
+    return m.group(0).replace('alt=""','alt="'+_esc(html.unescape(m.group(2))+' 로고')+'"',1)
+def _alt_header(m):
+    return '<header><img '+m.group(1)+' alt="'+_esc(html.unescape(m.group(3))+' 로고')+'" decoding="async"><div>'+m.group(2)+'</div><h1>'+m.group(3)+'</h1>'
+for _f in Path('.').rglob('*.html'):
+    if any(x.startswith('.') for x in _f.parts): continue
+    _s=_f.read_text()
+    _o=_s
+    if _f.name in ('index.html','videos.html'):
+        _s=_card.sub(_fix_card,_s)
+    if oni and _f.name=='videos.html':
+        _s=re.sub(r'(<script type="application/ld\+json">)(.*?)(</script>)',_fix_ld_list,_s,flags=re.S)
+    _s=re.sub(r'<a href="([^"]+)"><img loading="lazy" alt="" src="([^"]+)"><time>([^<]*)</time><br>([^<]+)</a>',_alt_time,_s)
+    _s=re.sub(r'<a href="([^"]+)"><img loading="lazy" alt="" src="([^"]+)">([^<]+)</a>',_alt_link,_s)
+    _s=re.sub(r'<nav><a href="/"><img alt="" src="([^"]+)">([^<]+)</a>',_alt_nav,_s)
+    _s=re.sub(r'<nav><a href="/"><img src="([^"]+)" alt=""([^>]*)>([^<]+)</a>',lambda m:'<nav><a href="/"><img src="'+m.group(1)+'" alt="'+_esc(html.unescape(m.group(3))+' 로고')+'"'+m.group(2)+'>'+m.group(3)+'</a>',_s)
+    _s=re.sub(r'<header><img (src="[^"]+") alt=""><div>([^<]*)</div><h1>([^<]*)</h1>',_alt_header,_s)
+    _s=re.sub(r'<img src="(/studio/[^"]+\.webp)" alt="" width="32" height="32"([^>]*)>([^<]+)</button>',lambda m:'<img src="'+m.group(1)+'" alt="'+_esc(html.unescape(m.group(3)))+'" width="32" height="32"'+m.group(2)+'>'+m.group(3)+'</button>',_s)
+    _s=re.sub(r'<img\b[^>]*>',_fix_dec,_s)
+    if _s!=_o: _f.write_text(_s)
