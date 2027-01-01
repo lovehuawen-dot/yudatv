@@ -228,6 +228,7 @@ jobs:
                   if lang=='en' and i in reviewed and titles[i]==reviewed[i][0]:
                       improved={'nxP1ydyi9oU':'I felt like drawing Belki, so I picked one of Belki’s favorite outfits. What do you think? 🎨','mwaRv_YWQ6g':'Please overlook the missing wings at the start! I made this Baumkuchen End Roll animation from an idea by Lua.','UMvtNonaXSs':'You can’t see the hoop, but Belki is spinning it! The ball might look a little funny.','ofo0UP1XOqI':'Here’s my take on how Bappul came to be! I got the second volume of Team Nappa, too.','MaGAVK2_VUw':'Merry Christmas! I animated my drawings with tweening to make this little Christmas clip.'}
                       if i in improved:desc=improved[i]+' '+' '.join(x for x in parts(descs.get(i,'')) if x.startswith('#'))
+                  if i=="nxP1ydyi9oU" and descs.get(i)=="요즘따라 벨키님이 그리고 싶어서 벨키님이 좋아하는 코디 중 하나로 그려봤어여! 어떤가요? 🎨 #유다TV #벨키 #팀나빠 #팬아트 #그림쇼츠":desc={"en":"I felt like drawing Belki, so I picked one of Belki’s favorite outfits. What do you think? 🎨","ja":"ベルキを描きたくなって、お気に入りの服のひとつを着せてみたよ。どうかな？ 🎨","zh-Hans":"最近好想画贝尔基，就选了一套贝尔基喜欢的衣服。你觉得怎么样？ 🎨","zh-Hant":"最近好想畫貝爾基，就選了一套貝爾基喜歡的衣服。你覺得怎麼樣？ 🎨","es":"Tenía ganas de dibujar a Belki y elegí uno de sus conjuntos favoritos. ¿Qué te parece? 🎨","pt-BR":"Quis desenhar Belki e escolhi um dos seus looks favoritos. O que achou? 🎨","vi":"Mình muốn vẽ Belki nên đã chọn một bộ đồ Belki thích. Bạn thấy sao? 🎨","id":"Aku ingin menggambar Belki, jadi kupilih salah satu baju favoritnya. Bagaimana menurutmu? 🎨","th":"ช่วงนี้อยากวาดเบลกีเลยเลือกชุดโปรดของเบลกีมาวาด ชอบไหม 🎨","ru":"Мне захотелось нарисовать Белки в одном из любимых нарядов. Как вам? 🎨"}[lang]+" "+" ".join(x for x in parts(descs[i]) if x.startswith(("#","@")))
                   yt='https://www.youtube.com/watch?v='+i
                   body=f'<iframe title="{esc(title)}" src="https://www.youtube-nocookie.com/embed/{i}" loading="lazy" style="border:0;width:100%;aspect-ratio:16/9;border-radius:18px" allowfullscreen></iframe><p><time>{esc(d)}</time> {esc(l)} · <a href="{yt}">{watch} ↗</a></p><p>{esc(desc)}</p><small dir="auto">{esc(titles[i])}</small>'
                   detail(path,title,desc,pic,body,{'@type':'VideoObject','uploadDate':d,'thumbnailUrl':pic,'sameAs':yt,'embedUrl':'https://www.youtube-nocookie.com/embed/'+i})
@@ -300,12 +301,22 @@ jobs:
           from pathlib import Path
           p=json.loads(Path('/tmp/changes.json').read_text())
           if not p['urlList']:sys.exit(0)
-          for attempt in range(24):
+          import xml.etree.ElementTree as ET
+          def locations(xml):
+              return {u.findtext('{*}loc') for u in ET.fromstring(xml)}
+          expected=locations(Path('sitemap.xml').read_bytes())
+          for attempt in range(12):
               try:
                   with net.urlopen(p['keyLocation'],timeout=10) as r:assert r.read().decode().strip()==p['key']
-                  with net.urlopen('https://'+p['host']+'/sitemap.xml?build='+str(time.time_ns()),timeout=12) as r:assert r.read()==Path('sitemap.xml').read_bytes()
+                  url='https://'+p['host']+'/sitemap.xml'
+                  with net.urlopen(url if attempt%2==0 else url+'?build='+str(time.time_ns()),timeout=12) as r:
+                      actual=locations(r.read())
+                      print('Verified host key, sitemap URLs',len(actual),'expected',len(expected),flush=True)
+                      assert actual==expected
                   break
-              except (AssertionError,OSError):time.sleep(10)
+              except (AssertionError,OSError,ET.ParseError) as err:
+                  print('Waiting for Pages',type(err).__name__,str(err)[:90],flush=True)
+                  time.sleep(10)
           else:raise RuntimeError('Public sitemap or verification file pending')
           request=net.Request('https://api.indexnow.org/indexnow',data=json.dumps(p).encode(),headers={'Content-Type':'application/json; charset=utf-8'})
           with net.urlopen(request,timeout=30) as response:
