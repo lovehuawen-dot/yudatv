@@ -1,0 +1,136 @@
+name: Search discovery
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Public video sync"]
+    types: [completed]
+    branches: [main]
+  push:
+    branches: [main]
+    paths-ignore: ['.github/search-state.json']
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: site-search
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Localize and track public pages
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import json, re, html, hashlib, datetime, xml.etree.ElementTree as ET
+          host,brand,handle,logo,cast,offset=["yudatv.com","YUDA TV · 유다TV","yudatv_official","/assets/logo-yudatv.png",[["yuda","Yuda","/assets/char-yuda.jpg"],["toni","Toni","/assets/char-toni.jpg"],["slime","Color Slime","/assets/char-slime.jpg"],["mono","Mono","/assets/char-mono.jpg"]],6]
+          base='https://'+host
+          assert Path('CNAME').read_text().strip()==host
+          key='bc935ba847944db7ad9a7190edb017c6'
+          Path(key+'.txt').write_text(key)
+          rows=[x.strip().split('|') for x in """en|English|Official website|Characters|Latest videos|Watch on YouTube|Original drawings, animation memes and fan art meet in Yuda’s short videos.|In The Color Slime, Yuda’s hair changes with her feelings. Follow her and Toni through a world of color to meet Mono.|Hand-drawn music videos and character animations tell stories from Happy Town.|Rover chooses a piece of the four-leaf clover to help a friend. Explore the eight-part story with Nyango, Neuki and Silmeong.
+          ja|日本語|公式サイト|キャラクター|最新動画|YouTubeで見る|ユダが描いたオリジナルキャラクターのミームアニメやファンアート、ショート動画を楽しめます。|気持ちに合わせて髪の色が変わるユダ。白うさぎのトニと一緒に、色を集めるモノに会いに行きます。|手描きのミュージックビデオとキャラクターアニメで、ハッピータウンの物語をお届けします。|ロバーは友だちの心に必要な四つ葉のクローバーのかけらを選びます。ニャンゴ、ヌギ、シルモンと一緒に全8話をお楽しみください。
+          zh-Hans|简体中文|官方网站|角色图鉴|最新视频|在 YouTube 观看|在这里可以看到尤达亲手画的原创角色、动画梗、同人作品和挑战短片。|彩色史莱姆变成了尤达的头发，颜色随着心情变化。跟着尤达和白兔托尼一起去见收集色彩的莫诺吧。|用手绘音乐短片和角色动画，讲述快乐小镇的故事。|罗伯能读懂朋友的心，从四叶草中选出需要的那一片。和小镇的伙伴们一起走进八集童话。 
+          zh-Hant|繁體中文|官方網站|角色圖鑑|最新影片|在 YouTube 觀看|一起欣賞尤達親手繪製的原創角色、迷因動畫、粉絲創作與挑戰短片。|彩色史萊姆成了尤達的頭髮，顏色會跟著心情改變。和尤達、白兔托尼一起去找收集色彩的莫諾吧。|透過手繪音樂影片與角色動畫，認識快樂小鎮的故事。|羅伯能讀懂朋友的心，從四葉草中找出需要的那一片。跟著小鎮夥伴走進八集童話。
+          es|Español|Sitio oficial|Personajes|Vídeos recientes|Ver en YouTube|Los dibujos originales de Yuda cobran vida en memes animados, homenajes y retos en vídeo.|El pelo de Yuda cambia de color según lo que siente. Acompáñala junto a Toni, el conejo blanco, en su viaje al castillo de Mono.|Vídeos musicales dibujados a mano y animaciones de los personajes de Happy Town.|Rover elige la hoja de trébol que necesita cada amigo. Descubre su historia en ocho capítulos junto a Nyango, Neuki y Silmeong.
+          pt-BR|Português|Site oficial|Personagens|Vídeos recentes|Assistir no YouTube|Os desenhos de Yuda ganham vida em memes animados, homenagens e desafios em vídeos curtos.|O cabelo de Yuda muda de cor com suas emoções. Siga Yuda e o coelho Toni até o castelo de Mono.|Clipes desenhados à mão e animações dos personagens de Happy Town.|Rover escolhe a folha de trevo que cada amigo precisa. Acompanhe os oito capítulos com Nyango, Neuki e Silmeong.
+          vi|Tiếng Việt|Trang chính thức|Nhân vật|Video mới|Xem trên YouTube|Khám phá các nhân vật do Yuda tự vẽ qua hoạt hình meme, tranh tặng người hâm mộ và video thử thách.|Mái tóc của Yuda đổi màu theo cảm xúc. Cùng Yuda và thỏ trắng Toni đến lâu đài của Mono.|Các video âm nhạc vẽ tay và phim hoạt hình kể chuyện về Happy Town.|Rover chọn chiếc lá cỏ bốn lá mà mỗi người bạn cần. Hãy khám phá câu chuyện tám phần cùng Nyango, Neuki và Silmeong.
+          id|Bahasa Indonesia|Situs resmi|Karakter|Video terbaru|Tonton di YouTube|Kenali karakter karya Yuda lewat meme animasi, fan art, dan video tantangan pendek.|Warna rambut Yuda berubah mengikuti perasaannya. Ikuti Yuda dan Toni si kelinci putih menuju istana Mono.|Video musik dengan gambar tangan dan animasi karakter dari Happy Town.|Rover memilih bagian semanggi yang dibutuhkan setiap teman. Ikuti kisah delapan bagian bersama Nyango, Neuki, dan Silmeong.
+          th|ไทย|เว็บไซต์ทางการ|ตัวละคร|วิดีโอล่าสุด|ดูบน YouTube|พบกับตัวละครที่ยูดาวาดเองผ่านมีมแอนิเมชัน แฟนอาร์ต และคลิปชาเลนจ์สั้น ๆ|ผมของยูดาเปลี่ยนสีตามความรู้สึก ออกเดินทางไปยังปราสาทของโมโนพร้อมยูดาและโทนีกระต่ายขาว|มิวสิกวิดีโอวาดมือและแอนิเมชันตัวละครที่เล่าเรื่องของแฮปปี้ทาวน์|โรเวอร์เลือกกลีบโคลเวอร์ที่เพื่อนแต่ละคนต้องการ ติดตามเรื่องราวทั้งแปดตอนกับเพื่อน ๆ ในเมือง
+          ru|Русский|Официальный сайт|Персонажи|Новые видео|Смотреть на YouTube|Авторские рисунки Юды оживают в анимационных мемах, фан-арте и коротких видеочелленджах.|Цвет волос Юды меняется вместе с её настроением. Отправляйтесь с Юдой и белым кроликом Тони в замок Моно.|Рисованные музыкальные клипы и анимационные истории о жителях Хэппи-Тауна.|Ровер выбирает нужный каждому другу листочек клевера. Откройте для себя сказку из восьми глав вместе с друзьями Ровера.""".splitlines()]
+          urls={'ko':base+'/',**{a[0]:base+'/'+a[0].lower()+'/' for a in rows}}
+          alternates=''.join(f'<link rel="alternate" hreflang="{k}" href="{v}">' for k,v in {**urls,'x-default':base+'/'}.items())
+          links=' · '.join(f'<a href="{urls[k]}" hreflang="{k}" lang="{k}">{n}</a>' for k,n in [('ko','한국어')]+[x[:2] for x in rows])
+          home=Path('index.html')
+          src=home.read_text()
+          def replace(s,tag,anchor,value):
+              a,b='<!-- '+tag+' -->','<!-- end '+tag+' -->'
+              s=re.sub(re.escape(a)+'.*?'+re.escape(b),'',s,flags=re.S)
+              assert anchor in s
+              return s.replace(anchor,a+value+b+anchor,1)
+          src=replace(src,'languages','</head>',alternates)
+          src=replace(src,'language-menu','<footer','<nav aria-label="언어 선택" style="padding:25px 5%;text-align:center;line-height:2.4;background:#fff;color:#383258;font-size:16px">'+links+'</nav>')
+          home.write_text(src)
+          videos=json.loads(Path('.github/public-videos.json').read_text())
+          esc=html.escape
+          css="""*{box-sizing:border-box}body{margin:auto;padding:28px 5%;max-width:1100px;color:#292340;background:#fffaf0;font:18px/1.6 system-ui,sans-serif;overflow-wrap:anywhere}a{color:#463882;font-weight:650;text-decoration:none}a:hover{text-decoration:underline}header{background:#ffe3c5;padding:clamp(22px,5vw,60px);border-radius:32px;margin:26px 0}header img{width:72px}h1{font-size:clamp(32px,5vw,62px);line-height:1.12;margin:12px 0}h2{margin:36px 0 16px}section{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr))}section a{background:white;border-radius:20px;padding:14px;text-align:center}section img{width:100%;height:190px;object-fit:contain}article{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(235px,100%),1fr))}article img{width:100%;border-radius:18px;aspect-ratio:16/9;object-fit:cover}nav{font-size:15px;line-height:2.3}footer{margin:40px 0}header a{display:inline-block;padding:10px 22px;border-radius:24px;background:#312458;color:white}"""
+          for row in rows:
+              lang,n,official,characters,latest,watch=row[:6]
+              intro,story=row[offset:offset+2]
+              assert story
+              target=Path(lang.lower())/'index.html'
+              target.parent.mkdir(exist_ok=True)
+              if target.exists():assert 'data-auto-localized' in target.read_text()
+              people=''.join(f'<a href="/characters/{slug}/"><img alt="{label}" src="{pic}">{label}</a>' for slug,label,pic in cast)
+              cards=''.join(f'<a href="/watch/{i}/"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/{i}/hqdefault.jpg"><time>{d}</time><br><span lang="ko">{esc(t)}</span></a>' for i,(t,d,l) in list(videos.items())[:6])
+              schema=json.dumps({'@context':'https://schema.org','@type':'WebPage','url':urls[lang],'inLanguage':lang,'name':brand+' | '+official,'description':intro,'isPartOf':{'@id':base+'/#website'}},ensure_ascii=False)
+              target.write_text(f'''<!doctype html><html lang="{lang}" data-auto-localized><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{brand} | {official}</title><meta name="description" content="{esc(intro)}"><link rel="canonical" href="{urls[lang]}">{alternates}<link rel="icon" href="{logo}"><meta property="og:title" content="{brand} | {official}"><meta property="og:description" content="{esc(intro)}"><meta property="og:url" content="{urls[lang]}"><meta property="og:image" content="{base+logo}"><script type="application/ld+json">{schema}</script><style>{css}</style></head>
+          <body><nav>{links}</nav><main><header><img src="{logo}" alt=""><div>{official}</div><h1>{brand}</h1><p>{intro}</p><a href="https://www.youtube.com/@{handle}">{watch} ↗</a></header><h2>{characters}</h2><p>{story}</p><section>{people}</section><h2><a href="/videos.html">{latest} →</a></h2><article>{cards}</article></main><footer><a href="/">{brand} · 한국어</a></footer></body></html>''')
+          state=Path('.github/search-state.json')
+          previous=json.loads(state.read_text()) if state.exists() else {}
+          today=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date().isoformat()
+          pages={}
+          for p in Path('.').rglob('*.html'):
+              if p.is_symlink() or any(s.startswith('.') for s in p.parts):continue
+              u='/'+str(p).removesuffix('index.html') if p.name=='index.html' else '/'+str(p)
+              if 'noindex' in p.read_text().lower():continue
+              digest=hashlib.sha256(p.read_bytes()).hexdigest()
+              old=previous.get(u)
+              pages[u]=old if old and old[0]==digest else [digest,today if previous or u=="/" or base+u in urls.values() else ""]
+          assert '/' in pages and '/videos.html' in pages
+          changes=sorted(u for u in set(previous)|set(pages) if previous.get(u)!=pages.get(u))
+          ns='http://www.sitemaps.org/schemas/sitemap/0.9'
+          ET.register_namespace('',ns)
+          root=ET.Element('{'+ns+'}urlset')
+          for u,(_,d) in sorted(pages.items()):
+              node=ET.SubElement(root,'url')
+              ET.SubElement(node,'loc').text=base+u
+              if d:ET.SubElement(node,'lastmod').text=d
+          ET.indent(root)
+          ET.ElementTree(root).write('sitemap.xml',encoding='utf-8',xml_declaration=True)
+          Path('/tmp/catalog.json').write_text(json.dumps(pages,sort_keys=True))
+          Path('/tmp/changes.json').write_text(json.dumps(dict(host=host,key=key,keyLocation=base+'/'+key+'.txt',urlList=[base+u for u in changes])))
+          print('Languages',len(urls),'pages',len(pages),'changed',len(changes))
+          
+          PY
+      - name: Publish sitemap and translations
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- index.html sitemap.xml bc935ba847944db7ad9a7190edb017c6.txt en ja zh-hans zh-hant es pt-br vi id th ru
+          if ! git diff --cached --quiet; then
+            git commit -m "Update translated landing pages and sitemap"
+            git push origin HEAD:main
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          fi
+      - name: Notify IndexNow after the public site updates
+        run: |
+          python3 - <<'PY'
+          import json,urllib.request as net,urllib.error,time,sys
+          from pathlib import Path
+          p=json.loads(Path('/tmp/changes.json').read_text())
+          if not p['urlList']:sys.exit(0)
+          for attempt in range(24):
+              try:
+                  with net.urlopen(p['keyLocation'],timeout=10) as r:assert r.read().decode().strip()==p['key']
+                  with net.urlopen('https://'+p['host']+'/sitemap.xml?build='+str(attempt),timeout=12) as r:assert r.read()==Path('sitemap.xml').read_bytes()
+                  break
+              except (AssertionError,OSError):time.sleep(10)
+          else:raise RuntimeError('Public sitemap or verification file pending')
+          request=net.Request('https://api.indexnow.org/indexnow',data=json.dumps(p).encode(),headers={'Content-Type':'application/json; charset=utf-8'})
+          with net.urlopen(request,timeout=30) as response:
+              print('IndexNow HTTP',response.status,'URLs',len(p['urlList']))
+              assert response.status in (200,202)
+          PY
+          cp /tmp/catalog.json .github/search-state.json
+          git add .github/search-state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Record successful search submission"
+            git push origin HEAD:main
+          fi
