@@ -222,3 +222,29 @@ html[data-view][data-studio=oni] main>header,html[data-view][data-studio=oni] .p
 #top .languageSlot:focus-within{outline:2px solid var(--tone)}
 #top .languageSlot .langPick{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
 @media(max-width:800px){#top .languageSlot{position:absolute;top:5px;right:10px;width:76px;height:36px;font-size:13px}}
+
+/* Language menus and reading rhythm */
+html[data-studio] .locales{display:block;text-align:center;margin:12px auto;max-width:960px;padding-inline:12px}
+html[data-studio] .locales summary{display:none}
+html[data-studio] .locales nav:has(a[lang]){display:flex!important;justify-content:center;flex-wrap:wrap!important;white-space:normal;position:static!important;height:auto!important;gap:2px;padding:8px 0!important;margin:auto;overflow:visible;background:transparent;box-shadow:none}
+html[data-studio] .locales nav a[lang]{margin:0;padding:0 8px;white-space:nowrap;letter-spacing:0}
+html[data-studio] .application{display:block;flex-basis:100%;margin:14px auto 0;padding:0 8px;font-size:13px;line-height:1.65;letter-spacing:0;color:#575860;text-align:center;text-wrap:balance}
+.application bdi{white-space:nowrap;font-variant-numeric:tabular-nums}
+html[data-studio] :is(h1,h2,h3){text-wrap:balance;overflow-wrap:anywhere}
+html[data-studio] :is(main p,article p,.clips span){text-wrap:pretty;overflow-wrap:anywhere}
+html[data-studio]:lang(ko) :is(h1,h2,h3,p,.clips span){word-break:keep-all;overflow-wrap:anywhere}
+html[data-studio]:is(:lang(ja),:lang(zh)) :is(h1,h2,h3,p){word-break:normal;line-break:strict;letter-spacing:0}
+html[data-studio]:lang(th) :is(h1,h2,h3,p,a){letter-spacing:0;line-height:1.6}
+html[data-view=watch] main h1{font-size:clamp(22px,3vw,38px);line-height:1.32;margin:16px 0 22px}
+html[data-view=watch][data-long] main h1{font-size:clamp(19px,2.4vw,30px);line-height:1.48;letter-spacing:-.015em}
+html[data-view=watch] main p{line-height:1.75}
+html[data-view] main :is(small,time,a){overflow-wrap:anywhere}
+#top .clips a{min-width:0}
+#top .clips span{display:block;overflow:visible;-webkit-line-clamp:unset}
+@media(max-width:1000px){
+html[data-studio] .locales summary{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:42px;padding:0 16px;border:1px solid #dddde0;border-radius:12px;font-size:15px;font-weight:600;color:#36363b;cursor:pointer;background:white}
+.locales summary::-webkit-details-marker{display:none}
+.locales summary:after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg)}
+.locales[open] summary:after{transform:translateY(2px) rotate(225deg)}
+html[data-view=watch] main{margin:12px auto 24px}
+}

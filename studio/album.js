@@ -37,3 +37,9 @@ if(list&&list.children.length>10){
  input.oninput=filter;all('.filters button').forEach(b=>b.addEventListener('click',()=>queueMicrotask(filter)));filter()
 }
 })();
+
+document.querySelectorAll('details.locales').forEach(box=>{
+ const narrow=matchMedia('(max-width:1000px)');
+ const adapt=()=>{box.open=!narrow.matches};
+ adapt();narrow.addEventListener('change',adapt);
+});
