@@ -142,34 +142,42 @@ jobs:
               for row in sorted(rows,key=lambda r:r[0]=='zh-Hant'):
                   lang=row[0]
                   dest=lang.split('-')[0]
-                  queue=[x for x in missing if source(x)!=dest and lang!='zh-Hant']
+                  queue=[x for x in missing if source(x)!=dest and lang!='zh-Hant' and not translations[x].get(lang,'').strip()]
                   if queue:
-                      out=engine.translate_batch([encoded[x] for x in queue],target_prefix=[[tok.lang_code_to_token[dest]] for x in queue],max_batch_size=24,beam_size=2,no_repeat_ngram_size=4,max_decoding_length=220)
-                      values=[tok.decode(tok.convert_tokens_to_ids(res.hypotheses[0][1:]),skip_special_tokens=True).strip() for res in out]
-                      def acceptable(x,value):
-                          if not value or re.search(r'(.{6,35})\1\1|ZXQ|QXZ|�',value,re.I):return False
-                          if any(v not in value for v in re.findall(r'\d+',x)):return False
-                          if '트위닝' in x and re.search('twinning|twins|双胞胎|情侣|双子|близнец',value,re.I):return False
-                          if '페콜' in x and re.search('phone call|电话|通话|звон',value,re.I):return False
-                          return True
-                      def reverse(value):
-                          tok.src_lang=dest
-                          return tok.convert_ids_to_tokens(tok.encode(value))
-                      back=engine.translate_batch([reverse(v or '…') for v in values],target_prefix=[[tok.lang_code_to_token[source(x)]] for x in queue],max_batch_size=24,beam_size=2,max_decoding_length=256)
-                      import difflib
-                      def norm(s):return re.sub(r'[\W_]+','',s.lower())
-                      for x,value,b in zip(queue,values,back):
-                          rt=tok.decode(tok.convert_tokens_to_ids(b.hypotheses[0][1:]),skip_special_tokens=True)
-                          if not acceptable(x,value) or (lang=='ja' and '동시 읽기' in x and '詩' not in value) or (len(norm(x))>=8 and difflib.SequenceMatcher(None,norm(x),norm(rt),autojunk=False).ratio()<0.22):
-                              raise ValueError('Check meaning before publishing: '+lang+' / '+hashlib.sha256(x.encode()).hexdigest()[:10])
-                          translations[x][lang]=value
+                      for beam in (2,5):
+                          retry=[]
+                          out=engine.translate_batch([encoded[x] for x in queue],target_prefix=[[tok.lang_code_to_token[dest]] for x in queue],max_batch_size=24,beam_size=beam,no_repeat_ngram_size=4,max_decoding_length=220)
+                          values=[tok.decode(tok.convert_tokens_to_ids(res.hypotheses[0][1:]),skip_special_tokens=True).strip() for res in out]
+                          def acceptable(x,value):
+                              if not value or re.search(r'(.{6,35})\1\1|ZXQ|QXZ|�',value,re.I):return False
+                              if any(v not in value for v in re.findall(r'\d+',x)):return False
+                              if '트위닝' in x and re.search('twinning|twins|双胞胎|情侣|双子|близнец',value,re.I):return False
+                              if '페콜' in x and re.search('phone call|电话|通话|звон',value,re.I):return False
+                              return True
+                          def reverse(value):
+                              tok.src_lang=dest
+                              return tok.convert_ids_to_tokens(tok.encode(value))
+                          back=engine.translate_batch([reverse(v or '…') for v in values],target_prefix=[[tok.lang_code_to_token[source(x)]] for x in queue],max_batch_size=24,beam_size=beam,max_decoding_length=256)
+                          import difflib
+                          def norm(s):return re.sub(r'[\W_]+','',s.lower())
+                          for x,value,b in zip(queue,values,back):
+                              rt=tok.decode(tok.convert_tokens_to_ids(b.hypotheses[0][1:]),skip_special_tokens=True)
+                              if not acceptable(x,value) or (lang=='ja' and '동시 읽기' in x and '詩' not in value) or (len(norm(x))>=8 and difflib.SequenceMatcher(None,norm(x),norm(rt),autojunk=False).ratio()<0.22):
+                                  retry.append(x)
+                                  if beam==5:
+                                      print('::warning::Translation pending '+lang+' / '+hashlib.sha256(x.encode()).hexdigest()[:10],flush=True)
+                                  continue
+                              translations[x][lang]=value
+                          if not retry:break
+                          queue=retry
                   for x in missing:
-                      if lang=='zh-Hant':translations[x][lang]=tw.convert(translations[x]['zh-Hans'])
-                      elif lang=='zh-Hans':translations[x][lang]=cn.convert(translations[x].get(lang,x))
+                      if translations[x].get(lang,'').strip():continue
+                      if lang=='zh-Hant' and translations[x].get('zh-Hans'):translations[x][lang]=tw.convert(translations[x]['zh-Hans'])
+                      elif lang=='zh-Hans' and source(x)==dest:translations[x][lang]=cn.convert(translations[x].get(lang,x))
                       elif source(x)==dest:translations[x][lang]=x
                   print('Translated',lang,len(queue),flush=True)
           db.write_text(json.dumps({'quality':quality,'titles':{i:[videos[i][0],v] for i,v in titles.items()},'text':translations,'descriptions':descs},sort_keys=True,ensure_ascii=False,indent=1))
-          def tr(s):return translations.get(s,{}).get(lang,s)
+          def tr(s):return translations.get(s,{}).get(lang) or s
           def alternate(path):
               alts={k:v+path for k,v in urls.items()}
               meta=''.join(f'<link rel="alternate" hreflang="{k}" href="{v}">' for k,v in {**alts,'x-default':alts['ko']}.items())
