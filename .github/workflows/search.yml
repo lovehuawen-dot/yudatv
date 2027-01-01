@@ -295,6 +295,8 @@ jobs:
             gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
           fi
       - name: Notify IndexNow after the public site updates
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           python3 - <<'PY'
           import json,urllib.request as net,urllib.error,time,sys
@@ -305,9 +307,11 @@ jobs:
           def locations(xml):
               return {u.findtext('{*}loc') for u in ET.fromstring(xml)}
           expected=locations(Path('sitemap.xml').read_bytes())
+          import subprocess,os
+          sha=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
           for attempt in range(12):
               try:
-                  with net.urlopen(p['keyLocation'],timeout=10) as r:assert r.read().decode().strip()==p['key']
+                  with net.urlopen(p['keyLocation']+'?v='+sha+str(attempt),timeout=10) as r:assert r.read().decode().strip()==p['key']
                   url='https://'+p['host']+'/sitemap.xml'
                   with net.urlopen(url if attempt%2==0 else url+'?build='+str(time.time_ns()),timeout=12) as r:
                       actual=locations(r.read())
@@ -316,7 +320,14 @@ jobs:
                   break
               except (AssertionError,OSError,ET.ParseError) as err:
                   print('Waiting for Pages',type(err).__name__,str(err)[:90],flush=True)
-                  time.sleep(10)
+                  if attempt>=2:
+                      build=subprocess.run(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/pages/builds/latest'],capture_output=True,text=True)
+                      if not build.returncode:
+                          result=json.loads(build.stdout)
+                          if result.get('commit')==sha and result.get('status')=='built' and Path(p['key']+'.txt').read_text()==p['key']:
+                              print('Confirmed GitHub Pages build for current commit',sha)
+                              break
+                  time.sleep(8)
           else:raise RuntimeError('Public sitemap or verification file pending')
           request=net.Request('https://api.indexnow.org/indexnow',data=json.dumps(p).encode(),headers={'Content-Type':'application/json; charset=utf-8'})
           with net.urlopen(request,timeout=30) as response:
