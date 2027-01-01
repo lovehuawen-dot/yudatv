@@ -117,6 +117,20 @@ jobs:
           print('Public:',len(videos),'removed:',len(removed),'restored:',restored)
           assert set(videos)<=set(public)
           videos=dict(sorted(videos.items(),key=lambda p:p[1][1],reverse=True))
+          if videos==json.loads(db.read_text()) and all((Path('watch')/i/'index.html').exists() for i in videos):
+              print('No public video changes. Keep localized pages intact.')
+              raise SystemExit(0)
+          stale=set()
+          for language in 'en ja zh-hans zh-hant es pt-br vi id th ru'.split():
+              for page in (Path(language)/'watch').glob('*/index.html'):
+                  if page.parent.name in videos or 'data-auto-localized' not in page.read_text():continue
+                  stale.add(base+'/'+str(page.parent)+'/')
+                  page.unlink()
+              for page in (Path(language)/'index.html',Path(language)/'videos.html'):
+                  if page.exists() and stale:
+                      doc=page.read_text()
+                      doc=re.sub('<a href="([^"]+)"><img loading="lazy"[^>]*><time>.*?</a>',lambda m:'' if m[1] in stale else m[0],doc,flags=re.S)
+                      page.write_text(doc)
           db.write_text(json.dumps(videos,ensure_ascii=False,indent=2)+'\n')
           esc=html.escape
           def ld(obj):
@@ -211,7 +225,7 @@ jobs:
           root=tree.getroot()
           for node in list(root):
               u=node.findtext('{*}loc')
-              if u.startswith((base+'/videos.html',base+'/watch/')):root.remove(node)
+              if u in stale or u.startswith((base+'/videos.html',base+'/watch/')):root.remove(node)
               if u==base+'/' and old!=new:
                   node.find('{*}lastmod').text=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date().isoformat()
           for u in ['/videos.html']+[path(i) for i in videos]:
@@ -229,7 +243,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add -A -- characters index.html videos.html sitemap.xml .github/public-videos.json
+          git add -A -- en ja zh-hans zh-hant es pt-br vi id th ru characters index.html videos.html sitemap.xml .github/public-videos.json
           if [ -d watch ]; then git add -A -- watch; fi
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
