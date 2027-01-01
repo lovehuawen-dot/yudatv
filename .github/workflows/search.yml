@@ -17,14 +17,15 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v6
         with:
           ref: main
       - name: Localize and track public pages
         run: |
-          python3 - <<'PY'
+          export HF_HUB_DISABLE_XET=1 HF_HUB_DOWNLOAD_TIMEOUT=120
+          python3 -u - <<'PY'
           from pathlib import Path
           import json, re, html, hashlib, datetime, xml.etree.ElementTree as ET
           host,brand,handle,logo,cast,offset=["yudatv.com","YUDA TV · 유다TV","yudatv_official","/assets/logo-yudatv.png",[["yuda","Yuda","/assets/char-yuda.jpg"],["toni","Toni","/assets/char-toni.jpg"],["slime","Color Slime","/assets/char-slime.jpg"],["mono","Mono","/assets/char-mono.jpg"]],6]
@@ -57,6 +58,117 @@ jobs:
           home.write_text(src)
           videos=json.loads(Path('.github/public-videos.json').read_text())
           esc=html.escape
+          import subprocess,sys,urllib.request as http,concurrent.futures
+          from html.parser import HTMLParser
+          db=Path('.github/languages.json')
+          cache=json.loads(db.read_text()) if db.exists() else {}
+          descs={i:v for i,v in cache.get('descriptions',{}).items() if i in videos}
+          cid='UCsY5k6ZIEagKSTnsCZP4ULA'
+          try:
+              feed=ET.fromstring(http.urlopen('https://www.youtube.com/feeds/videos.xml?channel_id='+cid,timeout=15).read())
+              for e in feed.findall('{*}entry'):
+                  i=e.findtext('{*}videoId')
+                  if i in videos and e.findtext('{*}channelId')==cid:
+                      descs[i]=e.findtext('.//{*}description') or ''
+          except OSError: pass
+          def metadata(i):
+              try:
+                  with http.urlopen('https://www.youtube.com/watch?v='+i,timeout=10) as stream:
+                      page=stream.read().decode()
+                  data=json.JSONDecoder().raw_decode(page.split('var ytInitialPlayerResponse = ',1)[1])[0]['videoDetails']
+                  if data['channelId']==cid and data['videoId']==i and not data.get('isPrivate') and not data.get('isUnlisted'):
+                      descs[i]=data.get('shortDescription','')
+              except Exception: pass
+          with concurrent.futures.ThreadPoolExecutor(4) as pool:
+              list(pool.map(metadata,[i for i in videos if i not in descs]))
+          print('Public descriptions retrieved',len(descs),'nonempty',sum(bool(x) for x in descs.values()),flush=True)
+          class Profile(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.lines=[]
+                  self.t=None
+                  self.pic=''
+              def handle_starttag(self,t,attrs):
+                  if t=='img' and dict(attrs).get('class')=='portrait':self.pic=dict(attrs)['src']
+                  if t in ('h1','h2','p','figcaption'):self.t=t
+                  if t=='a':self.t=None
+              def handle_endtag(self,t):
+                  if t==self.t:self.t=None
+              def handle_data(self,x):
+                  if self.t and x.strip():self.lines.append(x.strip())
+          profiles={}
+          for file in sorted(Path('characters').glob('*/index.html')):
+              p=Profile()
+              p.feed(file.read_text())
+              assert p.pic.startswith('/assets/') and len(p.lines)>1,file
+              profiles[file.parent.name]=(p.pic,p.lines)
+          names={a:b for a,b,c in cast}
+          def parts(d):
+              return [s.strip() for s in re.split(r'(\n|https?://\S+|[@#]\S+)',d) if s.strip()]
+          texts=set(t for t,d,l in videos.values())|{x for pic,lines in profiles.values() for x in lines}|{x for v in descs.values() for x in parts(v)}
+          def source(x):
+              if x.startswith(('#','@','http')):return None
+              if re.search('[가-힣]',x):return 'ko'
+              if re.search('[ぁ-ヿ]',x):return 'ja'
+              if re.search('[一-鿿]',x):return 'zh'
+              if re.search('[A-Za-z]{2}',x):return 'en'
+          translations={s:cache.get('text',{}).get(s,{}) for s in sorted(texts)}
+          missing=[x for x in translations if source(x) and len(translations[x])<len(rows)]
+          if missing:
+              def pip(*args):subprocess.run([sys.executable,'-m','pip','install','-q',*args],check=True)
+              pip('torch==2.8.0','--index-url','https://download.pytorch.org/whl/cpu')
+              pip('transformers==4.55.4','sentencepiece==0.2.1','ctranslate2==4.6.0','opencc-python-reimplemented==0.1.7')
+              import ctranslate2,opencc
+              from transformers import M2M100Tokenizer
+              model='facebook/m2m100_418M'
+              tok=M2M100Tokenizer.from_pretrained(model)
+              ctranslate2.converters.TransformersConverter(model).convert('/tmp/m2m',quantization='int8')
+              engine=ctranslate2.Translator('/tmp/m2m',device='cpu',compute_type='int8',intra_threads=4)
+              tw=opencc.OpenCC('s2t')
+              cn=opencc.OpenCC('t2s')
+              def encode(x):
+                  tok.src_lang=source(x)
+                  return tok.convert_ids_to_tokens(tok.encode(x))
+              encoded={x:encode(x) for x in missing}
+              for row in sorted(rows,key=lambda r:r[0]=='zh-Hant'):
+                  lang=row[0]
+                  dest=lang.split('-')[0]
+                  queue=[x for x in missing if source(x)!=dest and lang!='zh-Hant']
+                  if queue:
+                      out=engine.translate_batch([encoded[x] for x in queue],target_prefix=[[tok.lang_code_to_token[dest]] for x in queue],max_batch_size=24,beam_size=2,no_repeat_ngram_size=4,max_decoding_length=220)
+                      for x,result in zip(queue,out):
+                          value=tok.decode(tok.convert_tokens_to_ids(result.hypotheses[0][1:]),skip_special_tokens=True).strip()
+                          translations[x][lang]=value or x
+                  for x in missing:
+                      if lang=='zh-Hant':translations[x][lang]=tw.convert(translations[x]['zh-Hans'])
+                      elif lang=='zh-Hans':translations[x][lang]=cn.convert(translations[x].get(lang,x))
+                      elif source(x)==dest:translations[x][lang]=x
+                  print('Translated',lang,len(queue),flush=True)
+          db.write_text(json.dumps({'text':translations,'descriptions':descs},sort_keys=True,ensure_ascii=False,indent=1))
+          def tr(s):return translations[s].get(lang,s)
+          def alternate(path):
+              alts={k:v+path for k,v in urls.items()}
+              meta=''.join(f'<link rel="alternate" hreflang="{k}" href="{v}">' for k,v in {**alts,'x-default':alts['ko']}.items())
+              nav=' · '.join(f'<a href="{alts[k]}" lang="{k}">{label}</a>' for k,label in [('ko','한국어')]+[r[:2] for r in rows])
+              return meta,nav
+          def detail(path,title,desc,pic,body,extra):
+              out=Path(lang.lower())/path
+              if path.endswith('/'):out=out/'index.html'
+              out.parent.mkdir(parents=True,exist_ok=True)
+              url=urls[lang]+path
+              meta,nav=alternate(path)
+              image=base+pic if pic.startswith('/') else pic
+              ld=json.dumps({'@context':'https://schema.org','name':title,'description':desc,'url':url,'inLanguage':lang,**extra},ensure_ascii=False).replace('<',r'\u003c')
+              out.write_text(f'''<!doctype html><html lang="{lang}" data-auto-localized><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | {brand}</title><link rel="canonical" href="{url}">{meta}<meta name="description" content="{esc(desc[:300])}"><meta property="og:title" content="{esc(title)}"><meta property="og:image" content="{image}"><meta property="og:url" content="{url}"><script type="application/ld+json">{ld}</script><style>{css}main{{max-width:850px;margin:auto}}main>img{{max-height:440px;width:100%;object-fit:contain;border-radius:20px}}p{{white-space:pre-line}}</style></head><body><nav>{nav}</nav><main><a href="{urls[lang]}">← {brand}</a><h1>{esc(title)}</h1>{body}<footer><a href="{urls[lang]}videos.html">{latest}</a> · <a href="{urls[lang]}#cast">{characters}</a></footer></main></body></html>''')
+          for folder in ['watch','characters']:
+              for file in Path(folder).glob('*/index.html'):
+                  path=str(file.parent)+'/'
+                  meta,nav=alternate(path)
+                  original=file.read_text()
+                  if '<footer' in original:
+                      original=replace(original,'locales','</head>',meta)
+                      file.write_text(replace(original,'locale-menu','<footer','<nav style="display:block;position:static;line-height:2.5;text-align:center;flex-wrap:wrap;height:auto">'+nav+'</nav>'))
+          
           css="""*{box-sizing:border-box}body{margin:auto;padding:28px 5%;max-width:1100px;color:#292340;background:#fffaf0;font:18px/1.6 system-ui,sans-serif;overflow-wrap:anywhere}a{color:#463882;font-weight:650;text-decoration:none}a:hover{text-decoration:underline}header{background:#ffe3c5;padding:clamp(22px,5vw,60px);border-radius:32px;margin:26px 0}header img{width:72px}h1{font-size:clamp(32px,5vw,62px);line-height:1.12;margin:12px 0}h2{margin:36px 0 16px}section{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr))}section a{background:white;border-radius:20px;padding:14px;text-align:center}section img{width:100%;height:190px;object-fit:contain}article{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(235px,100%),1fr))}article img{width:100%;border-radius:18px;aspect-ratio:16/9;object-fit:cover}nav{font-size:15px;line-height:2.3}footer{margin:40px 0}header a{display:inline-block;padding:10px 22px;border-radius:24px;background:#312458;color:white}"""
           for row in rows:
               lang,n,official,characters,latest,watch=row[:6]
@@ -65,11 +177,31 @@ jobs:
               target=Path(lang.lower())/'index.html'
               target.parent.mkdir(exist_ok=True)
               if target.exists():assert 'data-auto-localized' in target.read_text()
-              people=''.join(f'<a href="/characters/{slug}/"><img alt="{label}" src="{pic}">{label}</a>' for slug,label,pic in cast)
-              cards=''.join(f'<a href="/watch/{i}/"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/{i}/hqdefault.jpg"><time>{d}</time><br><span lang="ko">{esc(t)}</span></a>' for i,(t,d,l) in list(videos.items())[:6])
+              for file in target.parent.glob('watch/*/index.html'):
+                  if file.parent.name not in videos and 'data-auto-localized' in file.read_text():file.unlink()
+              people=''
+              for slug,(pic,lines) in profiles.items():
+                  label=names.get(slug,tr(lines[0]))
+                  path='characters/'+slug+'/'
+                  people+=f'<a href="{urls[lang]+path}"><img loading="lazy" alt="" src="{pic}">{esc(label)}</a>'
+                  paragraphs=''.join('<p>'+esc(tr(x))+'</p>' for x in lines[1:])
+                  detail(path,label,tr(lines[1]),pic,f'<img src="{pic}" alt="{esc(label)}"><small lang="ko">{esc(lines[0])}</small>'+paragraphs,{'@type':'ProfilePage','mainEntity':{'@type':'Thing','name':label,'image':base+pic}})
+              items=[]
+              for i,(t,d,l) in videos.items():
+                  assert re.fullmatch('[A-Za-z0-9_-]{11}',i)
+                  path='watch/'+i+'/'
+                  pic='https://i.ytimg.com/vi/'+i+'/hqdefault.jpg'
+                  title=tr(t)
+                  desc=' '.join(tr(x) for x in parts(descs.get(i,''))) or title+' · '+intro
+                  yt='https://www.youtube.com/watch?v='+i
+                  body=f'<img src="{pic}" alt=""><p><time>{esc(d)}</time> {esc(l)} · <a href="{yt}">{watch} ↗</a></p><p>{esc(desc)}</p><small dir="auto">{esc(t)}</small>'
+                  detail(path,title,desc,pic,body,{'@type':'VideoObject','uploadDate':d,'thumbnailUrl':pic,'sameAs':yt,'embedUrl':'https://www.youtube.com/embed/'+i})
+                  items.append(f'<a href="{urls[lang]+path}"><img loading="lazy" alt="" src="{pic}"><time>{esc(d)}</time><br>{esc(title)}</a>')
+              cards=''.join(items[:6])
+              detail('videos.html',latest,intro,logo,'<article>'+''.join(items)+'</article>',{'@type':'CollectionPage'})
               schema=json.dumps({'@context':'https://schema.org','@type':'WebPage','url':urls[lang],'inLanguage':lang,'name':brand+' | '+official,'description':intro,'isPartOf':{'@id':base+'/#website'}},ensure_ascii=False)
               target.write_text(f'''<!doctype html><html lang="{lang}" data-auto-localized><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{brand} | {official}</title><meta name="description" content="{esc(intro)}"><link rel="canonical" href="{urls[lang]}">{alternates}<link rel="icon" href="{logo}"><meta property="og:title" content="{brand} | {official}"><meta property="og:description" content="{esc(intro)}"><meta property="og:url" content="{urls[lang]}"><meta property="og:image" content="{base+logo}"><script type="application/ld+json">{schema}</script><style>{css}</style></head>
-          <body><nav>{links}</nav><main><header><img src="{logo}" alt=""><div>{official}</div><h1>{brand}</h1><p>{intro}</p><a href="https://www.youtube.com/@{handle}">{watch} ↗</a></header><h2>{characters}</h2><p>{story}</p><section>{people}</section><h2><a href="/videos.html">{latest} →</a></h2><article>{cards}</article></main><footer><a href="/">{brand} · 한국어</a></footer></body></html>''')
+          <body><nav>{links}</nav><main><header><img src="{logo}" alt=""><div>{official}</div><h1>{brand}</h1><p>{intro}</p><a href="https://www.youtube.com/@{handle}">{watch} ↗</a></header><h2 id="cast">{characters}</h2><p>{story}</p><section>{people}</section><h2><a href="{urls[lang]}videos.html">{latest} →</a></h2><article>{cards}</article></main><footer><a href="/">{brand} · 한국어</a></footer></body></html>''')
           state=Path('.github/search-state.json')
           previous=json.loads(state.read_text()) if state.exists() else {}
           today=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date().isoformat()
@@ -103,7 +235,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- index.html sitemap.xml bc935ba847944db7ad9a7190edb017c6.txt en ja zh-hans zh-hant es pt-br vi id th ru
+          git add -A -- .github/languages.json characters watch index.html sitemap.xml bc935ba847944db7ad9a7190edb017c6.txt en ja zh-hans zh-hant es pt-br vi id th ru
           if ! git diff --cached --quiet; then
             git commit -m "Update translated landing pages and sitemap"
             git push origin HEAD:main
