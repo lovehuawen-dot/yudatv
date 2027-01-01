@@ -482,10 +482,10 @@ jobs:
           TXlcF09VGXrptNsqE59Bbo9xzSV//bS4v0Lmxxyvriyt0UTLOo3azR7wWbb9eUU7wXjwK2SA1pO8XQLAttmQhpeQ8P7lmsNqlPBUG6xjxbIuSQmZUsuUNV7ivAoKo1e5ACkbxDmYoqwMtXHyEP+EmQbg4gqrsuX+aPrPZa3xQMry2+eVoDlkD9KAP2U329XCo1ZVrO3COskEpyh1+BhjjhKIeVpswn99XF9NQUjZJ/OAqdQDIQgSy+6Lly
           wawJOL3oYkfuPK7MNf//dfj/1bxEzCgfR//vrX/w/yba5/DV4DAA==
           ''')))
-          quality.update(seed['videos'])
+          quality.update({i:[t,descs.get(i,''),v] for i,(t,_,v) in seed['videos'].items() if titles.get(i)==t})
           cache.setdefault('text',{}).update(seed['cast'])
           quality={i:e for i,e in quality.items() if i in titles and e[:2]==[titles[i],descs.get(i,'')]}
-          texts={x for t in titles.values() for x in parts(t)}|{x for pic,lines in profiles.values() for x in lines}|{x for v in descs.values() for x in parts(v)}
+          texts={x for i,t in titles.items() if i not in quality for x in parts(t)}|{x for pic,lines in profiles.values() for x in lines}|{x for i,v in descs.items() if i not in quality for x in parts(v)}
           def source(x):
               if x in ('요유즈','유다TV','오니클로버') or x.startswith(('#','@','http')):return None
               if re.search('[가-힣]',x):return 'ko'
@@ -531,7 +531,7 @@ jobs:
                       def norm(s):return re.sub(r'[\W_]+','',s.lower())
                       for x,value,b in zip(queue,values,back):
                           rt=tok.decode(tok.convert_tokens_to_ids(b.hypotheses[0][1:]),skip_special_tokens=True)
-                          if not acceptable(x,value) or (len(norm(x))>=8 and difflib.SequenceMatcher(None,norm(x),norm(rt),autojunk=False).ratio()<0.22):
+                          if not acceptable(x,value) or (lang=='ja' and '동시 읽기' in x and '詩' not in value) or (len(norm(x))>=8 and difflib.SequenceMatcher(None,norm(x),norm(rt),autojunk=False).ratio()<0.22):
                               raise ValueError('Check meaning before publishing: '+lang+' / '+hashlib.sha256(x.encode()).hexdigest()[:10])
                           translations[x][lang]=value
                   for x in missing:
@@ -540,7 +540,7 @@ jobs:
                       elif source(x)==dest:translations[x][lang]=x
                   print('Translated',lang,len(queue),flush=True)
           db.write_text(json.dumps({'quality':quality,'titles':{i:[videos[i][0],v] for i,v in titles.items()},'text':translations,'descriptions':descs},sort_keys=True,ensure_ascii=False,indent=1))
-          def tr(s):return translations[s].get(lang,s)
+          def tr(s):return translations.get(s,{}).get(lang,s)
           def alternate(path):
               alts={k:v+path for k,v in urls.items()}
               meta=''.join(f'<link rel="alternate" hreflang="{k}" href="{v}">' for k,v in {**alts,'x-default':alts['ko']}.items())
