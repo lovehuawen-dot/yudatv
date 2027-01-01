@@ -456,14 +456,14 @@ except Exception:
 def _display_title(i):
     v=_langtitles.get(i)
     raw=_videos.get(i,[None])[0] if _videos.get(i) else None
-    if oni and isinstance(v,list) and len(v)>1 and v[1].strip() and raw is not None and v[0]==raw:
+    if isinstance(v,list) and len(v)>1 and v[1].strip() and raw is not None and v[0]==raw:
         return v[1]
     return raw
-_card=re.compile(r'<a href="/watch/([A-Za-z0-9_-]{11})/"><img loading="lazy" src="https://i\.ytimg\.com/vi/\1/hqdefault\.jpg" alt="">(<small>.*?</small>)<span>(.*?)</span></a>')
+_card=re.compile(r'<a href="/watch/([A-Za-z0-9_-]{11})/"><img [^>]*?src="https://i\.ytimg\.com/vi/\1/hqdefault\.jpg"[^>]*>(<small>.*?</small>)<span>(.*?)</span></a>')
 def _fix_card(m):
     i=m.group(1)
-    t=_display_title(i) if oni else None
-    if t is None:
+    t=_display_title(i)
+    if not t:
         t=html.unescape(re.sub('<[^>]+>','',m.group(3)))
     e=_esc(t)
     return f'<a href="/watch/{i}/"><img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/{i}/hqdefault.jpg" alt="{e}">{m.group(2)}<span>{e}</span></a>'
@@ -493,7 +493,7 @@ for _f in Path('.').rglob('*.html'):
     _o=_s
     if _f.name in ('index.html','videos.html'):
         _s=_card.sub(_fix_card,_s)
-    if oni and _f.name=='videos.html':
+    if _f.name=='videos.html':
         _s=re.sub(r'(<script type="application/ld\+json">)(.*?)(</script>)',_fix_ld_list,_s,flags=re.S)
     _s=re.sub(r'<a href="([^"]+)"><img loading="lazy" alt="" src="([^"]+)"><time>([^<]*)</time><br>([^<]+)</a>',_alt_time,_s)
     _s=re.sub(r'<a href="([^"]+)"><img loading="lazy" alt="" src="([^"]+)">([^<]+)</a>',_alt_link,_s)
