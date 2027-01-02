@@ -11,6 +11,7 @@
   "7zTcNAr37HY": "구마 팬영상 풀버전 올리기 전에 살짝 보여드려여 🌈 @꿈의악마 #구마 #꿈의악마",
   "8Llh8w-r6ec": "집사TV 뮤지컬 ‘천사와 악마’ 강추해여!! 이거 만드느라 손이 아팠어여 😢 음원은 유해나님이에요. #집사TV뮤지컬",
   "AMl8jiNmFmg": "유다TV 첫 영상을 다시 만들어봤어여! 예전 버전이랑 비교하면 어디가 제일 달라 보이나여? 👀 #첫영상리메이크 #유다TV",
+  "ASu1YtE8t50": "1일 2영 야르(중간에 노래 이상해여) (@얼모하는먼지",
   "BabGuFQOfv0": "혜요랑 권루트 조합이에여 ❤️ 둘이 같이 있는 모습 어때여?",
   "BrI1uQWYkfg": "44교시 생존수업 ‘친구가 되고 싶었을 뿐인데!’ 3편이에여. 2편에 이어서 봐주세여! #44교시생존수업",
   "BtxhlwwlxN8": "44교시 생존수업 체육이 머리 다듬어봤어여^^ 어떤 머리가 더 어울리나여? #44교시생존수업",
@@ -2850,6 +2851,18 @@
   "#플레이리스트": {},
   "#훌라후프": {},
   ")": {},
+  "1 Day 2 Young Yareu (The song in the middle is weird) (": {
+   "en": "1 Day 2 Young Yareu (The song in the middle is weird) (",
+   "es": "1 día 2 Young Yareu (La canción en el medio es extraña) (",
+   "id": "1 Hari 2 Young Yareu (The song in the middle is strange) (",
+   "ja": "1日2日 若いヤレウ(中間の歌は奇妙です) (",
+   "pt-BR": "1 Dia 2 Young Yareu (A canção no meio é estranha) (",
+   "ru": "1 день 2 юный Яреу (Песня в середине странна) (",
+   "th": "1 วัน 2 Young Yareu (เพลงที่กลางเป็นแปลก) (",
+   "vi": "1 ngày 2 Young Yareu (The song in the middle is strange) (",
+   "zh-Hans": "1日 2 Young Yareu (中间的歌曲是奇怪的) (",
+   "zh-Hant": "1日 2 Young Yareu (中間的歌曲是奇怪的) ("
+  },
   "103님 팬아트 그렸어여!! ‘저는 INFP입니다’ 좋아하는 분들 같이 봐요.": {
    "ja": "ファンアート103!『私はINFPです』好きな人たちと一緒に見る。",
    "pt-BR": "Acho que é um pouco mais fácil! #103 Eu sou o que eu gosto de fazer.",
@@ -2879,6 +2892,18 @@
    "zh-Hans": "10B 视频!字幕...放弃了!",
    "zh-Hant": "10B 視頻!字幕...放棄了!"
   },
+  "1일 2영 야르(중간에 노래 이상해여) (": {
+   "en": "1 day 2 yuan (Songs in the middle)",
+   "es": "1 día 2 y 2 (Cantando en el medio)",
+   "id": "1 hari 2 Yin Yar (dalam pertengahan lagu aneh)",
+   "ja": "1日2日(中間の歌)",
+   "pt-BR": "1 dia 2 (a música é estranha no meio)",
+   "ru": "1 день 2 джинны (Песня в середине странная)",
+   "th": "1 วัน 2 ชิ้น (ในตอนกลางเพลงแปลก ๆ)",
+   "vi": "1 ngày 2 ngày (một bài hát kỳ lạ)",
+   "zh-Hans": "1日2日(中间奇怪的歌曲)",
+   "zh-Hant": "1日2日(中間奇怪的歌曲)"
+  },
   "200 subscribers! Thank you! ❤️ Full version coming soon": {
    "en": "200 subscribers! Thank you! ❤️ Full version coming soon",
    "ja": "200 サブスクリプション! ありがとう! ❤️ 完全版がすぐに来る",
@@ -2902,7 +2927,8 @@
    "en": "44th School of Survival: I just wanted to be a friend! 1st part, look here!",
    "es": "Quiero ser mi compañero en la clase de supervivencia de la 44a clase! 1a parte.",
    "ja": "44 生存レッスン「友達になりたかっただけ!」第1部 こっちから見てください!",
-   "ru": "44-й класс «Хотел бы быть другом!» - 1 ст."
+   "ru": "44-й класс «Хотел бы быть другом!» - 1 ст.",
+   "vi": "Chương 44: Tôi chỉ muốn trở thành một người bạn thôi! - Chương 1 - Hãy nhìn từ đây!"
   },
   "44교시 생존수업 ‘친구가 되고 싶었을 뿐인데!’ 3편이에여. 2편에 이어서 봐주세여!": {
    "ja": "生存レッスン44「友達になりたかった!」第3部で2番目に続いて見てください!"
@@ -2914,6 +2940,7 @@
   },
   "44교시 생존수업 체육이 머리 다듬어봤어여^^ 어떤 머리가 더 어울리나여?": {
    "en": "The 44th Grade of Survival Training: What hair is better?",
+   "id": "Beranda » Pelajaran » Pelajaran Ke-44 » Apa yang Lebih Baik Untuk Rambut?",
    "ja": "44年生の生存レッスンで頭を振り回す? どちらの頭が一番適している?",
    "ru": "В 44-м классе вы пробовали, а какая из них лучше?",
    "th": "44 หลักสูตรการออกกําลังกายการกู้สึกผมใดที่เหมาะกับผม?",
@@ -2927,6 +2954,7 @@
   "@ladymaris64)": {},
   "@멜로우TV": {},
   "@벨키": {},
+  "@얼모하는먼지": {},
   "@이다_팬앝대회": {},
   "@체시-chesi": {},
   "@팬앝대회연_치이요": {},
@@ -3000,6 +3028,7 @@
    "zh-Hant": "I just wanted to be friends! Part 1 < 44 生存課"
   },
   "I just wanted to be friends! Part 2 | 44교시 생존수업": {
+   "es": "I just wanted to be friends!Part 2   44o Curso de supervivencia",
    "id": "I just wanted to be friends! Part 2  44Kelas Ketertahanan",
    "ja": "I just wanted to be friends! Part 2 ラジオ 44 生存レッスン",
    "pt-BR": "I just wanted to be friends! parte 2  44a aula de sobrevivência",
@@ -3180,11 +3209,13 @@
    "en": "“I just wanted to be a friend!” 2nd part came! 44th class survival 1st story.",
    "id": "“Saya ingin menjadi teman!” 2 episode datang! 44 kelas survival 1 episode berikutnya.",
    "ja": "「友達になりたかっただけ!」第2話!第44回生存レッスン第1話。",
-   "pt-BR": "“Eu só queria ser um amigo!” 2a parte! 44a aula de sobrevivência 1a parte."
+   "pt-BR": "“Eu só queria ser um amigo!” 2a parte! 44a aula de sobrevivência 1a parte.",
+   "th": "“ฉันต้องการที่จะเป็นเพื่อน!” ส่วนที่ 2 มา! 44 บทเรียนการอยู่รอดบทเรียนที่ 1"
   },
   "“이거 좀 도와조!!!!!!” 멜님은 대체 무슨 일이에여 ㅋㅋㅋ": {
    "en": "“Help me!” said Mel, “What’s it?",
    "es": "¡Ayúdanos a esto!! ¡Qué es lo que está pasando!",
+   "id": "“Bantulah aku!” tanya Mel.",
    "pt-BR": "“Você tem que ajudar!” diz Mel, o que está acontecendo.",
    "ru": "«Помогите мне!» — «Мэль» — «Что это такое?»"
   },
@@ -3295,6 +3326,7 @@
   },
   "마피아게임 베이컨이에여 🥓 이번엔 베이컨이 꽤 잘 나온 것 같은데 어때여?": {
    "en": "I think Bacon is pretty good this time.",
+   "id": "Tapi, kali ini, saya pikir Bacon sudah cukup baik.",
    "ja": "マフィア・ゲーム・ベイコンは、今回、ベイコンがかなりうまくいったと思うのですが、どうですか?",
    "pt-BR": "Acho que, desta vez, o Bacon está muito bem, mas o que é?",
    "th": "บีคอนเกมบีคอนฉันคิดว่าบีค่อนข้างดีในครั้งนี้อย่างไร",
@@ -3303,6 +3335,7 @@
   },
   "메리 크리스마스! 🎄 그림으로 만든 짧은 트위닝 애니메이션": {
    "en": "Mary Christmas! <unk> Short Twin Animated Animation Made with Picture",
+   "es": "¡Mary Navidad! <unk> Animación animada de Twin cortos hecha con imágenes",
    "id": "Mary Christmas! ⭐ animasi animasi kembar pendek yang dibuat dengan gambar",
    "ja": "メアリークリスマス! ↓ 画像で作られた短いツインアニメーションアニメーション",
    "pt-BR": "Mary Natal! <unk> Animação de animação de casal curto feito com imagens",
@@ -3602,6 +3635,7 @@
   },
   "이번엔 손그림이에여! 다음에도 손으로 그린 그림 올려볼까여?": {
    "en": "Let’s take a picture with your hand next time?",
+   "id": "Lantas, kali ini kita akan lihat lagi gambar-gambar di tangan kita.",
    "ja": "次回は、手のひらで絵を描いてみませんか?",
    "pt-BR": "E aí, vamos fazer uma foto com as mãos?",
    "ru": "На следующий раз, на следующий раз – на рисунок, на рисунок.",
@@ -3624,6 +3658,8 @@
    "id": "Siapa sih yang mau menonton film ini? saya rasa tidak ada yang akan malu.",
    "ja": "誰かとビデオコラボーするの? 誰もいないと恥ずかしがるだろうか?",
    "pt-BR": "Você e eu não vamos ver o vídeo?Ninguém vai ter vergonha.",
+   "ru": "Кто-то из вас будет смотреть видео, если никто не скажет, что вам будет стыдно.",
+   "vi": "Có ai muốn xem video này không? không ai có thể làm gì thì tôi sẽ xấu hổ.",
    "zh-Hans": "和我一起看视频吗?如果没有人,我会感到羞愧。",
    "zh-Hant": "和我一起看視頻嗎?如果沒有人,我會感到羞愧。"
   },
@@ -3642,6 +3678,7 @@
   },
   "주문하신 44교시 생존수업 보건쌤 그림 나왔어여! 체육쌤은 서비스예요 ❤️": {
    "en": "The 44th edition of the survival class! is a service.",
+   "es": "¡Quieres que te vayas a la escuela de 44 años!Seguro.",
    "ja": "44 生存レッスンに注文した! スポーツマネージャー!",
    "th": "การสั่งซื้อของ 44 ใบเรียนการสอดคล้องกับคุณ! สอดคล้องกันเป็นบริการ ❤️",
    "zh-Hans": "第44课 生存生存! 体育服务! ❤️",
@@ -3699,6 +3736,7 @@
    "vi": "Lúc đầu không có cánh mắt."
   },
   "체시님 4화 팬영상 만들었어여! 「노려라 백점만점을」 좋아하는 분들, 제가 그린 팀나빠 팬영상도 같이 봐요.": {
+   "en": "I have made the 4th episode fan video! “Show the 100 points” people who love, I have seen the Green Team fan video as well.",
    "ja": "チェシー4エピソードファンビデオを作りました! 「弾いて百点のみ点」好きな人たち、私がグリーンしたチームやファンビデオンも一緒に見てます。",
    "pt-BR": "A gente que gosta de um filme de 4 episódios de Cheshire, eu também vejo o filme de 4 filmes de Cheshires.",
    "zh-Hans": "查西的第4集粉丝视频! 喜欢“玩吧百点点点”的人们,我和绿色的粉丝视频也一起看。",
@@ -3730,6 +3768,7 @@
   },
   "치이카와 세이렌을 그려봤어여! ‘수녀님께 참회를’이랑 같이 봐주세여.": {
    "en": "Take a look at Chika and Seren! – “Take a look at the Virgin.”",
+   "es": "¡Vamos a ver a Chika y a Sereno! – ¡Mira a la Virgen! – ¡Vamos con ella!",
    "ja": "チイカとセイレンを描いた!『おばあちゃんに会う』と一緒に見てください。",
    "pt-BR": "Olhe para Zika e Sereno!Você vê a Virgem.",
    "ru": "Посмотрите на «Чика» и «Серен» вместе с Богородицей.",
@@ -3914,6 +3953,10 @@
   "AMl8jiNmFmg": [
    "Remaking my very first video! @DorothyGames",
    "도로시 팬영상 | 유다TV 첫 영상 리메이크! @DorothyGames"
+  ],
+  "ASu1YtE8t50": [
+   "1 Day 2 Young Yareu (The song in the middle is weird) (@얼모하는먼지",
+   "1 Day 2 Young Yareu (The song in the middle is weird) (@얼모하는먼지"
   ],
   "BabGuFQOfv0": [
    "혜요 ❤️ 권루트",
